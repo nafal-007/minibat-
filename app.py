@@ -182,7 +182,10 @@ def segment_instructions(instructions):
                             if '/MCID' in prop:
                                 mcids.append(int(prop['/MCID']))
                 outer_tag = str(current_segment[0].operands[0])
-                seg_type = 'marked' if mcids else 'artifact'
+                if outer_tag == '/Artifact':
+                    seg_type = 'artifact'
+                else:
+                    seg_type = 'marked' if mcids else 'artifact'
                 segments.append({
                     'type': seg_type,
                     'tag': outer_tag,
@@ -737,16 +740,26 @@ def arrange_pdf():
                         seg['inner_instructions'] = [inst for inst in seg['instructions'] if inst not in filter_set]
                         
                 mcid_rank = {mcid: idx for idx, mcid in enumerate(tags_order)}
+                
+                # Refined reordering rule: reorder only referenced text/image marked segments
+                referenced_marked = []
+                for s in segments:
+                    if s['type'] == 'marked':
+                        has_text = any(str(inst.operator) in ['Tj', 'TJ', "'", '"'] for inst in s['instructions'])
+                        is_figure = s.get('tag') in ['/Figure', '/Form', '/XObject']
+                        if any(m in mcid_rank for m in s['mcids']) and (has_text or is_figure):
+                            referenced_marked.append(s)
+                            
                 def get_segment_rank(seg):
                     ranks = [mcid_rank[m] for m in seg['mcids'] if m in mcid_rank]
                     return min(ranks) if ranks else 999999
                     
-                reordered_marked = sorted(marked_segments, key=get_segment_rank)
+                reordered_marked = sorted(referenced_marked, key=get_segment_rank)
                 
                 new_segments = []
                 marked_iter = iter(reordered_marked)
                 for seg in segments:
-                    if seg['type'] == 'marked':
+                    if seg['type'] == 'marked' and seg in referenced_marked:
                         try:
                             new_segments.append(next(marked_iter))
                         except StopIteration:
