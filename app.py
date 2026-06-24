@@ -368,71 +368,148 @@ def extract_text_from_instructions(instructions):
     clean = re.sub(r'[\x00-\x1F\x7F-\x9F]', ' ', raw).strip()
     return clean[:80] + "..." if len(clean) > 80 else clean
 
-def map_segments_to_bboxes(fitz_page, segments_list):
+def map_segments_to_bboxes(fitz_page, pik_page, segments, segments_list):
     try:
         words = fitz_page.get_text("words")
     except Exception:
         words = []
-    
-    w_idx = 0
-    num_words = len(words)
-    
-    for seg in segments_list:
-        text = seg.get('text', '').strip()
-        if not text or text == '...':
-            seg['bbox'] = None
-            continue
-            
-        if text.endswith('...'):
-            text = text[:-3].strip()
-            
-        clean_target = "".join(c.lower() for c in text if c.isalnum())
-        if not clean_target:
-            seg['bbox'] = None
-            continue
-            
-        matched = []
-        accumulated = ""
-        temp_idx = w_idx
-        found = False
         
-        while temp_idx < num_words:
-            w = words[temp_idx]
-            w_text = w[4]
-            w_clean = "".join(c.lower() for c in w_text if c.isalnum())
-            
-            accumulated += w_clean
-            matched.append(w)
-            temp_idx += 1
-            
-            if clean_target in accumulated or accumulated in clean_target:
-                if len(accumulated) >= len(clean_target):
-                    w_idx = temp_idx
-                    found = True
-                    break
-            else:
-                if len(accumulated) > len(clean_target) + 15:
-                    matched = []
-                    accumulated = ""
-                    w_idx += 1
-                    temp_idx = w_idx
+    try:
+        page_h = float(fitz_page.rect.height)
+    except Exception:
+        page_h = 792.0
         
-        if found and matched:
-            x0 = min(w[0] for w in matched)
-            y0 = min(w[1] for w in matched)
-            x1 = max(w[2] for w in matched)
-            y1 = max(w[3] for w in matched)
-            seg['bbox'] = [x0, y0, x1, y1]
+    try:
+        crop_box = pik_page.get('/CropBox') or pik_page.get('/MediaBox')
+        if crop_box:
+            crop_x0 = float(crop_box[0])
+            crop_y0 = float(crop_box[1])
+            crop_x1 = float(crop_box[2])
+            crop_y1 = float(crop_box[3])
+            crop_h = crop_y1 - crop_y0
         else:
-            try:
-                rects = fitz_page.search_for(text)
-                if rects:
-                    r = rects[0]
-                    seg['bbox'] = [r.x0, r.y0, r.x1, r.y1]
-                else:
-                    seg['bbox'] = None
-            except Exception:
-                seg['bbox'] = None
+            crop_x0 = 0.0
+            crop_y0 = 0.0
+            crop_h = page_h
+    except Exception:
+        crop_x0 = 0.0
+        crop_y0 = 0.0
+        crop_h = page_h
+
+    def transform_point(ctm, x, y):
+        a, b, c, d, e, f = ctm
+        tx = a * x + c * y + e
+        ty = b * x + d * y + f
+        return tx - crop_x0, (crop_y0 + crop_h) - ty
+
+    tracker = GraphicsStateTracker()
+    
+    for idx, (seg, seg_dict) in enumerate(zip(segments, segments_list)):
+        points = []
+        
+        for inst in seg['instructions']:
+            op = str(inst.operator)
+            
+            if op in ['Tj', 'TJ', "'", '"']:
+                ctm = tracker.state['CTM']
+                tm = tracker.state['Tm']
+                
+                a1, b1, c1, d1, e1, f1 = ctm
+                a2, b2, c2, d2, e2, f2 = tm
+                tx = a1 * e2 + c1 * f2 + e1
+                ty = b1 * e2 + d1 * f2 + f1
+                points.append((tx - crop_x0, (crop_y0 + crop_h) - ty))
+                
+                font_size = 10.0
+                if tracker.state['font'] is not None and len(tracker.state['font']) > 1:
+                    try:
+                        font_size = float(tracker.state['font'][1])
+                    except ValueError:
+                        pass
+                
+                char_count = 0
+                spacing_adjustment = 0.0
+                if op == 'Tj':
+                    char_count = len(str(inst.operands[0]))
+                elif op == 'TJ':
+                    for item in inst.operands[0]:
+                        if isinstance(item, pikepdf.String):
+                            char_count += len(str(item))
+                        elif isinstance(item, (int, float, pikepdf.Integer, pikepdf.Real)):
+                            spacing_adjustment -= float(item) / 1000.0
+                
+                approx_width = (char_count + spacing_adjustment) * font_size * 0.6
+                a_p = a1 * a2 + c1 * b2
+                b_p = b1 * a2 + d1 * b2
+                ex = tx + a_p * approx_width
+                ey = ty + b_p * approx_width
+                points.append((ex - crop_x0, (crop_y0 + crop_h) - ey))
+                
+                c_p = a1 * c2 + c1 * d2
+                d_p = b1 * c2 + d1 * d2
+                points.append(((tx + c_p * font_size) - crop_x0, (crop_y0 + crop_h) - (ty + d_p * font_size)))
+                points.append(((ex + c_p * font_size) - crop_x0, (crop_y0 + crop_h) - (ey + d_p * font_size)))
+                
+            elif op == 're':
+                try:
+                    x, y, w, h = [float(val) for val in inst.operands]
+                    ctm = tracker.state['CTM']
+                    points.append(transform_point(ctm, x, y))
+                    points.append(transform_point(ctm, x + w, y))
+                    points.append(transform_point(ctm, x, y + h))
+                    points.append(transform_point(ctm, x + w, y + h))
+                except Exception:
+                    pass
+            elif op in ['m', 'l']:
+                try:
+                    x, y = [float(val) for val in inst.operands]
+                    ctm = tracker.state['CTM']
+                    points.append(transform_point(ctm, x, y))
+                except Exception:
+                    pass
+            elif op in ['c', 'v', 'y']:
+                try:
+                    ctm = tracker.state['CTM']
+                    for i in range(0, len(inst.operands), 2):
+                        x = float(inst.operands[i])
+                        y = float(inst.operands[i+1])
+                        points.append(transform_point(ctm, x, y))
+                except Exception:
+                    pass
+            elif op == 'Do':
+                try:
+                    ctm = tracker.state['CTM']
+                    points.append(transform_point(ctm, 0, 0))
+                    points.append(transform_point(ctm, 1, 0))
+                    points.append(transform_point(ctm, 0, 1))
+                    points.append(transform_point(ctm, 1, 1))
+                except Exception:
+                    pass
+                
+            tracker.apply_instruction(inst)
+            
+        if points:
+            ax0 = min(p[0] for p in points)
+            ay0 = min(p[1] for p in points)
+            ax1 = max(p[0] for p in points)
+            ay1 = max(p[1] for p in points)
+            
+            overlapping_words = []
+            for w in words:
+                wx0, wy0, wx1, wy1 = w[0], w[1], w[2], w[3]
+                if (wy1 >= ay0 - 3 and wy0 <= ay1 + 3) and (wx1 >= ax0 - 5 and wx0 <= ax1 + 5):
+                    overlapping_words.append(w)
+            
+            if overlapping_words:
+                x0 = min(w[0] for w in overlapping_words)
+                y0 = min(w[1] for w in overlapping_words)
+                x1 = max(w[2] for w in overlapping_words)
+                y1 = max(w[3] for w in overlapping_words)
+                seg_dict['bbox'] = [x0, y0, x1, y1]
+            else:
+                seg_dict['bbox'] = [ax0, ay0, ax1, ay1]
+        else:
+            seg_dict['bbox'] = None
 
 def parse_and_align_pdf(file_id, filename, file_path):
     with pikepdf.open(file_path) as pdf:
@@ -505,7 +582,7 @@ def parse_and_align_pdf(file_id, filename, file_path):
                 # Align segments to bboxes
                 doc_fitz = fitz.open(file_path)
                 fitz_page = doc_fitz[pi]
-                map_segments_to_bboxes(fitz_page, segments_list)
+                map_segments_to_bboxes(fitz_page, page, segments, segments_list)
                 page_w = float(fitz_page.rect.width)
                 page_h = float(fitz_page.rect.height)
                 doc_fitz.close()
@@ -705,7 +782,7 @@ def arrange_pdf():
                         })
                     
                     fitz_page = doc_fitz[pi]
-                    map_segments_to_bboxes(fitz_page, segments_list)
+                    map_segments_to_bboxes(fitz_page, page, segments, segments_list)
                     page_w = float(fitz_page.rect.width)
                     page_h = float(fitz_page.rect.height)
                     
