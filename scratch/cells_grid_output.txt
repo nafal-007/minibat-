@@ -1,0 +1,800 @@
+Row 00:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] '12   00' -> [Cleaned] '12 00'
+  Col 03: [Empty]
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 01:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov ˵   ˵˵   0˵.   2024' -> [Cleaned] 'Nov 5 55 05. 2024'
+  Col 03: [Orig] '1ˤ0' -> [Cleaned] '160'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 02:
+  Col 00: [Orig] 'John   Williams' -> [Cleaned] 'John Williams'
+  Col 01: [Orig] '|   Team   1' -> [Cleaned] 'Team 1'
+  Col 02: [Empty]
+  Col 03: [Orig] '40.˵' -> [Cleaned] '40.5'
+  Col 04: [Orig] '42' -> [Cleaned] '42'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Orig] '2˺   ˵ˤ' -> [Cleaned] '23 56'
+  Col 08: [Orig] 'h' -> [Cleaned] 'h'
+  Col 09: [Orig] '|14   34' -> [Cleaned] '|14 34'
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Orig] '|liw.1Æ' -> [Cleaned] '|liw.1Æ'
+  Col 16: [Orig] '1 Ó ˶ˤ2.2˶' -> [Cleaned] '1 Ó 862.28'
+  Col 17: [Orig] '1"' -> [Cleaned] '1"'
+  Col 18: [Orig] '0' -> [Cleaned] '0'
+  Col 19: [Orig] '|l   ˣˤ˵.˶4' -> [Cleaned] '|l 765.84'
+  Col 20: [Orig] 'Lt   ˶˶.˺4' -> [Cleaned] 'Lt 88.34'
+  Col 21: [Orig] '1⁃' -> [Cleaned] '1-'
+  Col 22: [Orig] '1⁃' -> [Cleaned] '1-'
+  Col 23: [Orig] '1   42˵4.ˣ˶' -> [Cleaned] '1 4254.78'
+Row 03:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 1200   0˶.   2024' -> [Cleaned] 'Nov 1200 08. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '1ˤ.˵' -> [Cleaned] '16.5'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 04:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  12.00 0ˣ.   2024' -> [Cleaned] 'Nov 12.00 07. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '?4   0' -> [Cleaned] '?4 0'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 05:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 1200   0ˤ.   2024' -> [Cleaned] 'Nov 1200 06. 2024'
+  Col 03: [Orig] '22.˵' -> [Cleaned] '22.5'
+  Col 04: [Orig] '1.˵' -> [Cleaned] '1.5'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 06:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'ˤ Nov    00 0˵.   2024' -> [Cleaned] '6 Nov 00 05. 2024'
+  Col 03: [Orig] '1˶.0' -> [Cleaned] '18.0'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 07:
+  Col 00: [Orig] 'Mat!   Orth' -> [Cleaned] 'Matt Orth'
+  Col 01: [Orig] '|   FiÆki   Suetter' -> [Cleaned] 'Field Surveyor'
+  Col 02: [Empty]
+  Col 03: [Orig] '20.2˵' -> [Cleaned] '20.25'
+  Col 04: [Orig] '40.0˺' -> [Cleaned] '40.03'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Orig] '1˵4˵' -> [Cleaned] '1545'
+  Col 08: [Empty]
+  Col 09: [Orig] 'bn' -> [Cleaned] 'bn'
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Orig] 'I' -> [Cleaned] 'I'
+  Col 14: [Orig] 'I' -> [Cleaned] 'I'
+  Col 15: [Orig] 'I Ñ Ñ ˤ' -> [Cleaned] 'I Ñ Ñ 6'
+  Col 16: [Orig] '|?131.˺˺' -> [Cleaned] '|?131.33'
+  Col 17: [Orig] '1 Ð' -> [Cleaned] '1 Ð'
+  Col 18: [Empty]
+  Col 19: [Orig] 'H"' -> [Cleaned] 'H"'
+  Col 20: [Orig] '|?   ˶4   ˺.4' -> [Cleaned] '|? 84 3.4'
+  Col 21: [Orig] '1⁃' -> [Cleaned] '1-'
+  Col 22: [Orig] '1⁃' -> [Cleaned] '1-'
+  Col 23: [Orig] '|   3˺0˶.24' -> [Cleaned] '| 3308.24'
+Row 08:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 1200   0˶.   2024' -> [Cleaned] 'Nov 1200 08. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '1˵.˵' -> [Cleaned] '15.5'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 09:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 12.00   0ˣ.   2024' -> [Cleaned] 'Nov 12.00 07. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '24.0' -> [Cleaned] '24.0'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 10:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 12.00   0ˤ,   2024' -> [Cleaned] 'Nov 12.00 06, 2024'
+  Col 03: [Orig] '˵ 10.ˣ' -> [Cleaned] '5 10.7'
+  Col 04: [Orig] '0.˵˺' -> [Cleaned] '0.53'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 11:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 2.30   0˵,   2024' -> [Cleaned] 'Nov 2.30 05, 2024'
+  Col 03: [Orig] '˺.˵' -> [Cleaned] '3.5'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 12:
+  Col 00: [Orig] 'Patrik   MÆfcado' -> [Cleaned] 'Patrick Mercado'
+  Col 01: [Orig] 'Ç.n   pi   pro   pes   |' -> [Cleaned] 'Plans Examiner'
+  Col 02: [Empty]
+  Col 03: [Orig] '32.˵' -> [Cleaned] '32.5'
+  Col 04: [Orig] '˵1.ˣ˵' -> [Cleaned] '51.75'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Orig] '|l˹ˤ3   0˵' -> [Cleaned] '|l963 05'
+  Col 16: [Orig] '^˺1˺' -> [Cleaned] '^313'
+  Col 17: [Orig] '|o' -> [Cleaned] '|o'
+  Col 18: [Empty]
+  Col 19: [Orig] "|23ˤ˺   '2" -> [Cleaned] "|2363 '2"
+  Col 20: [Orig] '|j1ˤˤ   33' -> [Cleaned] '|j166 33'
+  Col 21: [Orig] '|o' -> [Cleaned] '|o'
+  Col 22: [Orig] '|o' -> [Cleaned] '|o'
+  Col 23: [Orig] '|   4ˤ2˺.3˶' -> [Cleaned] '| 4623.38'
+Row 13:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nev 1200   0˶.   2024' -> [Cleaned] 'Nev 1200 08. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '1˶˵' -> [Cleaned] '185'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 14:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 1200   0ˣ.   2024' -> [Cleaned] 'Nov 1200 07. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '24   0' -> [Cleaned] '24 0'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 15:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  12.00 0ˤ.   2024' -> [Cleaned] 'Nov 12.00 06. 2024'
+  Col 03: [Orig] '14.ˣ ˵' -> [Cleaned] '14.7 5'
+  Col 04: [Orig] '˺.2˵' -> [Cleaned] '3.25'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 16:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'ˤ Nov    22 0˵.   2024' -> [Cleaned] '6 Nov 22 05. 2024'
+  Col 03: [Orig] '˵ 1ˣ   ˣ' -> [Cleaned] '5 17 7'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 17:
+  Col 00: [Orig] 'W*am   Payre' -> [Cleaned] 'William Payne'
+  Col 01: [Orig] '1   TkaHl' -> [Cleaned] '1 TkaHl'
+  Col 02: [Empty]
+  Col 03: [Orig] '32.˵' -> [Cleaned] '32.5'
+  Col 04: [Orig] '4˺.˵' -> [Cleaned] '43.5'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Orig] '>ˤ.˺' -> [Cleaned] '>6.3'
+  Col 08: [Orig] 'p.˵' -> [Cleaned] 'p.5'
+  Col 09: [Orig] 'p.3˵' -> [Cleaned] 'p.35'
+  Col 10: [Orig] 'p.ˤ˵' -> [Cleaned] 'p.65'
+  Col 11: [Orig] '' -> [Cleaned] ''
+  Col 12: [Orig] '|' -> [Cleaned] '|'
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Orig] 'p4.2S' -> [Cleaned] 'p4.2S'
+  Col 16: [Orig] 'p˺ˣ.33' -> [Cleaned] 'p37.33'
+  Col 17: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 18: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 19: [Orig] 'pÆ˺   ˵2' -> [Cleaned] 'pÆ3 52'
+  Col 20: [Orig] 'pÆS43' -> [Cleaned] 'pÆS43'
+  Col 21: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 22: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 23: [Orig] '3˺˵˶.˺˵' -> [Cleaned] '3358.35'
+Row 18:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov Ó 2˸00   0˶.   2024' -> [Cleaned] 'Nov Ó 2:00 08. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '1ˤ,˵' -> [Cleaned] '16,5'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 19:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov \u20612˸00   0ˣ,   2024' -> [Cleaned] 'Nov 2:00 07, 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '24.0' -> [Cleaned] '24.0'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 20:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 12.00   0ˤ   202   4' -> [Cleaned] 'Nov 12.00 06 202 4'
+  Col 03: [Orig] '1˵   0' -> [Cleaned] '15 0'
+  Col 04: [Orig] '˺.0' -> [Cleaned] '3.0'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 21:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'ˤ2˶ Nov  0˵,   2024' -> [Cleaned] '628 Nov 05, 2024'
+  Col 03: [Orig] '1ˣ.˵' -> [Cleaned] '17.5'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 22:
+  Col 00: [Orig] 'Robb   Liguori' -> [Cleaned] 'Robb Liguori'
+  Col 01: [Orig] '|   Coda   Dffiew' -> [Cleaned] '| Coda Dffiew'
+  Col 02: [Empty]
+  Col 03: [Orig] '40,˵' -> [Cleaned] '40,5'
+  Col 04: [Orig] '42' -> [Cleaned] '42'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Orig] '2˶.ˤ3' -> [Cleaned] '28.63'
+  Col 08: [Orig] '|1ˣ   ˵' -> [Cleaned] '|17 5'
+  Col 09: [Orig] '|l2.Mi' -> [Cleaned] '|l2.Mi'
+  Col 10: [Orig] '|l3.ˤ˵' -> [Cleaned] '|l3.65'
+  Col 11: [Orig] '' -> [Cleaned] ''
+  Col 12: [Orig] '|' -> [Cleaned] '|'
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Orig] 'pMH' -> [Cleaned] 'pMH'
+  Col 16: [Orig] '|1M3.˺' -> [Cleaned] '|1M3.3'
+  Col 17: [Orig] '|o   jo' -> [Cleaned] '|o jo'
+  Col 18: [Orig] '' -> [Cleaned] ''
+  Col 19: [Orig] 'ptO.M' -> [Cleaned] 'ptO.M'
+  Col 20: [Orig] 'p10.˺1' -> [Cleaned] 'p10.31'
+  Col 21: [Orig] 'p' -> [Cleaned] 'p'
+  Col 22: [Orig] '| o' -> [Cleaned] '| o'
+  Col 23: [Orig] '|   4121.2' -> [Cleaned] '| 4121.2'
+Row 23:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  1200 0˶.   2024' -> [Cleaned] 'Nov 1200 08. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] 'IO' -> [Cleaned] 'IO'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 24:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  1200 0ˣ.   2024' -> [Cleaned] 'Nov 1200 07. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '24.0' -> [Cleaned] '24.0'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 25:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  12˸00 0ˤ.   2024' -> [Cleaned] 'Nov 12:00 06. 2024'
+  Col 03: [Orig] '22.˵' -> [Cleaned] '22.5'
+  Col 04: [Orig] '1.˵' -> [Cleaned] '1.5'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 26:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  ˵˵˵ 0˵.   2024' -> [Cleaned] 'Nov 555 05. 2024'
+  Col 03: [Orig] '1˶.0' -> [Cleaned] '18.0'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 27:
+  Col 00: [Orig] 'Natali*   McDonald' -> [Cleaned] 'Natasha McDonald'
+  Col 01: [Orig] '|   Team   ˺' -> [Cleaned] '| Team 3'
+  Col 02: [Empty]
+  Col 03: [Orig] '31.ˣ˵' -> [Cleaned] '31.75'
+  Col 04: [Orig] '4ˣ.ˣ˵' -> [Cleaned] '47.75'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Orig] 'Çˤˣ' -> [Cleaned] 'Ç67'
+  Col 08: [Orig] 'pS' -> [Cleaned] 'pS'
+  Col 09: [Orig] 'pS1' -> [Cleaned] 'pS1'
+  Col 10: [Orig] 'H' -> [Cleaned] 'H'
+  Col 11: [Orig] '' -> [Cleaned] ''
+  Col 12: [Orig] 'I' -> [Cleaned] 'I'
+  Col 13: [Orig] 'I' -> [Cleaned] 'I'
+  Col 14: [Empty]
+  Col 15: [Orig] 'p2   02' -> [Cleaned] 'p2 02'
+  Col 16: [Orig] 'p2˵   3˵' -> [Cleaned] 'p25 35'
+  Col 17: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 18: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 19: [Orig] '|lSÇÆ' -> [Cleaned] '|lSÇÆ'
+  Col 20: [Orig] 'p40   ˵3' -> [Cleaned] 'p40 53'
+  Col 21: [Orig] '|   0' -> [Cleaned] '| 0'
+  Col 22: [Orig] '1 0' -> [Cleaned] '1 0'
+  Col 23: [Orig] '|   4230.01' -> [Cleaned] '| 4230.01'
+Row 28:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  12   00 0˶,   2024' -> [Cleaned] 'Nov 12 00 08, 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '1˵˵' -> [Cleaned] '155'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 29:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 1200   0ˣ.   2024' -> [Cleaned] 'Nov 1200 07. 2024'
+  Col 03: [Empty]
+  Col 04: [Orig] '240' -> [Cleaned] '240'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 30:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov 12   00   0ˤ.   2024' -> [Cleaned] 'Nov 12 00 06. 2024'
+  Col 03: [Orig] '˵ 1˵.ˣ' -> [Cleaned] '5 15.7'
+  Col 04: [Orig] '˶.2˵' -> [Cleaned] '8.25'
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]
+Row 31:
+  Col 00: [Empty]
+  Col 01: [Empty]
+  Col 02: [Orig] 'Nov  ˣ˸34 0˵.   2024' -> [Cleaned] 'Nov 7:34 05. 2024'
+  Col 03: [Orig] '1ˤ.0' -> [Cleaned] '16.0'
+  Col 04: [Empty]
+  Col 05: [Empty]
+  Col 06: [Empty]
+  Col 07: [Empty]
+  Col 08: [Empty]
+  Col 09: [Empty]
+  Col 10: [Empty]
+  Col 11: [Empty]
+  Col 12: [Empty]
+  Col 13: [Empty]
+  Col 14: [Empty]
+  Col 15: [Empty]
+  Col 16: [Empty]
+  Col 17: [Empty]
+  Col 18: [Empty]
+  Col 19: [Empty]
+  Col 20: [Empty]
+  Col 21: [Empty]
+  Col 22: [Empty]
+  Col 23: [Empty]

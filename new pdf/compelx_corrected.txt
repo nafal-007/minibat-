@@ -1,0 +1,443 @@
+=== PAGE 1 ===
+Florida Department of Environmental Regulation
+South District  •  2269 Bay Street  •  Fort Myers, Florida 33901-2896  •  813-332-2667
+Bob Martinez, Governor            Dale Twachtmann, Secretary            John Shearer, Assistant Secretary
+                                                                        Philip Edwards, Deputy Assistant Secretary
+
+QUARTERLY REPORT ON GROUND WATER MONITORING
+Rule 17-28.700(6)(k)2.
+
+# 5236M02763                                                          DATE  July 24, 1992
+
+                                                        DER PERMIT # DC36-184332
+
+City of Cape Coral
+Installation Name       P.O. Box 150027          Cape Coral          Florida     33915-0027     Lee
+Address                                               City             State         Zip         County
+David D. Kuyk                                                          Utilities Director
+Owner or Authorized Representative's Name                              Title
+
+Method of Discharge    Spray Irrigation
+Type of Industry       Wastewater Treatment
+
+Report for Period      June 1, 1992    to    Sept. 1, 1992
+                           date                   date
+
+Attach monitoring data as approved in monitoring report. When applicable, attach additional
+changes in the reported description. Include any changes in size, direction of movement,
+and concentration records. Include changes of plume constituents in violation.
+
+NOTE: Pursuant to Rule 17-28.700(6)(k)3., any change in the permitted volume, location or
+chemical, physical or microbiological composition of the discharge, the permittee shall
+notify the department, and submit a new report stating the volume and positions of the
+discharge at the point of the site boundary.
+
+CERTIFICATION
+
+I certify under penalty of law that I have personally examined and am familiar with the
+information submitted in this document and all attachments, and based on my inquiry of
+those individuals immediately responsible for obtaining the information, I believe that
+the information is true, accurate, and complete. I am aware that there are significant
+penalties for submitting false information, including the possibility of fine and
+imprisonment.
+
+Owner or Authorized Representative's Signature                              Date:  7-24-92
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 1 of 13
+
+
+=== PAGE 2 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  1                                     Well Type:  [X] Background
+                                                                     [  ] Site Boundary
+Name  CCC-1                                                          [  ] Intermediate
+                                                                     [  ] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  YES
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  7' 1" ft
+
+Name of Laboratory:  City of CAPE CORAL Water Reclamation Plant Lab
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling Method          | Analysis  | Analysis | Units     | Sample               | Preserv-
+Code   | Monitored           |                          | Method    | Result   |           | Filtered/Unfiltered  | atives
+       |                     |                          |           |          |           |                      | Added
+-------|---------------------|--------------------------|-----------|----------|-----------|----------------------|---------
+  0    | pH (field)          | All wells were purged    | S.M. 423  | 6.7      | std.      | unfiltered           | None
+  4    | Specific            | with a rod and cylinder  | S.M. 205  | 950      | uohms/cm  | "                    | "
+       | Conductance (field) | pump to 4 well volumes.  |           |          |           |                      |
+  0    | Chloride            | The local samples were   | S.M. 407A | 90       | ppm       | "                    | "
+  5    | Sulfate             | collected with a teflon  | S.M. 426C | 26.5     | ppm       | "                    | "
+  9    | Sodium              | coated bailer.           | EPA 273.1 | 30.2     | ppm       | "                    | HNO3
+  6    | Fecal Coliform      |                          | S.M. 909C | <10      | #/100mL   | "                    | none
+  0    | Total Organic       |                          | EPA 415.1 | 18.9     | ppm       | "                    | H2SO4
+       | Carbon              |                          |           |          |           |                      |
+  0    | Total Dissolved     |                          | S.M. 209B | 594      | ppm       | "                    | none
+       | Solids              |                          |           |          |           |                      |
+  0    | Nitrate (N)         |                          | S.M. 418C | 0.0      | ppm       | "                    | H2SO4
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 2 of 13
+
+
+=== PAGE 3 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  2                                     Well Type:  [  ] Background
+                                                                     [  ] Site Boundary
+Name  CCC-2                                                          [X] Intermediate
+                                                                     [  ] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  YES
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  5' 7" ft
+
+Name of Laboratory:  see well #1
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling  | Analysis  | Analysis | Units     | Sample               | Preserv-
+Code   | Monitored           | Method    | Method    | Result   |           | Filtered/Unfiltered  | atives
+       |                     |           |           |          |           |                      | Added
+-------|---------------------|-----------|-----------|-----------|-----------|-----------------------|---------
+ 10    | pH (field)          | see well  | S.M. 423  | 6.9      | std.      | unfiltered           | None
+ 14    | Specific            | #1        | S.M. 205  | 600      | uohms/cm  | "                    | "
+       | Conductance (field) |           |           |          |           |                      |
+ 10    | Chloride            |           | S.M. 407A | 15       | ppm       | "                    | "
+  5    | Sulfate             |           | S.M. 426C | 15       | ppm       | "                    | "
+ 19    | Sodium              |           | EPA 273.1 | 3.22     | ppm       | "                    | HNO3
+  6    | Fecal Coliform      |           | S.M. 909C | <10      | #/100mL   | "                    | None
+  0    | Total Organic       |           | EPA 415.1 | 14.9     | ppm       | "                    | H2SO4
+       | Carbon              |           |           |          |           |                      |
+  0    | Total Dissolved     |           | S.M. 209B | 364      | ppm       | "                    | none
+       | Solids              |           |           |          |           |                      |
+  0    | Nitrate (N)         |           | S.M. 418C | 0.0      | ppm       | "                    | H2SO4
+       | VOC's (annually)    |           |           |          |           |                      |
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 3 of 13
+
+
+=== PAGE 4 ===
+8-17-92
+
+CITY OF CAPE CORAL WATER RECLAMATION PLANT
+MEMO
+
+TO:    JOE KAYE
+FROM:  ROB JOHNSON
+RE:    MONITORING WELL #2 FECAL TEST
+
+       JOE, THE RETEST OF MONITORING WELL #2 SHOWED
+       THAT THERE WERE <10 FECALS PER 100mL.
+
+       HRS #E55261
+
+
+=== PAGE 5 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  3                                     Well Type:  [  ] Background
+                                                                     [  ] Site Boundary
+Name  CCC-3                                                          [  ] Intermediate
+                                                                     [X] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  Yes
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  1' 0" ft
+
+Name of Laboratory:  see well #1
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling      | Analysis  | Analysis | Units     | Sample               | Preserv-
+Code   | Monitored           | Method        | Method    | Result   |           | Filtered/Unfiltered  | atives
+       |                     |               |           |          |           |                      | Added
+-------|---------------------|---------------|-----------|----------|-----------|-----------------------|---------
+       | pH (field)          | see           | S.M. 423  | 6.8      | std.      | unfiltered           | none
+       | Specific            | monitoring    | S.M. 205  | 750      | uohms/cm  | "                    | "
+       | Conductance (field) | well #1       |           |          |           |                      |
+       | Chloride            |               | S.M. 407A | 50       | ppm       | "                    | "
+       | Sulfate             |               | S.M. 426C | 43.6     | ppm       | "                    | "
+       | Sodium              |               | EPA 273.1 | 22.3     | ppm       | "                    | HNO3
+       | Fecal Coliform      |               | S.M. 909C | <10      | #/100mL   | "                    | none
+       | Total Organic       |               | EPA 415.1 | 15.2     | ppm       | "                    | H2SO4
+       | Carbon              |               |           |          |           |                      |
+       | Total Dissolved     |               | S.M. 209B | 500      | ppm       | "                    | none
+       | Solids              |               |           |          |           |                      |
+       | Nitrate (N)         |               | S.M. 418C | 0.0      | ppm       | "                    | H2SO4
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 4 of 13
+
+
+=== PAGE 6 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  4                                     Well Type:  [X] Background
+                                                                     [  ] Site Boundary
+Name  CCC-4                                                          [  ] Intermediate
+                                                                     [  ] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  YES
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  2' 0" ft
+
+Name of Laboratory:  see well #1
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling  | Analysis  | Analysis | Units     | Sample               | Preserv-
+Code   | Monitored           | Method    | Method    | Result   |           | Filtered/Unfiltered  | atives
+       |                     |           |           |          |           |                      | Added
+-------|---------------------|-----------|-----------|-----------|-----------|-----------------------|---------
+ 10    | pH (field)          | see well  | S.M. 423  | 7.0      | std.      | unfiltered           | None
+ 14    | Specific            | #1        | S.M. 205  | 950      | uohms/cm  | "                    | "
+       | Conductance (field) |           |           |          |           |                      |
+ 10    | Chloride            |           | S.M. 407A | 45       | ppm       | "                    | "
+ 15    | Sulfate             |           | S.M. 426C | 170      | ppm       | "                    | "
+ 19    | Sodium              |           | EPA 273.1 | 25.3     | ppm       | "                    | HNO3
+ 16    | Fecal Coliform      |           | S.M. 909C | <10      | #/100mL   | "                    | None
+ 10    | Total Organic       |           | EPA 415.1 | 48.0     | ppm       | "                    | H2SO4
+       | Carbon              |           |           |          |           |                      |
+ 10    | Total Dissolved     |           | S.M. 209B | 862      | ppm       | "                    | None
+       | Solids              |           |           |          |           |                      |
+ 10    | Nitrate (N)         |           | S.M. 418C | 0.04     | ppm       | "                    | H2SO4
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 5 of 13
+
+
+=== PAGE 7 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  5                                     Well Type:  [  ] Background
+                                                                     [  ] Site Boundary
+Name  CCC-5                                                          [X] Intermediate
+                                                                     [  ] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  YES
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  2' 4" ft
+
+Name of Laboratory:  see well #1
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling  | Analysis  | Analysis  | Units     | Sample               | Preserv-
+Code   | Monitored           | Method    | Method    | Result    |           | Filtered/Unfiltered  | atives
+       |                     |           |           |           |           |                      | Added
+-------|---------------------|-----------|-----------|-----------|-----------|-----------------------|---------
+00400  | pH (field)          | see well  | S.M. 423  | 7.5       | std.      | unfiltered           | None
+30094  | Specific            | #1        | S.M. 205  | 600       | uohms/cm  | "                    | "
+       | Conductance (field) |           |           |           |           |                      |
+30940  | Chloride            |           | S.M. 407A | 35        | ppm       | "                    | "
+30945  | Sulfate             |           | S.M. 426C | 7.7       | ppm       | "                    | "
+30929  | Sodium              |           | EPA 273.1 | 15.4      | ppm       | "                    | HNO3
+16616  | Fecal Coliform      |           | S.M. 909C | <10       | #/100mL   | "                    | None
+30680  | Total Organic       |           | EPA 415.1 | 44.0      | ppm       | "                    | H2SO4
+       | Carbon              |           |           |           |           |                      |
+70300  | Total Dissolved     |           | S.M. 209B | 446       | ppm       | "                    | None
+       | Solids              |           |           |           |           |                      |
+30620  | Nitrate (N)         |           | S.M. 418C | 0.67      | ppm       | "                    | H2SO4
+       | VOC's (annually)    |           |           |           |           |                      |
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 6 of 13
+
+
+=== PAGE 8 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  6                                     Well Type:  [  ] Background
+                                                                     [  ] Site Boundary
+Name  CCC-6                                                          [  ] Intermediate
+                                                                     [X] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  YES
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  0' 8"
+
+Name of Laboratory:  see well #1
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling  | Analysis  | Analysis  | Units     | Sample               | Preserv-
+Code   | Monitored           | Method    | Method    | Result    |           | Filtered/Unfiltered  | atives
+       |                     |           |           |           |           |                      | Added
+-------|---------------------|-----------|-----------|-----------|-----------|-----------------------|---------
+00400  | pH (field)          | see well  | S.M. 423  | 7.0       | std.      | unfiltered           | none
+30094  | Specific            | #1        | S.M. 205  | 11,000    | uohms/cm  | "                    | "
+       | Conductance (field) |           |           |           |           |                      |
+30940  | Chloride            |           | S.M. 407A | 2840      | ppm       | "                    | "
+30945  | Sulfate             |           | S.M. 426C | 524       | ppm       | "                    | "
+30029  | Sodium              |           | EPA 273.1 | 1820      | ppm       | "                    | HNO3
+31616  | Fecal Coliform      |           | S.M. 909C | <10       | #/100mL   | "                    | None
+30690  | Total Organic       |           | EPA 415.1 | 76.0      | ppm       | "                    | H2SO4
+       | Carbon              |           |           |           |           |                      |
+70300  | Total Dissolved     |           | S.M. 209B | 6132      | ppm       | "                    | none
+       | Solids              |           |           |           |           |                      |
+30620  | Nitrate (N)         |           | S.M. 418C | 0.0       | ppm       | "                    | H2SO4
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 7 of 13
+
+
+=== PAGE 9 ===
+PARAMETER MONITORING REPORT
+(Rule 17-3.402, 17-3.404 - 17-3.406)
+
+# 5236M02763                                             Sample Date  June 22nd, 1992
+
+Monitoring Well #  effluent weir                         Well Type:  [  ] Background
+                                                                     [  ] Site Boundary
+Name  Reclaimed Water                                                [  ] Intermediate
+                                                                     [  ] Compliance
+Classification of Groundwater  G-II
+
+Developed* Prior to
+Sample Collection (Yes/No)  N/A
+
+Ground Water Elevation
+Storet Code 072020: (NGVD)  n/a
+
+Name of Laboratory:  see well #1
+
+* Well development is the process of pumping the well prior to sampling in order to obtain
+  a representative ground water sample.
+
+STORET | Parameter           | Sampling  | Analysis  | Analysis  | Units     | Sample               | Preserv-
+Code   | Monitored           | Method    | Method    | Result    |           | Filtered/Unfiltered  | atives
+       |                     |           |           |           |           |                      | Added
+-------|---------------------|-----------|-----------|-----------|-----------|-----------------------|---------
+30400  | pH (field)          | see well  | S.M. 423  | 7.2       | std.      | unfiltered           | None
+30094  | Specific            | #1        | S.M. 205  | 2100      | uohms/cm  | "                    | "
+       | Conductance (field) |           |           |           |           |                      |
+30940  | Chloride            |           | S.M. 407A | 465       | ppm       | "                    | "
+30945  | Sulfate             |           | S.M. 426C | 1033      | ppm       | "                    | "
+30925  | Sodium              |           | EPA 273.1 | 244       | ppm       | "                    | HNO3
+11016  | Fecal Coliform      |           | S.M. 909C | <1        | #/100mL   | "                    | None
+30680  | Total Organic       |           | EPA 415.1 | 6.2       | ppm       | "                    | H2SO4
+       | Carbon              |           |           |           |           |                      |
+70300  | Total Dissolved     |           | S.M. 209B | 1350      | ppm       | "                    | None
+       | Solids              |           |           |           |           |                      |
+30620  | Nitrate (N)         |           | S.M. 418C | 0.30      | ppm       | "                    | H2SO4
+       | VOC's (annually)    |           |           |           |           |                      |
+
+Form 17-1.216(2)
+Effective January 1, 1983                                    Page 13 of 13
+
+
+=== PAGE 10 ===
+CITY OF CAPE CORAL REGIONAL WATER REUSE SYSTEM
+MONITOR WELL LOCATIONS
+
+WELL #CCC-1:  (BACKGROUND WELL) - Monitored quarterly
+    Specific Location:  At City Hall Mini-Park, Nicholas
+    Parkway S.E., on northeast side of park, next to
+    city vehicle-reserved parking lot.
+
+WELL #CCC-2:  (INTERMEDIATE WELL) - Monitored quarterly
+    Specific Location:  In median of Country Club Boulevard
+    next to light standard immediately south of intersection
+    with S.E. 13th Street.
+
+WELL #CCC-3:  (COMPLIANCE WELL) - Monitored quarterly
+    Specific Location:  At end of S.E. 10th Avenue,
+    immediately south of intersection with S.E. 14th Terrace,
+    between pavement and canal.
+
+WELL #CCC-4:  (BACKGROUND WELL) - Monitored quarterly
+    Specific Location:  On Cape Coral Golf and Country Club,
+    +/- 75 feet north of the 11th Tee.  Enter from the end of
+    S.E. 8th Avenue, immediately north of intersection with
+    S.E. 41st Street.
+
+WELL #CCC-5:  (INTERMEDIATE WELL) - Monitored quarterly
+    Specific Location:  In median of Country Club Boulevard
+    next to light standard immediately east of intersection
+    with S.E. 8th Avenue.
+
+WELL #CCC-6:  (COMPLIANCE WELL) - Monitored quarterly
+    Specific Location:  At the end of S.E. 43rd Street,
+    immediately west of intersection with S.E. 8th Place,
+    between pavement and canal.
+
+WELL #CCC-7:  (INTERMEDIATE WELL) - Monitored annually
+    Specific Location:  In median of S.E. Bolado Parkway,
+    next to light standard immediately west of intersection
+    with S.E. 19th Place.
+
+WELL #CCC-8:  (INTERMEDIATE WELL) - Monitored annually
+    Specific Location:  At Jason Verdow Memorial Park, Academy
+    Boulevard, next to where left field fence of Field #1
+    intersects right field fence of Field #2, adjacent to
+    parking lot.
+
+WELL #CCC-9:  (INTERMEDIATE WELL) - Monitored annually
+    Specific Location:  At wastewater treatment plant, Everest
+    Parkway, immediately south of the Utilities Department
+    office building, in the grassy area adjacent to the
+    parking lot.
+
+
+=== PAGE 11 ===
+WELL #CCC-10:  (INTERMEDIATE WELL) - Monitored annually
+    Specific Location:  In median of S.E. El Dorado Parkway,
+    next to light standard immediately west of intersection
+    with S.E. Elm Court.
+
+WELL #CCC-11:  (INTERMEDIATE WELL) - Monitored annually
+    Specific Location:  At Pelican Field Baseball Complex,
+    Pelican Boulevard S.E., next to outfield fence of
+    north field close to cedar trees, near the northeast
+    parking lot.
+
+RECLAIMED WATER:  24-Hour composite sample to be monitored
+    monthly for groundwater parameters.

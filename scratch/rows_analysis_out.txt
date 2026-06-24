@@ -1,0 +1,366 @@
+Total Tables: 13
+
+--- TABLE 0 ---
+  Row 0:
+    Cell 0 (ColSpan=2): X=[80.3, 218.1] Text='Wort   Unit˸   j Pfeaaa   apacify   tha   name   and   poattton   tor'
+    Cell 1 (ColSpan=7): X=[339.9, 370.4] Text='Comments˸'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[107.3, 121.7] Text='Nome'
+    Cell 1 (ColSpan=1): X=[178.6, 205.5] Text='Position'
+    Cell 2 (ColSpan=1): X=[255.6, 270.0] Text='Date'
+    Cell 3 (ColSpan=1): X=[304.9, 322.2] Text='Reg   Hours'
+    Cell 4 (ColSpan=1): X=[336.6, 356.1] Text='O.T.   Hours'
+    Cell 5 (ColSpan=1): Empty
+    Cell 6 (ColSpan=1): X=[402.1, 421.2] Text='VT2   Hours'
+    Cell 7 (ColSpan=1): Empty
+    Cell 8 (ColSpan=1): Empty
+    Cell 9 (ColSpan=1): X=[500.1, 519.9] Text='Rate   O.T   Hours'
+    Cell 10 (ColSpan=1): Empty
+    Cell 11 (ColSpan=1): Empty
+    Cell 12 (ColSpan=1): Empty
+    Cell 13 (ColSpan=1): X=[631.1, 650.5] Text='Rate   VT2   Hour*'
+    Cell 14 (ColSpan=1): X=[662.0, 686.9] Text='VT2   Hours   Benefit   Rale'
+    Cell 15 (ColSpan=1): Empty
+    Cell 16 (ColSpan=1): X=[732.6, 765.0] Text='Overtime   Wages'
+    Cell 17 (ColSpan=1): X=[770.8, 805.7] Text='VT1   Time   Wages'
+    Cell 18 (ColSpan=1): X=[814.7, 835.5] Text='VT2   Wages'
+    Cell 19 (ColSpan=1): Empty
+    Cell 20 (ColSpan=1): Empty
+    Cell 21 (ColSpan=1): X=[943.9, 978.9] Text='VT1   Total   Cost'
+    Cell 22 (ColSpan=1): X=[990.0, 1024.2] Text='VT2   Total   Cost'
+    Cell 23 (ColSpan=1): X=[1054.5, 1085.3] Text='Total   Cost'
+
+--- TABLE 1 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[80.3, 119.4] Text='Darnel   MÇchn'
+    Cell 1 (ColSpan=1): X=[155.9, 188.7] Text='|   Team   10'
+    Cell 2 (ColSpan=1): X=[182.2, 185.4] Text='˶'
+    Cell 3 (ColSpan=1): X=[335.5, 352.1] Text='ˣ3.2˵'
+    Cell 4 (ColSpan=1): X=[429.9, 446.3] Text='14.4˺'
+    Cell 5 (ColSpan=1): X=[459.7, 474.3] Text=']*ˣ ˵'
+    Cell 6 (ColSpan=1): X=[496.2, 499.2] Text='======'
+    Cell 7 (ColSpan=1): X=[527.4, 529.4] Text='===='
+    Cell 8 (ColSpan=1): X=[623.5, 649.7] Text='1'
+    Cell 9 (ColSpan=1): X=[655.9, 682.2] Text='1'
+    Cell 10 (ColSpan=1): X=[688.3, 709.2] Text='H*'
+    Cell 11 (ColSpan=1): X=[730.4, 733.4] Text='======'
+    Cell 12 (ColSpan=1): X=[763.2, 790.1] Text='F"'
+    Cell 13 (ColSpan=1): X=[805.7, 821.0] Text='1⁃'
+    Cell 14 (ColSpan=1): X=[844.9, 864.1] Text='^2*˺˶'
+    Cell 15 (ColSpan=1): X=[889.9, 914.8] Text='^˵33.ˣˤ'
+    Cell 16 (ColSpan=1): X=[936.4, 951.1] Text='1⁃'
+    Cell 17 (ColSpan=1): X=[982.1, 999.8] Text='I"'
+    Cell 18 (ColSpan=1): X=[1027.1, 1056.0] Text='|   ˣOS˶.ˣ4'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[236.9, 277.1] Text='Nov   0˶,   2024 12   00'
+    Cell 1 (ColSpan=1): X=[338.4, 351.8] Text='1ˤ,2 ˵'
+  Row 2:
+    Cell 0 (ColSpan=1): Empty
+    Cell 1 (ColSpan=1): X=[338.4, 351.8] Text='24.0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[236.9, 277.2] Text='Nov   0ˤ.   2024 12˸00'
+    Cell 1 (ColSpan=1): X=[338.4, 351.8] Text='24.0'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[236.9, 277.2] Text='Nov   0˵.   2024 ˣ   00'
+    Cell 1 (ColSpan=1): X=[307.1, 314.2] Text='˶0'
+    Cell 2 (ColSpan=1): X=[338.4, 348.3] Text='˺.0'
+
+--- TABLE 2 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[81.0, 134.0] Text='T   mot   by   Stocxanj'
+    Cell 1 (ColSpan=1): X=[156.6, 220.6] Text='|   Building   Inspector'
+    Cell 2 (ColSpan=1): X=[303.5, 316.7] Text='21.˵'
+    Cell 3 (ColSpan=1): X=[334.8, 351.4] Text='40   34'
+    Cell 4 (ColSpan=1): X=[430.6, 446.6] Text='>˺.1ˣ'
+    Cell 5 (ColSpan=1): X=[460.4, 477.7] Text='r ˵'
+    Cell 6 (ColSpan=1): X=[497.5, 641.5] Text=''
+    Cell 7 (ColSpan=1): X=[529.2, 673.2] Text=''
+    Cell 8 (ColSpan=1): X=[693.0, 837.0] Text=''
+    Cell 9 (ColSpan=1): X=[727.2, 751.3] Text='|.   ˣˤ˵ˣ˶'
+    Cell 10 (ColSpan=1): X=[766.8, 785.4] Text='l⁃'
+    Cell 11 (ColSpan=1): X=[806.0, 825.4] Text='l"'
+    Cell 12 (ColSpan=1): X=[845.3, 868.3] Text='|Ç˵.Æ'
+    Cell 13 (ColSpan=1): X=[890.6, 911.5] Text='[23˵˺3'
+    Cell 14 (ColSpan=1): X=[936.4, 951.4] Text='1⁃'
+    Cell 15 (ColSpan=1): X=[982.5, 996.8] Text='lÇ'
+    Cell 16 (ColSpan=1): X=[1027.5, 1057.3] Text='[   32˶4.3ˤ'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[237.2, 282.9] Text='Nov   0˶,   2024   12˸00'
+    Cell 1 (ColSpan=1): X=[338.1, 351.4] Text='4.˶4'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[237.2, 288.8] Text='Nov   0ˣ,   2024   12  00'
+    Cell 1 (ColSpan=1): X=[338.4, 352.0] Text='24.0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[237.6, 277.6] Text='Nov   0ˤ,   2024 1200'
+    Cell 1 (ColSpan=1): X=[307.8, 320.8] Text='12.˵'
+    Cell 2 (ColSpan=1): X=[339.1, 352.3] Text='11.˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[237.6, 285.9] Text='Nov   0˵.   2024   3  00'
+    Cell 1 (ColSpan=1): X=[307.4, 317.2] Text='˺.0'
+
+--- TABLE 3 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[80.7, 126.5] Text='Andrew   Wagner'
+    Cell 1 (ColSpan=1): X=[156.6, 178.3] Text='| mmi'
+    Cell 2 (ColSpan=1): X=[303.9, 317.0] Text='32,˵'
+    Cell 3 (ColSpan=1): X=[335.5, 342.2] Text='˵0'
+    Cell 4 (ColSpan=1): X=[430.9, 446.8] Text='Ó 3.ˤ3'
+    Cell 5 (ColSpan=1): X=[460.4, 478.4] Text='p s'
+    Cell 6 (ColSpan=1): X=[494.3, 638.3] Text=''
+    Cell 7 (ColSpan=1): X=[525.2, 560.6] Text='^3.ˤ˵   |'
+    Cell 8 (ColSpan=1): X=[693.8, 837.8] Text=''
+    Cell 9 (ColSpan=1): X=[727.5, 750.7] Text='|i   ˣˣ2.˵'
+    Cell 10 (ColSpan=1): X=[766.8, 782.1] Text='I Ó'
+    Cell 11 (ColSpan=1): X=[806.0, 824.0] Text='|⁃'
+    Cell 12 (ColSpan=1): X=[845.3, 874.7] Text='|l,32.ˣˣ'
+    Cell 13 (ColSpan=1): X=[890.6, 917.1] Text='|2 3ˤ˶.˺˵'
+    Cell 14 (ColSpan=1): X=[936.4, 952.0] Text='1⁃'
+    Cell 15 (ColSpan=1): X=[982.5, 997.8] Text='1⁃'
+    Cell 16 (ColSpan=1): X=[1027.8, 1057.2] Text='|   3S01.ˣ2'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[237.2, 277.6] Text='Nov   0˶,   2024 1200'
+    Cell 1 (ColSpan=1): X=[339.1, 352.1] Text='1ˤ.˵'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[237.2, 277.6] Text='Nov   0ˣ,   2024 12  00'
+    Cell 1 (ColSpan=1): X=[338.4, 351.8] Text='24,0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[237.2, 277.4] Text='Nov   0ˤ,   2024 12   00'
+    Cell 1 (ColSpan=1): X=[307.8, 320.8] Text='14.˵'
+    Cell 2 (ColSpan=1): X=[338.8, 362.8] Text='˺.˵   *'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[237.2, 277.6] Text='Nov   0˵.   2024 ˤ   00'
+    Cell 1 (ColSpan=1): X=[307.8, 330.7] Text='1˶.0   !'
+
+--- TABLE 4 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[0.0, 127.5] Text='Ar m'n   KobiUS'
+    Cell 1 (ColSpan=1): X=[155.9, 207.4] Text='|   Plans   Examiner'
+    Cell 2 (ColSpan=1): X=[303.9, 320.3] Text='21.2˵'
+    Cell 3 (ColSpan=1): X=[335.5, 352.3] Text='˵1.ˣ˵'
+    Cell 4 (ColSpan=1): X=[429.9, 573.9] Text=''
+    Cell 5 (ColSpan=1): X=[460.8, 479.9] Text='|.ˣ. S'
+    Cell 6 (ColSpan=1): X=[492.9, 515.1] Text='|Ç,ˣ'
+    Cell 7 (ColSpan=1): X=[524.9, 550.8] Text='^˵˵  |'
+    Cell 8 (ColSpan=1): X=[688.3, 714.6] Text='&3˺.M'
+    Cell 9 (ColSpan=1): X=[727.2, 763.5] Text='233ˣ.˵˵'
+    Cell 10 (ColSpan=1): X=[766.1, 780.1] Text='|o'
+    Cell 11 (ColSpan=1): X=[806.0, 819.0] Text='o'
+    Cell 12 (ColSpan=1): X=[845.2, 871.5] Text='|˺43   ˣ˶'
+    Cell 13 (ColSpan=1): X=[890.2, 917.8] Text='[j-24   14'
+    Cell 14 (ColSpan=1): X=[936.3, 949.6] Text='|o'
+    Cell 15 (ColSpan=1): X=[988.1, 995.4] Text='o'
+    Cell 16 (ColSpan=1): X=[1027.5, 1053.9] Text='|   40ˤˣ.˺'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[237.2, 277.6] Text='Nov   0˶.   2024 12.00'
+    Cell 1 (ColSpan=1): X=[339.1, 352.3] Text='1ˤ.0'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[237.6, 282.6] Text='Nov   0ˣ,   2024   12˸00'
+    Cell 1 (ColSpan=1): X=[338.4, 349.5] Text='240'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[237.6, 282.6] Text='Nov   0ˤ,   2024   12˸00'
+    Cell 1 (ColSpan=1): X=[307.4, 321.0] Text='12.2 ˵'
+    Cell 2 (ColSpan=1): X=[338.4, 351.7] Text='11   ˣ ˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[237.6, 282.2] Text='Nov   0˵.   2024   3   00'
+    Cell 1 (ColSpan=1): X=[307.4, 317.2] Text='˺.0'
+
+--- TABLE 5 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[81.0, 124.8] Text='Todd   Hoagland'
+    Cell 1 (ColSpan=1): X=[162.9, 298.9] Text=''
+    Cell 2 (ColSpan=1): X=[304.2, 310.4] Text='ˣ4'
+    Cell 3 (ColSpan=1): X=[430.9, 446.5] Text='>4.2?'
+    Cell 4 (ColSpan=1): X=[463.3, 475.2] Text='1ˣ   ˵'
+    Cell 5 (ColSpan=1): X=[496.1, 511.9] Text='>1.44'
+    Cell 6 (ColSpan=1): X=[528.1, 542.7] Text='>3   ˤ˵'
+    Cell 7 (ColSpan=1): X=[691.5, 714.8] Text='101ˣ.4ˤ'
+    Cell 8 (ColSpan=1): X=[730.5, 733.0] Text='3'
+    Cell 9 (ColSpan=1): X=[772.2, 775.6] Text='0'
+    Cell 10 (ColSpan=1): X=[811.8, 815.0] Text='0'
+    Cell 11 (ColSpan=1): X=[848.1, 871.4] Text='˵˺2˵.ˣ˵'
+    Cell 12 (ColSpan=1): X=[892.8, 895.5] Text='3'
+    Cell 13 (ColSpan=1): X=[941.8, 945.2] Text='0'
+    Cell 14 (ColSpan=1): X=[987.9, 991.4] Text='0'
+    Cell 15 (ColSpan=1): X=[1033.5, 1057.2] Text='˵˺2˵.ˣ˵'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[237.2, 288.8] Text='Nov   0˶.   2024   12  00'
+    Cell 1 (ColSpan=1): X=[307.8, 320.8] Text='1ˣ.0'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[237.6, 282.2] Text='Nov   0ˣ.   2024   12˸00'
+    Cell 1 (ColSpan=1): X=[307.1, 317.9] Text='240'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[237.6, 285.5] Text='Nov   0ˤ,   2024   12   00'
+    Cell 1 (ColSpan=1): X=[307.1, 320.3] Text='24.0'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[237.6, 277.4] Text='Nov   0˵.   2024 300'
+    Cell 1 (ColSpan=1): X=[307.1, 317.0] Text='˺.0'
+
+--- TABLE 6 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[0.0, 202.6] Text='Marily n   Morrison  [   Code   Officer'
+    Cell 1 (ColSpan=1): X=[303.5, 316.9] Text='30.˵'
+    Cell 2 (ColSpan=1): X=[335.5, 342.0] Text='˵2'
+    Cell 3 (ColSpan=1): X=[430.9, 559.9] Text='>˶.32   p˵   b.4Æ   Ij3ˤ˵   I'
+    Cell 4 (ColSpan=1): X=[624.6, 1056.5] Text=']   |vSBTˤ   |M˶-Æ   |Æ   |   0   |im.M   |ÇM.ˣS   |o   |o   |fflUl'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[237.6, 277.6] Text='Nov   0˶.   2024 1200'
+    Cell 1 (ColSpan=1): X=[339.1, 347.3] Text='UJ'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[237.6, 282.6] Text='Nov   0ˣ.   2024   1200'
+    Cell 1 (ColSpan=1): X=[338.8, 349.6] Text='240'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[237.2, 277.6] Text='Nov   0ˤ.   2024'
+    Cell 1 (ColSpan=1): X=[307.8, 320.8] Text='12.˵'
+    Cell 2 (ColSpan=1): X=[307.8, 320.8] Text='11.˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[235.8, 250.3] Text='12   00'
+  Row 5:
+    Cell 0 (ColSpan=1): X=[235.1, 278.4] Text='Nov   0˵.   2024   ˵   ˵˵'
+    Cell 1 (ColSpan=1): X=[304.9, 313.5] Text='1ˤ0'
+
+--- TABLE 7 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[78.1, 116.3] Text='John   Williams'
+    Cell 1 (ColSpan=1): X=[153.0, 182.1] Text='|   Team   1'
+    Cell 2 (ColSpan=1): X=[300.6, 311.6] Text='40.˵'
+    Cell 3 (ColSpan=1): X=[331.9, 337.6] Text='42'
+    Cell 4 (ColSpan=1): X=[427.7, 441.6] Text='2˺   ˵ˤ'
+    Cell 5 (ColSpan=1): X=[457.2, 468.0] Text='h'
+    Cell 6 (ColSpan=1): X=[489.6, 506.4] Text='|14   34'
+    Cell 7 (ColSpan=1): X=[685.8, 708.8] Text='|liw.1Æ'
+    Cell 8 (ColSpan=1): X=[725.0, 748.5] Text='1 Ó ˶ˤ2.2˶'
+    Cell 9 (ColSpan=1): X=[765.0, 778.0] Text='1"'
+    Cell 10 (ColSpan=1): X=[809.3, 812.1] Text='0'
+    Cell 11 (ColSpan=1): X=[842.8, 865.8] Text='|l   ˣˤ˵.˶4'
+    Cell 12 (ColSpan=1): X=[888.5, 912.9] Text='Lt   ˶˶.˺4'
+    Cell 13 (ColSpan=1): X=[934.5, 947.7] Text='1⁃'
+    Cell 14 (ColSpan=1): X=[980.3, 993.2] Text='1⁃'
+    Cell 15 (ColSpan=1): X=[1024.9, 1050.8] Text='1   42˵4.ˣ˶'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[235.1, 272.2] Text='Nov   0˶.   2024 1200'
+    Cell 1 (ColSpan=1): X=[335.9, 347.0] Text='1ˤ.˵'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[235.1, 278.4] Text='Nov  0ˣ.   2024   12.00'
+    Cell 1 (ColSpan=1): X=[335.5, 348.1] Text='?4   0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[235.1, 278.8] Text='Nov   0ˤ.   2024   1200'
+    Cell 1 (ColSpan=1): X=[304.5, 315.4] Text='22.˵'
+    Cell 2 (ColSpan=1): X=[336.2, 344.4] Text='1.˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[235.1, 279.1] Text='Nov  0˵.   2024   ˤ   00'
+    Cell 1 (ColSpan=1): X=[305.3, 315.8] Text='1˶.0'
+
+--- TABLE 8 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[78.5, 104.7] Text='Mat!   Orth'
+    Cell 1 (ColSpan=1): X=[153.7, 200.1] Text='|   FiÆki   Suetter'
+    Cell 2 (ColSpan=1): X=[301.0, 314.8] Text='20.2˵'
+    Cell 3 (ColSpan=1): X=[332.6, 346.8] Text='40.0˺'
+    Cell 4 (ColSpan=1): X=[428.0, 439.5] Text='1˵4˵'
+    Cell 5 (ColSpan=1): X=[489.6, 498.1] Text='bn'
+    Cell 6 (ColSpan=1): X=[621.7, 711.3] Text='I   I   I Ñ Ñ ˤ'
+    Cell 7 (ColSpan=1): X=[725.4, 748.2] Text='|?131.˺˺'
+    Cell 8 (ColSpan=1): X=[765.3, 777.9] Text='1 Ð'
+    Cell 9 (ColSpan=1): X=[843.5, 853.7] Text='H"'
+    Cell 10 (ColSpan=1): X=[888.8, 911.4] Text='|?   ˶4   ˺.4'
+    Cell 11 (ColSpan=1): X=[934.9, 948.3] Text='1⁃'
+    Cell 12 (ColSpan=1): X=[981.0, 993.9] Text='1⁃'
+    Cell 13 (ColSpan=1): X=[1025.7, 1051.4] Text='|   3˺0˶.24'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[235.8, 272.8] Text='Nov   0˶.   2024 1200'
+    Cell 1 (ColSpan=1): X=[336.6, 347.6] Text='1˵.˵'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[235.8, 272.8] Text='Nov   0ˣ.   2024 12.00'
+    Cell 1 (ColSpan=1): X=[335.9, 347.2] Text='24.0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[235.8, 279.1] Text='Nov   0ˤ,   2024   12.00'
+    Cell 1 (ColSpan=1): X=[304.9, 316.0] Text='10.ˣ ˵'
+    Cell 2 (ColSpan=1): X=[335.9, 347.5] Text='0.˵˺'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[235.8, 272.8] Text='Nov   0˵,   2024 2.30'
+    Cell 1 (ColSpan=1): X=[304.9, 313.0] Text='˺.˵'
+
+--- TABLE 9 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[78.5, 172.4] Text='Patrik   MÆfcado   !Ç'
+    Cell 1 (ColSpan=1): X=[301.3, 312.4] Text='32.˵'
+    Cell 2 (ColSpan=1): X=[333.0, 347.0] Text='˵1.ˣ˵'
+    Cell 3 (ColSpan=1): X=[429.1, 558.3] Text='Ç.n   pi   pro   pes   |'
+    Cell 4 (ColSpan=1): X=[686.5, 1051.6] Text='^˺1˺   |23ˤ˺   '2   |o   |o   |l˹ˤ3   0˵   |j1ˤˤ   33   |o   |o   |   4ˤ2˺.3˶'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[235.8, 273.0] Text='Nev   0˶.   2024 1200'
+    Cell 1 (ColSpan=1): X=[337.3, 346.0] Text='1˶˵'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[235.8, 279.1] Text='Nov   0ˣ.   2024   1200'
+    Cell 1 (ColSpan=1): X=[336.2, 348.8] Text='24   0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[235.8, 272.8] Text='Nov  0ˤ.   2024 12.00'
+    Cell 1 (ColSpan=1): X=[305.3, 316.1] Text='14.ˣ ˵'
+    Cell 2 (ColSpan=1): X=[336.2, 347.5] Text='˺.2˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[235.8, 279.5] Text='Nov  0˵.   2024   ˤ   22'
+    Cell 1 (ColSpan=1): X=[305.3, 317.2] Text='1ˣ   ˣ ˵'
+
+--- TABLE 10 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[79.2, 175.6] Text='W*am   Payre   1   TkaHl'
+    Cell 1 (ColSpan=1): X=[301.7, 312.7] Text='32.˵'
+    Cell 2 (ColSpan=1): X=[333.0, 344.4] Text='4˺.˵'
+    Cell 3 (ColSpan=1): X=[429.1, 558.3] Text='>ˤ.˺   p.˵   p.3˵   p.ˤ˵   |'
+    Cell 4 (ColSpan=1): X=[686.9, 989.8] Text='p4.2S   p˺ˣ.33   |   0   |   0   pÆ˺   ˵2   pÆS43   |   0   |   0'
+    Cell 5 (ColSpan=1): X=[1032.5, 1052.3] Text='3˺˵˶.˺˵'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[235.8, 279.5] Text='Nov   0˶.   2024   Ó 2˸00'
+    Cell 1 (ColSpan=1): X=[337.0, 347.9] Text='1ˤ,˵'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[235.8, 273.3] Text='Nov   0ˣ,   2024 ⁡2˸00'
+    Cell 1 (ColSpan=1): X=[336.2, 347.5] Text='24.0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[235.8, 279.5] Text='Nov   0ˤ   202   4   12.00'
+    Cell 1 (ColSpan=1): X=[306.0, 317.1] Text='1˵   0'
+    Cell 2 (ColSpan=1): X=[336.6, 344.9] Text='˺.0'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[235.8, 279.8] Text='Nov  0˵,   2024   ˤ2˶'
+    Cell 1 (ColSpan=1): X=[306.0, 316.7] Text='1ˣ.˵'
+
+--- TABLE 11 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[79.2, 195.7] Text='Robb   Liguori   |   Coda   Dffiew'
+    Cell 1 (ColSpan=1): X=[301.3, 312.4] Text='40,˵'
+    Cell 2 (ColSpan=1): X=[333.0, 338.7] Text='42'
+    Cell 3 (ColSpan=1): X=[428.4, 558.3] Text='2˶.ˤ3   |1ˣ   ˵   |l2.Mi   |l3.ˤ˵   |'
+    Cell 4 (ColSpan=1): X=[686.9, 1049.4] Text='pMH   |1M3.˺   |o   jo   ptO.M   p10.˺1   p   | o   |   4121.2'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[236.1, 273.5] Text='Nov  0˶.   2024 1200'
+    Cell 1 (ColSpan=1): X=[337.3, 344.8] Text='IO'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[236.1, 273.5] Text='Nov  0ˣ.   2024 1200'
+    Cell 1 (ColSpan=1): X=[336.6, 347.9] Text='24.0'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[236.1, 279.8] Text='Nov  0ˤ.   2024   12˸00'
+    Cell 1 (ColSpan=1): X=[305.6, 316.6] Text='22.˵'
+    Cell 2 (ColSpan=1): X=[337.0, 345.4] Text='1.˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[236.1, 279.8] Text='Nov  0˵.   2024   ˵˵˵'
+    Cell 1 (ColSpan=1): X=[306.4, 317.0] Text='1˶.0'
+
+--- TABLE 12 ---
+  Row 0:
+    Cell 0 (ColSpan=1): X=[78.8, 183.2] Text='Natali*   McDonald   |   Team   ˺'
+    Cell 1 (ColSpan=1): X=[301.7, 315.7] Text='31.ˣ˵'
+    Cell 2 (ColSpan=1): X=[333.4, 347.5] Text='4ˣ.ˣ˵'
+    Cell 3 (ColSpan=1): X=[429.5, 591.7] Text='Çˤˣ   pS   pS1   H   I   I'
+    Cell 4 (ColSpan=1): X=[687.5, 1052.1] Text='p2   02   p2˵   3˵   |   0   |   0   |lSÇÆ   p40   ˵3   |   0   1 0   |   4230.01'
+  Row 1:
+    Cell 0 (ColSpan=1): X=[236.1, 279.8] Text='Nov  0˶,   2024   12   00'
+    Cell 1 (ColSpan=1): X=[337.3, 346.3] Text='1˵˵'
+  Row 2:
+    Cell 0 (ColSpan=1): X=[236.1, 279.8] Text='Nov   0ˣ.   2024   1200'
+    Cell 1 (ColSpan=1): X=[337.0, 346.0] Text='240'
+  Row 3:
+    Cell 0 (ColSpan=1): X=[236.5, 273.5] Text='Nov   0ˤ.   2024 12   00'
+    Cell 1 (ColSpan=1): X=[305.3, 317.0] Text='1˵.ˣ ˵'
+    Cell 2 (ColSpan=1): X=[336.6, 347.9] Text='˶.2˵'
+  Row 4:
+    Cell 0 (ColSpan=1): X=[236.1, 279.8] Text='Nov  0˵.   2024   ˣ˸34'
+    Cell 1 (ColSpan=1): X=[305.6, 316.5] Text='1ˤ.0'

@@ -1,0 +1,690 @@
+
+================ PAGE 0 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 791.0499877929688)
+Words count: 291
+Blocks count: 28
+Images count: 5
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (94.30000305175781, 79.52378845214844, 181.6819610595703, 88.38347625732422):
+'Hob Manincz. Governor\n'
+Block 1 type 0 bbox (91.9000015258789, 35.10859680175781, 533.1514892578125, 58.60820007324219):
+'Florida Department of Environmental Regulation\n'
+Block 2 type 0 bbox (91.9000015258789, 54.3968505859375, 534.1109619140625, 76.49800872802734):
+'South District • \n2269 Bay Street • Fort Myers, Florida 33901-2896 \n• \n813-332-2667\n'
+Block 3 type 0 bbox (244.3000030517578, 81.22380065917969, 527.05322265625, 91.48351287841797):
+'Dale Twachonann, S ecretary\nJohn Shearer, Assistant Secretary\n'
+Block 4 type 0 bbox (407.29998779296875, 92.46393585205078, 535.1901245117188, 101.01421356201172):
+'Philip Edwards. Deputy Assistant Secretary\n'
+Block 5 type 0 bbox (126.69999694824219, 126.34349060058594, 386.95001220703125, 141.94393920898438):
+'QUARTERLY REPORT ON GROUND WATER MONITORING \n'
+Block 6 type 0 bbox (190.10000610351562, 138.8997802734375, 320.8992919921875, 154.09890747070312):
+'Rule 17-28.700(6)(k)2.\n'
+Block 7 type 0 bbox (27.600000381469727, 160.06588745117188, 526.4663696289062, 179.56765747070312):
+'523 GMO 27 63 \n,\nDATE July 24, 1992\n'
+Block 8 type 0 bbox (318.25, 184.3929901123047, 462.70635986328125, 201.89395141601562):
+'DER PERMIT #DC36-1 843 32\n'
+Block 9 type 0 bbox (8.649999618530273, 203.72300720214844, 141.454833984375, 236.7911376953125):
+'City of Cape Coral\ntallation Name \n'
+Block 10 type 0 bbox (8.649999618530273, 225.34796142578125, 517.960693359375, 272.5244140625):
+".O. Box 150027' \n. Cape Coral\nFlorida \n33915-0027\nLee\nress \n,\nDavid D. Kuyk\nCity\nState \nZip\nUtilities Director\nCounty\n"
+Block 11 type 0 bbox (8.899999618530273, 266.974853515625, 438.6606140136719, 284.1719665527344):
+'er or Authorized Representative’s Name\nTitle\n'
+Block 12 type 0 bbox (9.600000381469727, 284.1790771484375, 530.5, 308.3804626464844):
+'hod of Discharge Spray Irrigation________________________ •______________________________\n'
+Block 13 type 0 bbox (10.550000190734863, 303.024658203125, 517.72314453125, 333.3244934082031):
+'e of Industry Wastwater Treatment;\n'
+Block 14 type 0 bbox (11.300000190734863, 320.9844970703125, 511.4993591308594, 365.24151611328125):
+'ort for Period June 1, 1992 to Sept.- 1, 1992\ndate \ndate \n.\n'
+
+================ PAGE 1 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 792.0)
+Words count: 252
+Blocks count: 26
+Images count: 1
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (26.649999618530273, 87.64794158935547, 88.53800964355469, 99.24630737304688):
+'B?6M0 27 63\n'
+Block 1 type 0 bbox (150.25, 54.53010559082031, 361.216552734375, 81.21450805664062):
+'PARAMETER MONITORING REPORT \n(Rule 17-3.A02, 17-3.AOA - 17-3.AOA)\n'
+Block 2 type 0 bbox (148.8000030517578, 84.42487335205078, 544.4800415039062, 107.12503814697266):
+'------ \n• \nSample Date June 22nd, 1992\n'
+Block 3 type 0 bbox (12.5, 96.74867248535156, 111.35821533203125, 124.64910125732422):
+'orlng Woll i -1-\n'
+Block 4 type 0 bbox (12.0, 122.96051788330078, 82.83634948730469, 143.56236267089844):
+'Name CCC—1\n'
+Block 5 type 0 bbox (12.699999809265137, 150.563720703125, 153.499267578125, 166.46524047851562):
+'iflcetion of Groundwater\n'
+Block 6 type 0 bbox (357.1000061035156, 106.87886810302734, 532.7843627929688, 159.5462188720703):
+"Well Typo:. [X] Background\n[ ] Site Boundary\n' \nC ] Intermediate\n[ ] C orap1 1 anc e\n"
+Block 7 type 0 bbox (8.649999618530273, 649.548828125, 200.6999969482422, 678.462646484375):
+'i development is the process of \nijontatlye ground water sample.\n'
+Block 8 type 0 bbox (11.050000190734863, 170.68019104003906, 556.1614990234375, 216.63548278808594):
+'Developed* Prior to \n.\ne Collection (Yes/No) _____ YES\nGround Water Elevation\nStoret Code 072020:(NGVD)\n7\' 1" ft\n0 f Laboratory: C3ity of CAPE CORAL Vtfater Reclamation Plant Lab\n'
+Block 9 type 0 bbox (12.949999809265137, 214.03379821777344, 350.07830810546875, 243.6751251220703):
+'T\n. Parameter \nMonitored\nSampling \nMethod\nAnalysis\nHe t hod ’\nAnalysis \nResult\nUnits\n'
+Block 10 type 0 bbox (369.8500061035156, 214.60255432128906, 541.75, 243.66001892089844):
+'• S a mp 1 c \nf -i-ltarcd/Unfllterod\nProaer- \n'
+Block 11 type 0 bbox (494.3999938964844, 235.56597900390625, 539.0604248046875, 245.76492309570312):
+'• v a t i v 0 s\n'
+Block 12 type 0 bbox (11.75, 247.76654052734375, 523.011962890625, 274.4759216308594):
+'0\npH (field)\nAll well: ,S.M. 423\n6.7\nstd.\nunfiltered\nNone\n'
+Block 13 type 0 bbox (12.0, 278.5077819824219, 95.8499984741211, 312.8811340332031):
+'4\nSpecific \nConductance \n(field)\n'
+Block 14 type 0 bbox (105.3499984741211, 272.2081298828125, 156.60000610351562, 322.5936279296875):
+'were \npurged \nwith a• \nrod and\n'
+
+================ PAGE 2 ================
+Size: Rect(0.0, 0.0, 617.5, 798.5)
+Words count: 264
+Blocks count: 51
+Images count: 1
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (223.6999969482422, 673.9550170898438, 262.4989929199219, 683.316650390625):
+'pumping\n'
+Block 1 type 0 bbox (15.600000381469727, 93.15999603271484, 95.21159362792969, 113.25916290283203):
+'I 5236M02763\n'
+Block 2 type 0 bbox (158.39999389648438, 62.1801872253418, 591.66552734375, 107.15996551513672):
+'PARAMETER MONITORING REPORT \ni\n(Rule 17-3.402, 17-3.404 - 17-3.406)\nSemple Oete June 22nd, 1992 \nW\n'
+Block 3 type 0 bbox (15.850000381469727, 115.54930877685547, 173.49920654296875, 132.6488800048828):
+'Loring Well i \n3____________ _\n'
+Block 4 type 0 bbox (20.149999618530273, 134.49330139160156, 150.3000030517578, 154.09017944335938):
+'Name CCC- 2______________\n'
+Block 5 type 0 bbox (16.299999237060547, 159.79095458984375, 214.54957580566406, 177.5146026611328):
+'ilflcatlon of Groundwater __ G-II .\n'
+Block 6 type 0 bbox (366.5, 116.68566131591797, 539.284423828125, 167.6519012451172):
+'Well Type:. [ ) Background\n( ) Site Boundary\n(X] Intermediate\n( ] Comp 1 1 anc e\n'
+Block 7 type 0 bbox (19.899999618530273, 182.81089782714844, 109.75, 198.91261291503906):
+'Developed* Frio \n'
+Block 8 type 0 bbox (16.799999237060547, 193.6108856201172, 108.52128601074219, 209.7126007080078):
+'I e Collection (Y\n'
+Block 9 type 0 bbox (19.200000762939453, 210.74478149414062, 100.22084045410156, 226.14700317382812):
+'of Laboratory:\n'
+Block 10 type 0 bbox (110.6500015258789, 183.0837860107422, 176.03245544433594, 226.904296875):
+'r t o\ne s / H o ) ______\nsee well\n'
+Block 11 type 0 bbox (184.10000610351562, 193.28237915039062, 204.5289764404297, 204.1804656982422):
+'YES\n'
+Block 12 type 0 bbox (185.0500030517578, 214.2696075439453, 197.49879455566406, 225.97055053710938):
+'#1\n'
+Block 13 type 0 bbox (353.04998779296875, 184.1636962890625, 563.793212890625, 213.4116973876953):
+'Ground Water Elevation\nStoret Code 072020:(NGVD) 51 7" ft\n'
+Block 14 type 0 bbox (16.549999237060547, 230.51593017578125, 24.51416015625, 240.71495056152344):
+':r\n'
+
+================ PAGE 3 ================
+Size: Rect(0.0, 0.0, 606.0999755859375, 792.0)
+Words count: 39
+Blocks count: 6
+Images count: 2
+Drawings count: 0
+Category: Memo Document
+
+Sample Text blocks:
+Block 0 type 0 bbox (24.799999237060547, 139.93431091308594, 49.05545425415039, 154.43307495117188):
+'8-/7\n'
+Block 1 type 0 bbox (98.25, 304.5186767578125, 174.81027221679688, 317.62054443359375):
+'HRS &E55261\n'
+Block 2 type 0 bbox (26.0, 183.4449462890625, 333.012939453125, 208.1345672607422):
+'CITY OF\nMEMO\nCAPE CORAL WATER RECLAMATION PLANT\n'
+Block 3 type 0 bbox (26.0, 221.0814666748047, 81.6080322265625, 255.9810791015625):
+'TO:\nFROM:\nRE: \n>\n'
+Block 4 type 0 bbox (97.75, 219.7686767578125, 304.6312255859375, 257.14410400390625):
+'JOE KAYE\nROB JOHNSON \nMONITORING WELL #2 FECAL TEST\n'
+Block 5 type 0 bbox (97.75, 267.7525634765625, 418.53900146484375, 293.847412109375):
+'JOE, THE RETEST\nTHAT THERE WERE\nOF MONITORING WELL «2 SHOWED \n<10 FECALS PER 100mL.\n'
+
+================ PAGE 4 ================
+Size: Rect(0.0, 0.0, 615.0999755859375, 797.5)
+Words count: 223
+Blocks count: 74
+Images count: 2
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (265.70001220703125, 659.2540893554688, 312.23846435546875, 677.854248046875):
+'the well\n'
+Block 1 type 0 bbox (149.3000030517578, 59.865726470947266, 359.64544677734375, 87.26455688476562):
+'PARAMETER MONITORING REPORT \n(Rulo 17-3.402, 17-3.AOA - 17-3.404)\n'
+Block 2 type 0 bbox (20.649999618530273, 33.21430969238281, 553.3300170898438, 124.91275024414062):
+'JX.36M02763______________ Sample Date \nJune 22nd, 1992\n'
+Block 3 type 0 bbox (15.100000381469727, 64.57009887695312, 529.3148193359375, 170.35940551757812):
+'ir Ing Wall i \n3____________ Well Typo:. ( ) Background\n[ ] Site Bound ary\niaao CCC~ 3_____________ ( ] Intermediate\n[X] Compliance\nIficatlon of Groundwater \nG-II______ . \n. . \n_ \n•\n'
+Block 4 type 0 bbox (15.350000381469727, 177.5338592529297, 553.678955078125, 202.6489715576172):
+')cVO loped* Prior to \n. \nGround Water Elevation\n: Collection (Yes/Ho) \n¥eS \nStoret Code 072020:(NGVD) 1\' 0" ft\n'
+Block 5 type 0 bbox (15.350000381469727, 194.26832580566406, 251.1999969482422, 223.06971740722656):
+'jf Laboratory: see well It’ll_____\n'
+Block 6 type 0 bbox (15.350000381469727, 221.2338104248047, 538.9000244140625, 258.04034423828125):
+'r\n. Parameter \nMonitored\nSampling \nHe t hod\nAnalysis\nHe t hod\nAnalysis\nResult\nUnits\nSa mp1e\nF11tered/Unfi1tored\nPreser\xad\nvatives \nAdde d\n'
+Block 7 type 0 bbox (15.350000381469727, 264.59429931640625, 20.5, 272.59429931640625):
+'3 \n'
+Block 8 type 0 bbox (15.600000381469727, 287.71160888671875, 17.76609230041504, 295.6234130859375):
+'i\n'
+Block 9 type 0 bbox (16.100000381469727, 335.0041198730469, 18.712305068969727, 342.92572021484375):
+')\n'
+Block 10 type 0 bbox (15.350000381469727, 357.2210388183594, 17.76761245727539, 365.57904052734375):
+'j\n'
+Block 11 type 0 bbox (15.350000381469727, 380.2943115234375, 19.75, 388.2943115234375):
+'3 \n'
+Block 12 type 0 bbox (15.600000381469727, 406.95672607421875, 17.313501358032227, 411.46673583984375):
+'>\n'
+Block 13 type 0 bbox (15.850000381469727, 439.34429931640625, 20.5, 447.34429931640625):
+'3 \n'
+Block 14 type 0 bbox (15.850000381469727, 475.8912658691406, 18.26173210144043, 483.5021667480469):
+')\n'
+
+================ PAGE 5 ================
+Size: Rect(0.0, 0.0, 608.25, 792.0)
+Words count: 208
+Blocks count: 24
+Images count: 2
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (40.5, 97.68571472167969, 88.07414245605469, 108.18640899658203):
+'6M02763\n'
+Block 1 type 0 bbox (151.25, 61.652809143066406, 362.4573669433594, 89.40897369384766):
+'PARAMETER MONITORING REPORT \n(Rulo 17-3.402, 17-3.404 - 17-3.406)\n'
+Block 2 type 0 bbox (360.25, 86.96856689453125, 542.9141845703125, 108.36672973632812):
+'Sample Dato June 22nd, 1992\n'
+Block 3 type 0 bbox (9.949999809265137, 114.66452026367188, 116.08636474609375, 132.46482849121094):
+'.or Ing Wo J 1 i\n4\n'
+Block 4 type 0 bbox (13.350000381469727, 132.31903076171875, 87.05157470703125, 151.6201934814453):
+'Name CCC- 4\n'
+Block 5 type 0 bbox (10.399999618530273, 110.45628356933594, 533.773681640625, 175.36801147460938):
+'Kell Type:. [X ] Background\n( ) Site Boundary\n[ ] Intermediate\n( ) Comp Hance\nilflcatlon of Groundwater\nG-II\n'
+Block 6 type 0 bbox (10.899999618530273, 179.53854370117188, 558.4049682617188, 206.93276977539062):
+'Developed* Prior to \n.e Collection (Yes/No\'। \' YES______\nGround Water Elevation \nStoret Code 072020:(NGVD) ?*\n0"\n_ft\n'
+Block 7 type 0 bbox (12.350000381469727, 200.28872680664062, 189.12600708007812, 223.8878936767578):
+'of Laboratory: see well #1\n'
+Block 8 type 0 bbox (221.35000610351562, 663.176025390625, 557.44384765625, 682.074951171875):
+'pumping the well prior to sampling In order .to obtain\n'
+Block 9 type 0 bbox (14.300000190734863, 229.99424743652344, 19.450000762939453, 237.99424743652344):
+'T \n'
+Block 10 type 0 bbox (10.649999618530273, 224.2374725341797, 543.3499755859375, 260.2016296386719):
+'>\n. Parameter \nHonltored\nSampling \nHo thod\nAnalysis\nHot hod\nAnalysis \nResult\nUnits\nSample \nfllterod/Unflltered\nPreser\xad\nvatives \nAdded\n'
+Block 11 type 0 bbox (10.399999618530273, 258.4150390625, 528.0375366210938, 290.92315673828125):
+"10\npH'(field)\n§ee \nwell\nS.M. 423\n7.0\nstd.\nunfiltered\nNone\n"
+Block 12 type 0 bbox (10.649999618530273, 289.95855712890625, 97.5, 324.2577209472656):
+')4\nSpecific \nConductance \n(field)\n'
+Block 13 type 0 bbox (118.30000305175781, 282.969970703125, 512.8408813476562, 304.1697692871094):
+'#1\nS.M. 205\n950\nuohms/c m-\nft\n'
+Block 14 type 0 bbox (10.649999618530273, 330.83563232421875, 506.22479248046875, 352.53900146484375):
+';o\nChloride\nS.M. 407A\n45\nppm\nIt\nII\n'
+
+================ PAGE 6 ================
+Size: Rect(0.0, 0.0, 617.2999877929688, 797.300048828125)
+Words count: 242
+Blocks count: 81
+Images count: 1
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (174.0, 65.23381042480469, 353.34307861328125, 92.48082733154297):
+'PARAMETER MONITORING REPORT\n(Rulo 17-3.402,\n'
+Block 1 type 0 bbox (14.649999618530273, 92.22113037109375, 184.25, 113.22288513183594):
+'; / 5236M02763__________ ___\n'
+Block 2 type 0 bbox (14.899999618530273, 117.72647094726562, 186.35000610351562, 134.52850341796875):
+'nltorlng Woll t \n______________\n'
+Block 3 type 0 bbox (15.100000381469727, 132.83932495117188, 164.1999969482422, 156.2412109375):
+'11 Name CCC~ 5__________\n'
+Block 4 type 0 bbox (15.350000381469727, 162.21092224121094, 256.550048828125, 178.31263732910156):
+'C — T T \naaslflcatlon of Groundwater \nv 1-1______  •\n'
+Block 5 type 0 bbox (15.350000381469727, 182.2993621826172, 236.10000610351562, 211.5461883544922):
+'11 Developed* Prior to \n»ple Collection (Yes/No) YES__________\n'
+Block 6 type 0 bbox (15.100000381469727, 208.56594848632812, 261.6499938964844, 228.06771850585938):
+'ne of Laboratory: \nsee well #1________\n'
+Block 7 type 0 bbox (269.29998779296875, 76.11853790283203, 381.3691101074219, 91.8172378540039):
+'17-3.404 -\n7-3 . 406)\n'
+Block 8 type 0 bbox (378.95001220703125, 81.20878601074219, 566.0499877929688, 113.39608001708984):
+'• • , n . June 22nd, 1992 \n5 e tn p 1 c Date \n_\n'
+Block 9 type 0 bbox (378.95001220703125, 115.7289047241211, 554.7000122070312, 167.68621826171875):
+'Well Typo:. ( ] Background \n( ] Site Boundary \n[X] Inter mediate \n[] Compliance\n'
+Block 10 type 0 bbox (366.0, 183.8109588623047, 577.235107421875, 213.93504333496094):
+'Ground Water Elevation\nStoret Code 072020:(NGVD) 21 4" H\n'
+Block 11 type 0 bbox (15.100000381469727, 231.63783264160156, 372.6518249511719, 252.73939514160156):
+'TRET \nado\nParameter\nHonitorod\nSampling \nHo thod\nAnalysis \nHo thod\nAnalysis \nResult\nUnits\n'
+Block 12 type 0 bbox (412.54998779296875, 224.678955078125, 463.04998779296875, 245.08084106445312):
+'• Sample \n'
+Block 13 type 0 bbox (15.600000381469727, 232.22866821289062, 562.6500244140625, 278.4594421386719):
+'E lltorod/Unfiltorod\nPreser\xad\nvatives \nAdded\n3400.\n'
+Block 14 type 0 bbox (15.850000381469727, 293.030517578125, 36.702919006347656, 302.16229248046875):
+'3094\n'
+
+================ PAGE 7 ================
+Size: Rect(0.0, 0.0, 612.0999755859375, 796.6050415039062)
+Words count: 258
+Blocks count: 81
+Images count: 1
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (175.5500030517578, 67.813720703125, 385.2454528808594, 95.06192016601562):
+'PARAMETER MONITORING REPORT \n(Rule 17-3.402, 17-3.404 - 17-3.406)\n'
+Block 1 type 0 bbox (13.75, 41.114540100097656, 568.3715209960938, 132.81271362304688):
+'hsT 5236M02763_____________ Sample Date ^unc 22nd, 1992\n'
+Block 2 type 0 bbox (14.199999809265137, 73.17623901367188, 555.5385131835938, 180.44349670410156):
+'o n 1 tor Ing Well / _______ 6__________ Well Typo:. ( ] Background\n[ ) Site Boundary\noil Name CCC~ 6______________ ( ] Intermediate\n[X] Compliance\n1 a a a 1f1c atIon of Groundwater \n^"11_______  ... \n. \n. ,\n'
+Block 3 type 0 bbox (14.949999809265137, 185.30076599121094, 572.6090087890625, 210.00474548339844):
+'ell Developed* Prior to \n. \nGround Water Elevation\nample Collection (Yca/Ho) ________ ^ES \nStoret Code 072020: (NGVD) 01 8" \ni\n'
+Block 4 type 0 bbox (14.949999809265137, 210.96597290039062, 305.54962158203125, 230.46774291992188):
+'ame of Laboratory:________see well #1_____________\n'
+Block 5 type 0 bbox (14.949999809265137, 233.45050048828125, 42.864891052246094, 253.56216430664062):
+'TORE T\nCoda\n'
+Block 6 type 0 bbox (53.95000076293945, 225.97952270507812, 565.7000122070312, 265.9090270996094):
+'• Par e»c ter \nMonitored\nSampling \nHet hod\nAnalya 1 a \nHet hod\nAnalysis \nResult\nUnits\n. Sample\nflltered/Unflllerod\nPreser\xad\nvatives \nAdded\n'
+Block 7 type 0 bbox (15.149999618530273, 271.2109680175781, 44.272762298583984, 280.8924560546875):
+'00400\n'
+Block 8 type 0 bbox (15.149999618530273, 294.523193359375, 42.94120788574219, 303.99212646484375):
+'30094\n'
+Block 9 type 0 bbox (15.899999618530273, 341.1795959472656, 44.05890655517578, 350.0505065917969):
+'3C94O\n'
+Block 10 type 0 bbox (15.399999618530273, 363.73712158203125, 43.3508186340332, 373.0567321777344):
+'3094 5\n'
+Block 11 type 0 bbox (15.899999618530273, 387.49737548828125, 43.58078384399414, 396.6070251464844):
+'3^1X9\n'
+Block 12 type 0 bbox (16.149999618530273, 407.5155334472656, 43.53251647949219, 417.7151184082031):
+'31 Tre\n'
+Block 13 type 0 bbox (16.350000381469727, 446.6273193359375, 44.16891098022461, 455.2391662597656):
+'3O6SO\n'
+Block 14 type 0 bbox (16.350000381469727, 482.7386169433594, 43.42304229736328, 491.00811767578125):
+'7O3OO\n'
+
+================ PAGE 8 ================
+Size: Rect(0.0, 0.0, 607.9000244140625, 791.0499877929688)
+Words count: 239
+Blocks count: 42
+Images count: 2
+Drawings count: 0
+Category: Form / Monitoring Parameter Report Table
+
+Sample Text blocks:
+Block 0 type 0 bbox (192.0, 60.7801628112793, 353.56219482421875, 77.38069152832031):
+'PARAMETER MONITORING REPORT\n'
+Block 1 type 0 bbox (13.199999809265137, 83.55088806152344, 113.53118133544922, 109.95110321044922):
+'s ( 5236M02763\n'
+Block 2 type 0 bbox (168.6999969482422, 71.6349868774414, 505.45953369140625, 88.7489242553711):
+'(Rule 17-3.402,\n17-3.404 - 17-3.404) \n‘\n'
+Block 3 type 0 bbox (274.79998779296875, 87.07483673095703, 564.7098999023438, 109.7750015258789):
+'. \nSample Date June 22nd, 1992\n'
+Block 4 type 0 bbox (13.449999809265137, 108.58369445800781, 531.921142578125, 132.58250427246094):
+'nitoring Well i effluent weir\nWell Typo:. ( ] Background\n'
+Block 5 type 0 bbox (13.699999809265137, 132.7301788330078, 172.84130859375, 149.33070373535156):
+'11 Hamo , .Reclaimed Water\n'
+Block 6 type 0 bbox (14.149999618530273, 157.4143524169922, 255.87171936035156, 174.61717224121094):
+'Basification of Groundwater __ G-II \n.\n'
+Block 7 type 0 bbox (451.70001220703125, 125.28015899658203, 552.5499877929688, 163.23077392578125):
+'( ] Sita Bound ary \n( ] Intermediate\n( ] Comp 1 1 ance\n'
+Block 8 type 0 bbox (11.5, 179.1007537841797, 236.0, 204.9307098388672):
+"11 Developed* Prior to \nimple Collection (Yes/No) N'/A___________\n"
+Block 9 type 0 bbox (11.300000190734863, 200.70681762695312, 265.70001220703125, 222.906494140625):
+'.me of Laboratory: see well #1_______________\n'
+Block 10 type 0 bbox (366.95001220703125, 178.9349822998047, 568.318603515625, 206.4598846435547):
+'Ground Water Elevation\nStoret Code 072020:(NGVD) —n/a-------- f\n'
+Block 11 type 0 bbox (11.300000190734863, 220.18563842773438, 561.2000122070312, 259.2825927734375):
+"OREL \n'ode\nParameter \nMonltored\nSampling \nKo thod\nAnalysis\nHe thod ‘\nAnalys i s\nReau 11\nUnits\n. Sample\nF lltered/Unflltcred\nPrcao r- \nvttlvea \nAdded\n"
+Block 12 type 0 bbox (11.5, 265.2493591308594, 37.71275329589844, 274.618408203125):
+'J0400\n'
+Block 13 type 0 bbox (12.0, 289.0766296386719, 36.964942932128906, 298.0168762207031):
+'10094\n'
+Block 14 type 0 bbox (49.900001525878906, 264.35693359375, 106.5089111328125, 275.1573486328125):
+"pH'(field)\n"
+
+================ PAGE 9 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 792.0)
+Words count: 307
+Blocks count: 11
+Images count: 1
+Drawings count: 0
+Category: Well Locations Text
+
+Sample Text blocks:
+Block 0 type 0 bbox (77.5, 27.222288131713867, 452.6495361328125, 66.4256362915039):
+". CITY OF CAPE CORAL REGIONAL WATER REUSE SYSTEM '\n"
+Block 1 type 0 bbox (18.25, 52.33208465576172, 487.48992919921875, 149.31771850585938):
+"- . . . \n: \nMONITOR WELL LOCATIONS ; \ni\n^WELL ICCC-1; (BACKGROUND WELL) - Monitored -quarterly * \n.Specific Location: ^t City Hall Mini-Park,-Nicholas ' \n/ Parkway S.E., on northeast side of park, next to < \n.-\ncity vehicle-reserved parking lot.\n"
+Block 2 type 0 bbox (34.29999923706055, 137.3741912841797, 482.5, 211.56222534179688):
+"WELL #CCC-2: (INTERMEDIATE WELL) - Monitored quarterly ■ - \nSpecific Location: In median of Country Club Boulevard \nnext to light standard immediately south of intersection : \nwith S.E. 13th Street. \n'' '■'■■■ ■-< -■ v '\n"
+Block 3 type 0 bbox (34.54999923706055, 197.18023681640625, 480.3500061035156, 271.5177307128906):
+'WELL #CCC-3: (COMPLIANCE WELL) - Monitored quarterly . \nSpecific Location: At end of S.E. 10th Avenue, \nimmediately south of intersection with S.E. 14th Terrace, \nbetween pavement and canal. \n:\n'
+Block 4 type 0 bbox (34.79999923706055, 268.31024169921875, 482.25, 344.26220703125):
+'WELL ftCCC-4: (BACKGROUND WELL) - Monitored .quarterly \nSpecific Location: On Cape Coral Golf and Country Club, \n+/- 75 feet north of the 11th Tee. Enter from the end of \nS.E. 8th Avenue, immediately north of intersection with \nS.E. 41st Street.\n'
+Block 5 type 0 bbox (35.04999923706055, 341.05096435546875, 468.1000061035156, 381.162353515625):
+'WELL ftCCC-5: (INTERMEDIATE WELL) - Monitored quarterly \nSpecific Location: In median of Country Club Boulevard \n'
+Block 6 type 0 bbox (50.400001525878906, 363.40655517578125, 469.04998779296875, 403.3600158691406):
+'. next to light standard immediately east of intersection \nwith S.E. 8th Avenue.\n'
+Block 7 type 0 bbox (20.899999618530273, 398.309814453125, 452.75, 462.37591552734375):
+'^ELL #CCC-6: (COMPLIANCE WELL) - Monitored quarterly \nSpecific Location: At the end of S.E. 43rd Street, \n-immediately west of intersection with S.E. Sth Place, \nbetween pavement and canal.\n'
+Block 8 type 0 bbox (35.5, 459.1102600097656, 470.04998779296875, 522.445556640625):
+'WELL #CCC-7: (INTERMEDIATE WELL) - Monitored annually \nSpecific Location: In median of S.E. Bolado Parkway, \nnext to Light standard immediately west of intersection \nwith S.E. 19th Place.\n'
+Block 9 type 0 bbox (35.5, 518.2618408203125, 491.3999938964844, 593.1759033203125):
+'WELL #CCC-8: (INTERMEDIATE WELL) - Monitored annually \nSpecific Location: At Jason Verdow Memorial Park, Academy \nBoulevard, next to where left field fence-of Field #1 \nintersects fight field fence of Field #2, .adjacent to \nparking lot; \n.\n'
+Block 10 type 0 bbox (36.5, 585.176513671875, 492.6000061035156, 665.2467651367188):
+'WELL #CCC-9: (INTERMEDIATE WELL) - Monitored annually . \nSpecific Location:; At wastewater treatment plant’, Everest \nParkway, immediately south of the•Utilities Department \noffice building, in the grassy area adjacent to the \nparking lot.\n'
+
+================ PAGE 10 ================
+Size: Rect(0.0, 0.0, 609.0999755859375, 791.0499877929688)
+Words count: 80
+Blocks count: 3
+Images count: 2
+Drawings count: 0
+Category: Well Locations Text
+
+Sample Text blocks:
+Block 0 type 0 bbox (45.849998474121094, 50.159690856933594, 495.25, 112.55097961425781):
+"WELL #CCC-10: \n(INTERMEDIATE WELL)..— Monitored annually < ;\nSpecific Location: In median of S.E. El Dor ado'Parkway ,- \n' next to light standard immediately west of. intersection \nwith S.E. Elm Court. •\n"
+Block 1 type 0 bbox (46.29999923706055, 106.64042663574219, 493.6866760253906, 183.96458435058594):
+"WELL ttccc-ll; (INTERMEDIATE WELL)Monitored annually ’ \n'\nSpecific Location: At Pelican Field Baseball Complex, \nPelican Boulevard S.E., next to outfield fence of ■ \nnorth field close to cedar trees, near the northeast \nparking lot. \n.\n"
+Block 2 type 0 bbox (46.54999923706055, 182.45481872558594, 483.95001220703125, 220.4759063720703):
+'RECLAIMED WATER: 24-Hour composite sample to be monitored ? \nmonthly for groundwater parameters.\n'
+
+================ PAGE 11 ================
+Size: Rect(0.0, 0.0, 792.0, 607.2000122070312)
+Words count: 0
+Blocks count: 0
+Images count: 2
+Drawings count: 0
+Category: Blank / Non-OCR Page
+
+Sample Text blocks:
+
+================ PAGE 12 ================
+Size: Rect(0.0, 0.0, 791.0499877929688, 607.2000122070312)
+Words count: 0
+Blocks count: 0
+Images count: 2
+Drawings count: 0
+Category: Blank / Non-OCR Page
+
+Sample Text blocks:
+
+================ PAGE 13 ================
+Size: Rect(0.0, 0.0, 792.9500122070312, 607.4500122070312)
+Words count: 365
+Blocks count: 145
+Images count: 8
+Drawings count: 0
+Category: Map (Drawings/Graphics)
+
+Sample Text blocks:
+Block 0 type 0 bbox (12.0, 42.43807601928711, 256.33990478515625, 54.790950775146484):
+'.‘34 111J\nER-\n'
+Block 1 type 0 bbox (10.550000190734863, 60.53790283203125, 256.3046875, 72.54838562011719):
+'■35THJ\n>T.\n'
+Block 2 type 0 bbox (258.25, 103.43769073486328, 277.25, 121.72957611083984):
+'36TV-\nST\n'
+Block 3 type 0 bbox (12.25, 143.33480834960938, 18.278505325317383, 150.82308959960938):
+'T.\n'
+Block 4 type 0 bbox (17.049999237060547, 156.70663452148438, 32.900630950927734, 166.4559326171875):
+'in r.\n'
+Block 5 type 0 bbox (21.600000381469727, 174.98287963867188, 61.00352478027344, 185.18377685546875):
+'ri,|i fA-J\n'
+Block 6 type 0 bbox (15.100000381469727, 191.21377563476562, 241.25042724609375, 207.35618591308594):
+'sw\nTH-ST-\n'
+Block 7 type 0 bbox (226.3000030517578, 214.86790466308594, 278.23162841796875, 235.94236755371094):
+'. cc\n!sw\n'
+Block 8 type 0 bbox (20.899999618530273, 398.698974609375, 25.76071548461914, 408.0685729980469):
+'z\n'
+Block 9 type 0 bbox (17.049999237060547, 207.95130920410156, 43.77520751953125, 216.13133239746094):
+'■*?,r j lU\n'
+Block 10 type 0 bbox (28.799999237060547, 230.12921142578125, 77.88137817382812, 259.9117736816406):
+'\\>-H colJL_\nJ p l—llll—\n'
+Block 11 type 0 bbox (98.4000015258789, 22.49613380432129, 133.930419921875, 40.84404754638672):
+'’/34TH \nWi -\n'
+Block 12 type 0 bbox (277.70001220703125, 43.219688415527344, 314.1491394042969, 51.71050262451172):
+'<----- -TER\n'
+Block 13 type 0 bbox (12.5, 117.6513900756836, 20.918869018554688, 126.36268615722656):
+';R\n'
+Block 14 type 0 bbox (218.89999389648438, 209.63421630859375, 250.3241729736328, 218.30252075195312):
+'L3BTH.\n'
+
+================ PAGE 14 ================
+Size: Rect(0.0, 0.0, 791.0499877929688, 609.2489624023438)
+Words count: 0
+Blocks count: 0
+Images count: 2
+Drawings count: 0
+Category: Blank / Non-OCR Page
+
+Sample Text blocks:
+
+================ PAGE 15 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 792.0)
+Words count: 285
+Blocks count: 6
+Images count: 1
+Drawings count: 0
+Category: Report Text / Paragraphs
+
+Sample Text blocks:
+Block 0 type 0 bbox (68.9000015258789, 48.182762145996094, 454.2409973144531, 64.08228302001953):
+'Personal Communication with Howard Yamataki, USDA SCS, Ft. Myers\n'
+Block 1 type 0 bbox (68.9000015258789, 77.37126922607422, 543.2000122070312, 219.3493194580078):
+'Septic Tanks\n- In Cape Coral, leech beds usually must be excavated and filled since most soils have too slow \nof a perc and leech beds "fill up"\n- Health Department uses most conservative high water table and 2’ separation between HWT \nand leech field bottom\n- State code 10B-6; based on public safety rather than hydraulically functioning system\n- Lee County Health Department strictly adheres to parameters in 10B-6. It has investigated \nproblems with improper engineering of septic systems in the past.\n- SCS survey identifies the water table elevation used by the Health Department. This \ninformation is augmented with other information sources.\n'
+Block 2 type 0 bbox (68.9000015258789, 233.474609375, 543.68994140625, 346.0147399902344):
+'Water Tables\n- The Health Department will alter the water table elevation in filled areas according to whether \nhistoric aerials (1958) show an area as wetland or upland.\n- It has been found that soil types are not responsible for the occurrence of wetlands as much \nas either subsurface features, topography, and/or general hydrology. However, new soils may \nform within a wetland system.\n- Clastic soils, the most prevalent in the Cape, are sands with high carbonate content. They are \nporous, but have low transmissivity.\n'
+Block 3 type 0 bbox (68.6500015258789, 358.64544677734375, 240.7139434814453, 374.2433166503906):
+'The unanswered questions include:\n'
+Block 4 type 0 bbox (68.9000015258789, 386.4954528808594, 538.75, 486.6993103027344):
+'i) What are the water bearing capacities of soils in the Cape?\nii) \nWhat happens to septic tank function if the water table is raised by raising canal \nelevations?\niii) \nHow do we apply currently available data SCS, historical aerial and current aerial photos \nwith a field program to classify soil/hydrologic units in the Cape.\niv) \nIs the perceived occurrence of slowly percolating soils a result of dredge/fill activities, \nlocalized marl layers or characteristic of all soils in the surficial aquifer system.\n'
+Block 5 type 0 bbox (297.6000061035156, 727.0438232421875, 308.8566589355469, 738.6466064453125):
+'57\n'
+
+================ PAGE 16 ================
+Size: Rect(0.0, 0.0, 609.0999755859375, 791.0499877929688)
+Words count: 304
+Blocks count: 9
+Images count: 1
+Drawings count: 0
+Category: Report Text / Paragraphs
+
+Sample Text blocks:
+Block 0 type 0 bbox (71.5, 46.423561096191406, 161.40451049804688, 66.22199249267578):
+'.12 Technologies\n'
+Block 1 type 0 bbox (70.80000305175781, 78.95223999023438, 458.89288330078125, 93.75508117675781):
+'Below is a brief list of possible technologies we may consider for this project.\n'
+Block 2 type 0 bbox (70.30000305175781, 106.69847106933594, 541.7999877929688, 235.12771606445312):
+'1) \nSEDIMENT AND NUTRIENT REMOVAL\nPart of our project is to review existing practices and design criteria. Enforcement mechanisms \nmay become a factor here. These systems may be recommended for local or regional \napplications and include:\n- Inline (pipe) sediment and pollutant traps\n- Better swale design practices; backyard swales\n- Inlet box modification; possibly increase perc around the box using gravel or sand \nbackfill. Most local soils have poor absorption.\n- Biological nutrient removal in the canal system\n'
+Block 3 type 0 bbox (70.30000305175781, 248.71044921875, 541.7999877929688, 361.14154052734375):
+'2) \nWATER SUPPLY - IRRIGATION\nIf it is found that a 76 MGD withdrawal from the canal system is unrealistic, an alternative \nmethod of stormwater storage may be sought.\n- Automated weir control - to maximize storage but also be able to respond to flooding \nthreat.\n- Deep well injection; store excess stormwater in an aquifer for retrieval during dry \nseasons. (Reported to be previously unpopular option with the City; Personal \nCommunications)\n'
+Block 4 type 0 bbox (70.0999984741211, 375.41009521484375, 542.5, 489.0277099609375):
+'3) \nBANK STABILIZATION\nThe emphasis in the City historically has been for the establishment of seawalls along all banks. \nAlternatives to seawalls may offer the same erosion protection with added environmental \nadvantages. Alternatives include:\n- Geo web\n- Geo block\n- Tiered banks\n- Upland walls with littoral shelf\n'
+Block 5 type 0 bbox (69.8499984741211, 502.6104736328125, 296.9659118652344, 531.2777709960938):
+'4) ENVIRONMENTAL IMPROVEMENTS\nVarious options to consider are:\n'
+Block 6 type 0 bbox (81.8499984741211, 544.5521850585938, 533.0499877929688, 629.2050170898438):
+'- Grass Carp- a sterile fish that feeds on aquatic vegetation\n- Artificial floating habitats- create small bio-filter reefs that use filter feeding organisms \nto remove sediment and phytoplankton and thus nutrients from the water column. Might \nwork in freshwater environments as well.\n- Aeration\n- Tide Gates to improve circulation in marine system (as per USGS study)\n'
+Block 7 type 0 bbox (70.55000305175781, 642.3984985351562, 533.1500244140625, 685.61474609375):
+'5) \nDATA AND PREDICTIVE CAPABILITIES\n- GIS- Considers the integration of engineering data with Management Information \nSystem, GIS, and SCAD A.\n'
+Block 8 type 0 bbox (299.75, 729.7453002929688, 311.32696533203125, 741.5437622070312):
+'58\n'
+
+================ PAGE 17 ================
+Size: Rect(0.0, 0.0, 606.0, 792.0)
+Words count: 63
+Blocks count: 4
+Images count: 2
+Drawings count: 0
+Category: Report Text / Paragraphs
+
+Sample Text blocks:
+Block 0 type 0 bbox (79.19999694824219, 41.299930572509766, 529.4500122070312, 90.86473083496094):
+'- Aerial Photography- Some companies offer direct digitizing from stereoscopic \nphotographs. Techniques exist to determine water depths and other environmental \nparameters from aerial photography.\n'
+Block 1 type 0 bbox (79.19999694824219, 103.84849548339844, 408.5142517089844, 119.04932403564453):
+'- Modeling Effort- May include consideration or investigation of:\n'
+Block 2 type 0 bbox (91.9000015258789, 131.8984832763672, 413.76123046875, 203.6551055908203):
+'• Water quality/pollutant transport\n• Hydrograph and capacity predictions of various extant \nand future channel cross-sections.\n• Extreme Event- Tropical event rain and storm surge drainage.\n• Adjustable weirs\n'
+Block 3 type 0 bbox (296.8999938964844, 726.3165283203125, 308.6750183105469, 738.2188110351562):
+'59\n'
+
+================ PAGE 18 ================
+Size: Rect(0.0, 0.0, 609.0999755859375, 791.0499877929688)
+Words count: 198
+Blocks count: 7
+Images count: 1
+Drawings count: 0
+Category: Report Text / Paragraphs
+
+Sample Text blocks:
+Block 0 type 0 bbox (72.0, 46.173126220703125, 202.78729248046875, 65.97212982177734):
+'.13 Multi-Use Resources\n'
+Block 1 type 0 bbox (71.30000305175781, 76.54827880859375, 543.5, 121.44928741455078):
+'The canal system in Cape Coral was created to effect primary drainage, provide upland fill \nmaterial, and serve as amenity to its citizens in the form of water view, boating, and fishing. \nThe system has worked well in these capacities since they do not contradict each other.\n'
+Block 2 type 0 bbox (71.05000305175781, 131.49644470214844, 543.9500122070312, 177.115234375):
+'However, it is quickly becoming apparent that the canal system will serve two additional \nfunctions in the future. These are stormwater quality treatment and service as a freshwater \nreservoir.\n'
+Block 3 type 0 bbox (71.05000305175781, 189.57635498046875, 543.25, 234.42770385742188):
+'Since maximizing drainage and maximizing storage are direct contradictions in function and \nmaximum water quality treatment potential contradicts certain perceived amenities, a new \napproach to canal system management must be developed.\n'
+Block 4 type 0 bbox (71.05000305175781, 245.74452209472656, 543.7003173828125, 290.8147277832031):
+'Maximal use of the surface water system will depend largely on the canal/surficial aquifer \nsystem’s capacities and in large part on the relative importance the City places on each function. \nFor instance, storage might be maximized by adding some weirs which inhibit navigation.\n'
+Block 5 type 0 bbox (71.30000305175781, 305.3537292480469, 543.25, 347.5357360839844):
+'The City must recognize that placing additional demands on the system may occur at the expense \nof other uses. It must also recognize that not enough is known about the physical processes \noccurring in the surface water system to make determinations of it’s capabilities.\n'
+Block 6 type 0 bbox (301.45001220703125, 729.1953125, 312.68115234375, 740.7962036132812):
+'60\n'
+
+================ PAGE 19 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 792.0)
+Words count: 314
+Blocks count: 10
+Images count: 2
+Drawings count: 0
+Category: Report Text / Paragraphs
+
+Sample Text blocks:
+Block 0 type 0 bbox (68.9000015258789, 44.249412536621094, 178.03140258789062, 63.75031661987305):
+'.14 Priority Criteria\n'
+Block 1 type 0 bbox (68.4000015258789, 89.86453247070312, 477.7707824707031, 105.76496887207031):
+'As the dominant public entity, the City of Cape Coral has taken responsibility for:\n'
+Block 2 type 0 bbox (78.94999694824219, 118.49845886230469, 447.27740478515625, 176.14930725097656):
+'1) Protection public health and safety\n2) Protecting private property\n3) Maintaining public order\n4) Enhancing the quality of life maintained by the citizens of Cape Coral\n'
+Block 3 type 0 bbox (67.9000015258789, 188.2104034423828, 539.4000244140625, 218.30506896972656):
+'These responsibilities should be reflected in the way the City prioritizes drainage and surface \nwater issues.\n'
+Block 4 type 0 bbox (67.69999694824219, 222.95626831054688, 540.5999755859375, 302.8992919921875):
+'Prioritization schemes may be conveniently divided into a number of time horizons. For \npurposes presented here, only two will be considered; long term and short term priorities. Long \nterm priorities guide actions that will enable the City to meet its long term objectives. Short \nterm priorities guide actions taken as a daily, weekly, or monthly basis and generally are \nimmediate response to continual goals.\n'
+Block 5 type 0 bbox (67.9000015258789, 316.9697570800781, 540.0999755859375, 345.1933288574219):
+'It should be recognized that projects that fit short term priorities but violate long term constraints \nshould be avoided.\n'
+Block 6 type 0 bbox (67.69999694824219, 360.9928283691406, 540.5999755859375, 400.5419921875):
+'Findings\n- Long term surface water priorities have not been formally established. These may be, in \norder:\n'
+Block 7 type 0 bbox (90.94999694824219, 414.3645324707031, 416.81976318359375, 500.2433166503906):
+'1) \nProvide adequate drainage in canal system\n2) \nProvide adequate drainage through the upland system\n3) \nMaintain a freshwater supply from the system\n4) \nMaintain water quality and aesthetic appeal of canal system\n5) \nMaintain navigability in canal system\n6) \nAvoid conflicts with state or federal regulations\n'
+Block 8 type 0 bbox (67.69999694824219, 509.10308837890625, 542.2000122070312, 640.477783203125):
+'- Short term prioritization criteria have been established by policy. These criteria provide the \nstormwater utility with a prioritization guide for addressing drainage failures in order of \nimportance. These criteria begin to address the major concerns of protecting safety and \nproperty, but fall short of being a comprehensive set of criteria. They lack consideration for \nlong term priorities and do not consider possible long term ramifications of practices used to \nremediate many drainage failures.\n- It appears that some projects are conducted without regard to technical criteria but are rather \npolitically prioritized. This may cause neglect of more important items and is probably very \ncost ineffective.\n'
+Block 9 type 0 bbox (296.8999938964844, 727.4480590820312, 307.7151794433594, 738.84765625):
+'61\n'
+
+================ PAGE 20 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 791.0499877929688)
+Words count: 130
+Blocks count: 6
+Images count: 1
+Drawings count: 0
+Category: Bibliography List
+
+Sample Text blocks:
+Block 0 type 0 bbox (20.399999618530273, 76.40275573730469, 40.56294250488281, 104.10108184814453):
+'©\n'
+Block 1 type 0 bbox (212.64999389648438, 67.96505737304688, 392.6257019042969, 82.76789855957031):
+'APPENDIX B - BIBLIOGRAPHY\n'
+Block 2 type 0 bbox (68.4000015258789, 138.760498046875, 541.0999755859375, 265.7094421386719):
+'1990 AERIAL PHOTOGRAPH\nCLAPP, CORNELL\n1990\nMAP\nAVAILABLE COLOR PHOTO OF CAPE CORAL. NOT YET PURCHASED.\n9X9 MOSAIC ANY SCALE (1" = 1/4 MI?) COST 1ST PRINT $1500 EACH ADDITIONAL \n$150\nCALL 407-851-7880\nDATAM DATAG\n'
+Block 3 type 0 bbox (67.9000015258789, 306.3454284667969, 537.6521606445312, 448.3701477050781):
+'A DEMONSTRATION PROJECT ON WATER USE DATA COLLECTION STORAGE\nAND RETRIEVAL SYSTEM\nKHAN AL, NAGENDRA\nJAN 80\nSFWMD TP 80-2 TECH PUB 57\nREVIEW OF FLOW METER & DATA BASE TYPES. PILOT PROJECT ON\nCITY OF CC ON GROUNDWATER WITHDRAWAL MEASUREMENTS. ALSO\nINCLUDES 1980\nCCC DEMOGRAPHIC INFO\nDATAM SFWMD, GISHW, GISDS, POLIC\n'
+Block 4 type 0 bbox (67.9000015258789, 489.9791564941406, 512.4081420898438, 603.193359375):
+'A PROPOSED WORK PLAN ON NON-CONVENTION AL WATER SUPPLY\nALTERNATIVES\nSFWMD\nJAN 86\nSFWMD REPT 26\nWORK PLAN FOR NON-CONVENTIONAL WATER SUPPLY ALTERNATIVES ON\nA LOCAL LEVEL INCL RO, COST ANAL, REUSE\nALTWS DWINJ, AQUIF, HYDGR, WQAQU\n'
+Block 5 type 0 bbox (301.20001220703125, 711.0020141601562, 304.8019104003906, 720.3020629882812):
+'1\n'
+
+================ PAGE 21 ================
+Size: Rect(0.0, 0.0, 609.0999755859375, 790.1000366210938)
+Words count: 187
+Blocks count: 5
+Images count: 1
+Drawings count: 0
+Category: Bibliography List
+
+Sample Text blocks:
+Block 0 type 0 bbox (70.55000305175781, 69.35226440429688, 543.7000122070312, 196.79933166503906):
+'A ROUTING MODEL FOR THE UPPER KISSIMMEE CHAIN OF LAKES\nFAN, ANDREW\nSEP 86\nSFWMD TP 86-5 TECH PUBL 87\nA COMPUTER MODEL DEVELOPED BY THE SFWMD TO SIMULATE THE\nOPERATION OF THE UPPER KISSIMMEE LAKES. MODEL IS A MANAGEMENT TOOL \nTO\nPREDICT THE LAKE CONDITIONS.\nMOHYD MOHYG\n'
+Block 1 type 0 bbox (70.30000305175781, 238.6101531982422, 364.6246337890625, 323.6647644042969):
+'A SECONDARY WATER SYSTEM FOR CAPE CORAL\nGODMAN, ROBERT\nMAY 83\nCITY OF CC REPT 44\nPOSITION PAPER SUPPORTING WICC.\nCAIRR DUALW, DATAH, DATAG, RAINF\n'
+Block 2 type 0 bbox (69.8499984741211, 364.4701232910156, 499.79998779296875, 493.61474609375):
+'A SURVEY OF WATER QUALITY CHARACTERISTICS AND CHLOROPHYLL \nCONCENTRATIONS IN THE CALOOSAHATCHEE RIVER SYSTEM, FLORIDA \nMILLER, T. H.\nJUL 82\nSFWMD TP 82-4 TECH PUBL 160\nCHARACTERIZE WQ OF TRIBUTARIES & EFFECTS ON RIVER, DEVELOP\n& OVERVIEW OF WQ DATA BASE. UPSTREAM OF FRANKLIN LOCK \nSEE ALSO INT REPTS\nWQCAL WQSOU, RAINF, DATAH, DATAG\n'
+Block 3 type 0 bbox (70.0999984741211, 534.3984985351562, 539.4910278320312, 689.9857788085938):
+'A WATER MANAGEMENT STUDY OF THE CAPE CORAL CANAL NETWORKS\nLEE COUNTY, FLORIDA\nCONNELL METCALF & EDDY\nJAN 79\nCONNELL METCALF & EDDY REPT 220\nSTUDY TO EVALUATE AND ADJUST CANAL WATER SURFACE ELEV TO\nASSURE MAX RETENTION WHILE PROVIDING PROTECTION FROM FLOODING.\nMODEL W/\nLIMITED FIELD VERIFICATION\nCAIRR MOHYG, AQUIF, RAINF, WEIRS, CAIRR, LANDU, HYDLO,\nHYDGR, GSPHY, DEMOG\n'
+Block 4 type 0 bbox (302.8999938964844, 711.9251098632812, 308.405029296875, 723.42236328125):
+'2\n'
+
+================ PAGE 22 ================
+Size: Rect(0.0, 0.0, 606.0, 791.0499877929688)
+Words count: 164
+Blocks count: 6
+Images count: 1
+Drawings count: 0
+Category: Bibliography List
+
+Sample Text blocks:
+Block 0 type 0 bbox (69.0999984741211, 66.8791732788086, 455.85943603515625, 167.21470642089844):
+'ADJACENT WATERS MATLACHA PASS\nVARIOUS\nVARIOUS\nFILE\nFILE OF STATE PUBLICATIONS DESCRIBING AQUATIC PRESERVES,\nALSO AQ PRES MGMT PLANS\nECOMP WQMGT, WQMPS, MANG, WQGEN\n'
+Block 1 type 0 bbox (68.9000015258789, 194.15219116210938, 478.6656799316406, 307.6149597167969):
+'AN EVALUATION OF WASTEWATER REUSE POLICY OPTIONS FOR THE\nSOUTH FLORIDA WATER MANAGEMENT DISTRICT\nADAMS, BRUCE\nAPR 84\nSFWMD TP 84-6 TECH PUB 85\nPOLICY & REVIEW REPORT OF STATE, REGIONAL, AND LOCAL\nEVALUATION OF WASTEWATER REUSE CHAP 17.4 FAC\nPOLIC SFWMD, ALTWS, WQREG, DUALW\n'
+Block 2 type 0 bbox (68.6500015258789, 333.8603515625, 537.4310913085938, 448.7857360839844):
+'ANALYSIS OF THE 1989-1990 DROUGHT\nTRIMBLE, PAUL\nSEPT 90\nSFWMD REPT 80\nDURING JUNE 1989-MAY 1990 RAINFALL AVERAGED 9 INCHES BELOW\nNORMAL. DROUGHT OF 1 IN 10 YEARS. DATA CONCERN MOSTLY SE FLA\nW/SOME SW\nDAT AH DAT AC, DAT AM, RAINF, AQUIF\n'
+Block 3 type 0 bbox (68.89999389648438, 475.06451416015625, 540.3499755859375, 546.5703735351562):
+'ANGELO, RICH\nCITY OF CAPE CORAL-RO PLANT PERSON\nPC WHIZ, SELF TRAINED. RECOGNIZED THROUGH CITY AS PC GURU.\nSET UP RO PLANT DATA AUTOMATION & REPORTING SYS. FRIENDLY - HELPFUL \nGISHW CCUTI\n'
+Block 4 type 0 bbox (68.6500015258789, 573.4454345703125, 379.13336181640625, 658.2442626953125):
+'BIBLIOGRAPHY OF LEE COUNTY WATER RESOURCES\nLEE CO\nJUL 91\nLEE CO BIBLI 1\nBIBLIOGRAPHY; LINDA SLOTWINSKI 335-2962\nBIBLI\n'
+Block 5 type 0 bbox (300.70001220703125, 710.2864990234375, 305.2969055175781, 720.7861328125):
+'3\n'
+
+================ PAGE 23 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 791.0499877929688)
+Words count: 120
+Blocks count: 6
+Images count: 2
+Drawings count: 0
+Category: Bibliography List
+
+Sample Text blocks:
+Block 0 type 0 bbox (70.30000305175781, 70.24845886230469, 537.5, 183.31825256347656):
+'BIBLIOGRAPHY OF USGS REPORTS OF THE WATER RESOURCES\nUSGS\n?\nBIBLIOG 4\nBIBLIOGRAPHY; CALL RHONDA HOWARD- ARCHIVIST (305) 526-2895\nELECTRONIC STAGE/DISCHARGE ETC-BILL HAIRE OR CAROLYN PRICE (305) \n594-0655\nBIBLI\n'
+Block 1 type 0 bbox (70.30000305175781, 211.04541015625, 461.76666259765625, 295.59405517578125):
+'BIBLIOGRAPHY OF USGS REPORTS ON THE WATER RESOURCES OF\nFLORIDA, 1886-1980\nUSGS\nUSGS OPEN-FILE REPORT 81-816 BIBLIOG 3\nBIBLIOGRAPHY\nBIBLI\n'
+Block 2 type 0 bbox (70.0999984741211, 324.20220947265625, 214.6617431640625, 394.2442932128906):
+'BIBLIOGRAPHY OF WICC\nBOYLE ENGINEERING\nBIBLIOG 4\nBIBLIOGRAPHY\nBIBLI\n'
+Block 3 type 0 bbox (70.0999984741211, 423.16009521484375, 539.4747924804688, 550.643310546875):
+'CALOOSAHATCHEE ESTUARY HYDRODYNAMICS\nSCARLATOS, PANAGIOTIS\nJUN 88\nSFWMD TP 88-7 TECH PUBL 88-7 \n39\nTHE STUDY CONSIDERED RELEASE OF FRESH WATER FROM FRANKLIN\nDAM HYPER-AND OLIGOSALINE CONDITIONS ARE STUDIED. 1-D MODE ON\nIBM-PC IN\nBASIC\nWQCAL TWCHE, TWGEN, TWPHY\n'
+Block 4 type 0 bbox (70.30000305175781, 577.04541015625, 464.29998779296875, 662.3050537109375):
+'CCC LAND USE 2000\nBOYLE ENGINEERING\nAUG 90\nCCC MAP\nCOLOR MAP FUTURE LAND USE PLAN (MORE COPIES AVAILABLE) \nDATAM DAT AH\n'
+Block 5 type 0 bbox (303.1000061035156, 712.1943969726562, 308.90087890625, 723.993896484375):
+'4\n'
+
+================ PAGE 24 ================
+Size: Rect(0.0, 0.0, 607.2000122070312, 792.0)
+Words count: 152
+Blocks count: 6
+Images count: 1
+Drawings count: 0
+Category: Bibliography List
+
+Sample Text blocks:
+Block 0 type 0 bbox (68.6500015258789, 67.04546356201172, 537.8696899414062, 181.7093048095703):
+'CHARLOTTE HARBOR AQUATIC PRESERVES MANAGEMENT PLAN (CAPE\nHAZE, GASPARILLA SOUND-CHARLOTTE HARBOR, MATLACHA PASS & PINE\nISLAND\nDNR\nMAY 83\nDNR MANAGEMENT PLAN 120\nINCL MATLACHA PASS BACKGROUND & SCOPE OF OPERATIONS\nWQMPS WQCAN, INSTR, PAT AH, AQUEQ, WQMGT, ECOMP, TWGEN, MANG\n'
+Block 1 type 0 bbox (68.6500015258789, 222.095458984375, 408.6740417480469, 308.1492919921875):
+'CITY OF CAPE CORAL ENGINEERING DESIGN STANDARDS\nCITY OF CC\nFEB 90\nCITY OF CC MANUAL 80\nSELF EXPL ORDINANCES\nPOLIC CCUTIL\n'
+Block 2 type 0 bbox (68.6500015258789, 349.0985107421875, 478.70001220703125, 435.3593444824219):
+'CITY OF CAPE CORAL GIS\nFITCH, MITZI\nCCC ISS DIV DIGITAL, MAP\nAVAIL ACCESS TO CITY GIS HARDCOPY & .DXF OUT REQUESTABLE.\nLAYER LIST AVAIL CAPE CORAL. NOT TO ENGINEERING ACCURACY \nDATAD DATAM, DATAG\n'
+Block 3 type 0 bbox (68.6500015258789, 476.2984924316406, 498.8500061035156, 561.364990234375):
+'CITY OF CAPE CORAL REVERSE OSMOSIS-WATER TREATMENT FACILITY \nCITY OF CC \n1990\nCITY OF CC REPT 10\nOPERATIONAL DESCRIPTION OF CITY RO PLANT \nCCUTI\n'
+Block 4 type 0 bbox (68.4000015258789, 603.0485229492188, 447.70001220703125, 688.3357543945312):
+'CITY OF CAPE CORAL WICC MASTER PLAN\nBOYLE ENGINEERING CORPORATION\nJAN 88\nCITY OF CC REPT 250\nPOLIC SUPPL, CAIRR, CCUTI, DATAH, DATAG, DUALW, WQREG, \nMOHYD, RAINF, WEIRS, LANDU, DEMOG\n'
+Block 5 type 0 bbox (300.95001220703125, 711.1338500976562, 305.73504638671875, 721.83349609375):
+'5\n'

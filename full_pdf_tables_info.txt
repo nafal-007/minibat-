@@ -1,0 +1,276 @@
+Total tables: 55
+
+Table 00 (Page -1):
+  Rows count: 14
+  Row cell counts: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 3]
+  First row cell types: ['/TD', '/TD', '/TD']
+
+Table 01 (Page -1):
+  Rows count: 13
+  Row cell counts: [3, -1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  First row cell types: ['/TD', '/TD', '/TD']
+
+Table 02 (Page -1):
+  Rows count: 19
+  Row cell counts: [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 03 (Page -1):
+  Rows count: 19
+  Row cell counts: [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 04 (Page -1):
+  Rows count: 31
+  Row cell counts: [11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 05 (Page -1):
+  Rows count: 4
+  Row cell counts: [2, 2, 2, 2]
+  First row cell types: ['/TH', '/TD']
+
+Table 06 (Page -1):
+  Rows count: 7
+  Row cell counts: [11, 11, 11, 11, 11, 11, 11]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 07 (Page -1):
+  Rows count: 4
+  Row cell counts: [2, 2, 2, 2]
+  First row cell types: ['/TH', '/TD']
+
+Table 08 (Page 9):
+  Rows count: 65
+  Row cell counts: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  First row cell types: ['/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD']
+
+Table 09 (Page 10):
+  Rows count: 65
+  Row cell counts: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  First row cell types: ['/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD']
+
+Table 10 (Page 11):
+  Rows count: 65
+  Row cell counts: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  First row cell types: ['/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD']
+
+Table 11 (Page 12):
+  Rows count: 65
+  Row cell counts: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  First row cell types: ['/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD']
+
+Table 12 (Page 13):
+  Rows count: 45
+  Row cell counts: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  First row cell types: ['/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD', '/TD']
+
+Table 13 (Page 14):
+  Rows count: 61
+  Row cell counts: [9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+  First row cell types: ['/TD', '/TD', '/TD', '/TD', '/TD', '/TH', '/TH', '/TH', '/TD']
+
+Table 14 (Page 15):
+  Rows count: 61
+  Row cell counts: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+  First row cell types: ['/TD', '/TH', '/TH', '/TD', '/TD', '/TH', '/TH', '/TH', '/TD', '/TD']
+
+Table 15 (Page 16):
+  Rows count: 45
+  Row cell counts: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+  First row cell types: ['/TD', '/TH', '/TH', '/TD', '/TD', '/TH', '/TH', '/TD', '/TH', '/TD']
+
+Table 16 (Page 17):
+  Rows count: 50
+  Row cell counts: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TD', '/TH', '/TH']
+
+Table 17 (Page 18):
+  Rows count: 52
+  Row cell counts: [9, 9, 9, 9, 9, 9, 9, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TD', '/TH', '/TH']
+
+Table 18 (Page 19):
+  Rows count: 20
+  Row cell counts: [9, 9, 9, 9, 9, 9, 10, 9, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TD', '/TH', '/TH']
+
+Table 19 (Page 20):
+  Rows count: 13
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 20 (Page 20):
+  Rows count: 8
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 21 (Page 21):
+  Rows count: 11
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 22 (Page 21):
+  Rows count: 35
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 23 (Page 21):
+  Rows count: 8
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 24 (Page 22):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 25 (Page 22):
+  Rows count: 53
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 26 (Page 23):
+  Rows count: 45
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 27 (Page 23):
+  Rows count: 8
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 28 (Page 24):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 29 (Page 24):
+  Rows count: 10
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 30 (Page 24):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 31 (Page 24):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 32 (Page 24):
+  Rows count: 9
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 33 (Page 24):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 34 (Page 25):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 35 (Page 25):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 36 (Page 25):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 37 (Page 25):
+  Rows count: 5
+  Row cell counts: [14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 38 (Page 26):
+  Rows count: 28
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 39 (Page 27):
+  Rows count: 14
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 40 (Page 27):
+  Rows count: 49
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 41 (Page 28):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 42 (Page 28):
+  Rows count: 16
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 43 (Page 28):
+  Rows count: 13
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 44 (Page 28):
+  Rows count: 10
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 45 (Page 28):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 46 (Page 29):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 47 (Page 29):
+  Rows count: 55
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 48 (Page 30):
+  Rows count: 67
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 49 (Page 31):
+  Rows count: 22
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 50 (Page 31):
+  Rows count: 7
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 51 (Page 32):
+  Rows count: 67
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 52 (Page 33):
+  Rows count: 67
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 53 (Page 34):
+  Rows count: 67
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']
+
+Table 54 (Page 35):
+  Rows count: 67
+  Row cell counts: [14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]
+  First row cell types: ['/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH', '/TH']

@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Content Panel Reordering Tool</title>
+    <meta name="description" content="A professional utility to inspect PDF tags tree structure, reorder Content Panel streams, and visually compare changes pixel-by-pixel.">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <!-- Main Layout Container -->
+    <div class="app-layout">
+        
+        <!-- Far-Left Dark Sidebar Navigation -->
+        <aside class="app-sidebar">
+            <div class="sidebar-logo">P</div>
+            <nav class="sidebar-menu">
+                <button id="menu-btn-arrange" class="menu-btn active" onclick="switchTab('arrange')" title="Arrange Panel">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                </button>
+                <button id="menu-btn-compare" class="menu-btn" onclick="switchTab('compare')" title="Compare Panel">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="9" y1="3" x2="9" y2="21"></line>
+                        <line x1="15" y1="3" x2="15" y2="21"></line>
+                    </svg>
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Workspace Area -->
+        <div class="app-main">
+            <h1 style="display:none">PDF Content Panel Reordering and Comparison Utility</h1>
+
+            <!-- Drag & Drop Uploader (shown initially) -->
+            <div id="upload-panel" style="display: flex; flex: 1; align-items: center; justify-content: center; height: 100%;">
+                <div id="upload-zone" class="upload-wrapper">
+                    <div class="upload-icon-style">
+                        <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                    </div>
+                    <h2 class="upload-title">Drag and drop PDF here to start analysis</h2>
+                    <p class="upload-desc">Supports tagged PDF documents. We will extract the logical structure elements and align drawing instruction streams.</p>
+                    <input type="file" id="file-input" accept="application/pdf" style="display: none;">
+                    <button class="btn btn-secondary-action" onclick="document.getElementById('file-input').click()" style="padding: 0.5rem 1.25rem;">Browse Files</button>
+                </div>
+            </div>
+
+            <!-- Prepare Arrange Panel (Intermediate Step) -->
+            <div id="prepare-arrange-panel" style="display: none;">
+                <div class="prepare-card">
+                    <div class="prepare-header">
+                        <div class="prepare-logo-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="prepare-title">PDF Document Ready to Arrange</h3>
+                    </div>
+                    
+                    <div class="prepare-meta">
+                        <div class="prepare-meta-row">
+                            <span class="prepare-meta-label">File Name</span>
+                            <span class="prepare-meta-value" id="prepare-filename">Document.pdf</span>
+                        </div>
+                        <div class="prepare-meta-row">
+                            <span class="prepare-meta-label">Total Pages</span>
+                            <span class="prepare-meta-value" id="prepare-pages">0</span>
+                        </div>
+                        <div class="prepare-meta-row">
+                            <span class="prepare-meta-label">Structure Tags</span>
+                            <span class="prepare-meta-value" id="prepare-tags">Tagged</span>
+                        </div>
+                    </div>
+
+                    <div id="prepare-warning" style="display: none; padding: 0.75rem; border-radius: 6px; background-color: rgba(239, 68, 68, 0.1); color: #dc2626; border: 1px solid rgba(239, 68, 68, 0.2); font-size: 0.8rem; font-weight: 500; text-align: left; line-height: 1.4;">
+                        <strong>Notice:</strong> This PDF is not logically tagged. To arrange PDF reading flows, a tagged document is required. Further processing is blocked.
+                    </div>
+                    
+                    <button class="btn-action btn-primary-action" id="prepare-arrange-btn" style="padding: 0.6rem; font-size: 0.9rem;" onclick="triggerReorder()">Arrange Content Panel</button>
+                </div>
+            </div>
+
+            <!-- Tab Content: Arrange Workspace -->
+            <div id="tab-content-arrange" class="tab-content">
+                <div class="editor-grid">
+                    
+                    <!-- Left Column: Inspector Pane (Tag Tree & Content Stream) -->
+                    <div class="pane">
+                        <div class="inspector-tabs">
+                            <button id="inspector-tab-tree" class="inspector-tab-btn active" onclick="switchInspectorView('tree')">Tag Tree</button>
+                            <button id="inspector-tab-stream" class="inspector-tab-btn" onclick="switchInspectorView('stream')">Content Stream</button>
+                        </div>
+                        
+                        <div class="pane-body">
+                            <!-- Container 1: Tag Tree View -->
+                            <div id="tree-view-wrapper">
+                                <div id="tree-container">
+                                    <div style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 2rem;">
+                                        Loading tag structure tree...
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Container 2: Content Stream View -->
+                            <div id="stream-view-wrapper" style="display: none;">
+                                <div class="control-row" style="margin-bottom: 0.75rem; border: none; padding: 0; background: transparent;">
+                                    <div class="mode-toggles" style="width: 100%;">
+                                        <button id="content-toggle-orig" class="mode-btn active" style="flex: 1;" onclick="switchContentMode('orig')">Original Stream</button>
+                                        <button id="content-toggle-arr" class="mode-btn" style="flex: 1;" onclick="switchContentMode('arranged')" disabled>Arranged Stream</button>
+                                    </div>
+                                </div>
+                                <div id="content-stream-container">
+                                    <div style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 2rem;">
+                                        Loading drawing streams...
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Visual Preview Workspace (Expanded) -->
+                    <div class="viewer-workspace">
+                        <div class="viewer-controls">
+                            <div class="control-left">
+                                <span class="filename-pill" id="active-filename">Document.pdf</span>
+                                <span class="status-badge" id="tag-status-badge">Tagged</span>
+                            </div>
+                            
+                            <div class="control-center">
+                                <button class="btn-icon" id="prev-page-btn" onclick="navigatePage(-1)">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="15 18 9 12 15 6"></polyline>
+                                    </svg>
+                                </button>
+                                <span class="page-indicator" id="page-num-text">Page 1 of 1</span>
+                                <button class="btn-icon" id="next-page-btn" onclick="navigatePage(1)">
+                                    <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="9 18 15 12 9 6"></polyline>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <div class="control-right">
+                                <button class="btn-action btn-primary-action" id="arrange-action-btn" onclick="triggerReorder()">Reorder Content Panel</button>
+                                <button class="btn-action btn-secondary-action" id="download-action-btn" onclick="triggerDownload()" disabled>Download PDF</button>
+                            </div>
+                        </div>
+
+                        <div class="pdf-canvas-area">
+                            <div class="preview-wrapper" id="preview-wrapper" style="display: none;">
+                                <img id="pdf-main-image" src="" alt="PDF page canvas render">
+                                <div id="highlight-container" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;"></div>
+                            </div>
+                            <div id="preview-placeholder" style="color: var(--text-muted); text-align: center;">
+                                Rendering visual preview...
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Tab Content: Compare Workspace -->
+            <div id="tab-content-compare" class="tab-content" style="flex-direction: column;">
+                <div class="compare-mode-row">
+                    <span style="font-weight: 500; font-size: 0.85rem; color: var(--text-main);">Comparison Mode:</span>
+                    <div class="mode-toggles">
+                        <button id="compare-toggle-sbs" class="mode-btn active" onclick="switchCompareMode('sbs')">Side-by-Side</button>
+                        <button id="compare-toggle-slider" class="mode-btn" onclick="switchCompareMode('slider')">Interactive Slider</button>
+                        <button id="compare-toggle-diff" class="mode-btn" onclick="switchCompareMode('diff')">Pixel Difference</button>
+                    </div>
+
+                    <div style="margin-left: auto; display: flex; align-items: center; gap: 0.5rem;">
+                        <button class="btn-action btn-secondary-action" style="padding: 0.35rem 0.6rem; font-size: 0.75rem; border-radius: 4px;" onclick="document.getElementById('compare-upload-orig').click()">Upload Baseline</button>
+                        <input type="file" id="compare-upload-orig" accept="application/pdf" style="display: none;" onchange="handleCompareUpload('orig', this.files[0])">
+                        <span id="compare-name-orig" style="font-size: 0.75rem; color: var(--text-muted); max-width: 100px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500;">Original</span>
+                        
+                        <button class="btn-action btn-secondary-action" style="padding: 0.35rem 0.6rem; font-size: 0.75rem; border-radius: 4px; margin-left: 0.5rem;" onclick="document.getElementById('compare-upload-arr').click()">Upload Arranged</button>
+                        <input type="file" id="compare-upload-arr" accept="application/pdf" style="display: none;" onchange="handleCompareUpload('arr', this.files[0])">
+                        <span id="compare-name-arr" style="font-size: 0.75rem; color: var(--text-muted); max-width: 100px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500;">Arranged</span>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex: 1; overflow: hidden; width: 100%;">
+                    <!-- Left: Comparison canvases -->
+                    <div style="flex: 1; display: flex; flex-direction: column; overflow: hidden; height: 100%;">
+                        <!-- Comparison panels -->
+                        <div id="compare-sbs-wrapper" class="compare-container">
+                            <div class="compare-viewport">
+                                <div class="pane-header-compare">Original PDF Layout</div>
+                                <div class="compare-img-box">
+                                    <div class="compare-wrapper" style="position: relative; display: inline-block;">
+                                        <img id="compare-sbs-orig" class="pdf-render" src="" alt="Original visual render" style="max-height: calc(100vh - 220px); box-shadow: 0 4px 15px rgba(0,0,0,0.05); background-color:white; border-radius:4px;">
+                                        <div id="compare-highlight-orig" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="compare-viewport">
+                                <div class="pane-header-compare">Arranged PDF Layout</div>
+                                <div class="compare-img-box">
+                                    <div class="compare-wrapper" style="position: relative; display: inline-block;">
+                                        <img id="compare-sbs-arr" class="pdf-render" src="" alt="Arranged visual render" style="max-height: calc(100vh - 220px); box-shadow: 0 4px 15px rgba(0,0,0,0.05); background-color:white; border-radius:4px;">
+                                        <div id="compare-highlight-arr" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="compare-slider-wrapper" class="compare-container" style="display: none; grid-template-columns: 1fr; justify-items: center;">
+                            <div class="compare-slider-container" id="slider-box" style="height: calc(100vh - 200px);">
+                                <img id="slider-img-orig" class="slider-img" src="" alt="Original layout base">
+                                <div id="slider-arr-wrapper" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; clip-path: inset(0 50% 0 0);">
+                                    <img id="slider-img-arr" class="slider-img" src="" alt="Arranged layout overlay">
+                                </div>
+                                <div class="slider-bar" id="slider-handle-bar" style="left: 50%;">
+                                    <div class="slider-handle">
+                                        <svg viewBox="0 0 24 24" width="12" height="12" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                            <polyline points="8 17 3 12 8 7"></polyline>
+                                            <polyline points="16 17 21 12 16 7"></polyline>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="compare-diff-wrapper" class="compare-container" style="display: none; grid-template-columns: 1fr; justify-items: center;">
+                            <div class="compare-viewport" style="width: 100%; max-width: 800px;">
+                                <div class="pane-header-compare" style="color: var(--error);">Pixel Layout Subtract Overlay</div>
+                                <div class="compare-img-box">
+                                    <img id="compare-diff-render" class="pdf-render" src="" alt="Diff visualization render" style="max-height: calc(100vh - 220px); box-shadow: 0 4px 15px rgba(0,0,0,0.05); background-color:white; border-radius:4px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Compare Validation Sidebar -->
+                    <div class="compare-sidebar" id="compare-sidebar" style="width: 300px; border-left: 1px solid var(--border-color); background-color: var(--bg-surface); display: flex; flex-direction: column; overflow: hidden; height: 100%;">
+                        <div style="padding: 0.75rem 1rem; border-bottom: 1px solid var(--border-color); font-weight: 600; font-size: 0.85rem; background-color: #f8fafc; color: var(--text-highlight);">
+                            Comparison Issues
+                        </div>
+                        <div id="compare-issues-list" style="flex: 1; overflow-y: auto; padding: 0.75rem; display: flex; flex-direction: column; gap: 0.5rem;">
+                            <div style="color: var(--text-muted); font-size: 0.8rem; text-align: center; margin-top: 2rem;">No comparison files loaded.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Status Log bar -->
+            <footer class="log-pane" id="audit-log">
+                <div class="log-line" id="log-line-text">System loaded and ready. Please upload a PDF to begin.</div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Processing Loader Mask -->
+    <div class="loading-overlay" id="loading-mask">
+        <div class="spinner"></div>
+        <div class="loading-text" id="loading-message">Processing PDF document...</div>
+    </div>
+
+    <script>
+        // Global State Manager
+        let state = {
+            currentFileId: null,
+            filename: null,
+            pageCount: 0,
+            currentPage: 1,
+            hasTags: false,
+            pagesData: [],
+            arrangedPagesData: null,
+            isArranged: false,
+            activeTab: 'arrange',
+            inspectorView: 'tree', // 'tree' or 'stream'
+            contentMode: 'orig',   // 'orig' or 'arranged'
+            compareMode: 'sbs',    // 'sbs', 'slider', 'diff'
+            globalTagsTree: null
+        };
+
+        // Compare State Manager
+        let compareState = {
+            fileIdOrig: null,
+            fileIdArr: null,
+            filenameOrig: null,
+            filenameArr: null
+        };
+
+        // Bboxes to draw overlay
+        let currentHighlightedBboxes = [];
+
+        // DOM selections
+        const uploadPanel = document.getElementById('upload-panel');
+        const uploadZone = document.getElementById('upload-zone');
+        const fileInput = document.getElementById('file-input');
+        const prepareArrangePanel = document.getElementById('prepare-arrange-panel');
+        
+        const tabContentArrange = document.getElementById('tab-content-arrange');
+        const tabContentCompare = document.getElementById('tab-content-compare');
+        
+        const treeContainer = document.getElementById('tree-container');
+        const contentStreamContainer = document.getElementById('content-stream-container');
+        
+        const activeFilename = document.getElementById('active-filename');
+        const tagStatusBadge = document.getElementById('tag-status-badge');
+        const pageNumText = document.getElementById('page-num-text');
+        
+        const previewPlaceholder = document.getElementById('preview-placeholder');
+        const previewWrapper = document.getElementById('preview-wrapper');
+        const pdfMainImage = document.getElementById('pdf-main-image');
+        const highlightContainer = document.getElementById('highlight-container');
+        
+        const loadingMask = document.getElementById('loading-mask');
+        const loadingMessage = document.getElementById('loading-message');
+        const logLineText = document.getElementById('log-line-text');
+        const auditLogFooter = document.getElementById('audit-log');
+        
+        const contentToggleOrig = document.getElementById('content-toggle-orig');
+        const contentToggleArr = document.getElementById('content-toggle-arr');
+        const downloadActionBtn = document.getElementById('download-action-btn');
+        const arrangeActionBtn = document.getElementById('arrange-action-btn');
+        
+        // Navigation sidebuttons
+        const menuBtnArrange = document.getElementById('menu-btn-arrange');
+        const menuBtnCompare = document.getElementById('menu-btn-compare');
+
+        // Drag Drop uploads registration
+        ['dragenter', 'dragover'].forEach(eventName => {
+            uploadZone.addEventListener(eventName, (e) => {
+                e.preventDefault();
+                uploadZone.classList.add('dragover');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            uploadZone.addEventListener(eventName, (e) => {
+                e.preventDefault();
+                uploadZone.classList.remove('dragover');
+            }, false);
+        });
+
+        uploadZone.addEventListener('drop', (e) => {
+            const dt = e.dataTransfer;
+            const files = dt.files;
+            if (files.length > 0) {
+                handleFileUpload(files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                handleFileUpload(e.target.files[0]);
+            }
+        });
+
+        // Logger print function
+        function log(message, type = 'info') {
+            logLineText.innerText = `[${new Date().toLocaleTimeString()}] ${message}`;
+            auditLogFooter.className = `log-pane`;
+            if (type !== 'info') {
+                logLineText.className = `log-line ${type}`;
+            } else {
+                logLineText.className = 'log-line';
+            }
+        }
+
+        // Show Spinner
+        function showLoader(msg) {
+            loadingMessage.innerText = msg;
+            loadingMask.style.display = 'flex';
+        }
+
+        function hideLoader() {
+            loadingMask.style.display = 'none';
+        }
+
+        // Upload Request handler
+        async function handleFileUpload(file) {
+            if (file.type !== 'application/pdf' && !file.name.endsWith('.pdf')) {
+                log('Invalid file format. Please load a PDF document.', 'error');
+                return;
+            }
+
+            showLoader('Uploading and analyzing PDF layout...');
+            log(`Loading file: ${file.name}`);
+
+            const formData = new FormData();
+            formData.append('file', file);
+
+            try {
+                const response = await fetch('/api/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const data = await response.json();
+                if (!response.ok) {
+                    throw new Error(data.error || 'Failed parsing PDF');
+                }
+
+                 // Reset state parameters
+                state.currentFileId = data.file_id;
+                state.filename = data.filename;
+                state.pageCount = data.page_count;
+                state.currentPage = 1;
+                state.hasTags = data.has_tags;
+                state.pagesData = data.pages;
+                state.arrangedPagesData = null;
+                state.isArranged = false;
+                state.contentMode = 'orig';
+                state.inspectorView = 'tree';
+                state.globalTagsTree = data.global_tags_tree;
+
+                // Toggle tabs disabled
+                contentToggleArr.disabled = true;
+                contentToggleArr.classList.remove('active');
+                contentToggleOrig.classList.add('active');
+                downloadActionBtn.disabled = true;
+                arrangeActionBtn.disabled = !data.has_tags;
+                
+                // Sidebar highlights reset
+                document.getElementById('inspector-tab-tree').classList.add('active');
+                document.getElementById('inspector-tab-stream').classList.remove('active');
+                document.getElementById('tree-view-wrapper').style.display = 'block';
+                document.getElementById('stream-view-wrapper').style.display = 'none';
+
+                log(`Parsed document successfully. Pages: ${state.pageCount}. Tagged: ${state.hasTags ? 'Yes' : 'No'}.`, 'success');
+                
+                // Transition to intermediate screen
+                uploadPanel.style.display = 'none';
+                prepareArrangePanel.style.display = 'flex';
+                
+                document.getElementById('prepare-filename').innerText = state.filename;
+                document.getElementById('prepare-pages').innerText = state.pageCount;
+                document.getElementById('prepare-tags').innerText = state.hasTags ? 'Yes' : 'No';
+                
+                const arrangeBtn = document.getElementById('prepare-arrange-btn');
+                const prepareWarning = document.getElementById('prepare-warning');
+                if (!state.hasTags) {
+                    arrangeBtn.disabled = true;
+                    arrangeBtn.innerText = "Arrange Blocked (Untagged PDF)";
+                    arrangeBtn.style.backgroundColor = "var(--error)";
+                    prepareWarning.style.display = "block";
+                } else {
+                    arrangeBtn.disabled = false;
+                    arrangeBtn.innerText = "Arrange Content Panel";
+                    arrangeBtn.style.backgroundColor = "";
+                    prepareWarning.style.display = "none";
+                }
+                
+                activeFilename.innerText = state.filename;
+                tagStatusBadge.innerText = state.hasTags ? 'Tagged' : 'Untagged';
+                tagStatusBadge.style.backgroundColor = state.hasTags ? 'rgba(16, 185, 129, 0.1)' : 'rgba(239, 68, 68, 0.1)';
+                tagStatusBadge.style.color = state.hasTags ? '#059669' : '#dc2626';
+                tagStatusBadge.style.borderColor = state.hasTags ? 'rgba(16, 185, 129, 0.2)' : 'rgba(239, 68, 68, 0.2)';
+
+            } catch (err) {
+                log(`Error occurred: ${err.message}`, 'error');
+                console.error(err);
+            } finally {
+                hideLoader();
+            }
+        }
+
+        // Far-Left Menu tab switcher
+        function switchTab(tabId) {
+            if (!state.currentFileId || !state.isArranged) {
+                log('Please arrange the PDF content panel first.', 'warning');
+                return;
+            }
+            
+            state.activeTab = tabId;
+            menuBtnArrange.classList.toggle('active', tabId === 'arrange');
+            menuBtnCompare.classList.toggle('active', tabId === 'compare');
+            
+            tabContentArrange.classList.toggle('active', tabId === 'arrange');
+            tabContentCompare.classList.toggle('active', tabId === 'compare');
+            
+            clearHighlights();
+            log(`Switched workspace view to: ${tabId === 'arrange' ? 'Arrange Panel' : 'Compare Panel'}`);
+
+            if (tabId === 'compare') {
+                updateCompareViews();
+            } else {
+                updatePageUI();
+            }
+        }
+
+        // Left Pane Inspector view toggle (Tag Tree vs Content Tree)
+        function switchInspectorView(viewId) {
+            state.inspectorView = viewId;
+            document.getElementById('inspector-tab-tree').classList.toggle('active', viewId === 'tree');
+            document.getElementById('inspector-tab-stream').classList.toggle('active', viewId === 'stream');
+            
+            document.getElementById('tree-view-wrapper').style.display = viewId === 'tree' ? 'block' : 'none';
+            document.getElementById('stream-view-wrapper').style.display = viewId === 'stream' ? 'block' : 'none';
+            
+            clearHighlights();
+            log(`Switched sidebar view to: ${viewId === 'tree' ? 'Tag Tree' : 'Content Stream'}`);
+            
+            if (viewId === 'tree') {
+                renderTagsTree();
+            } else {
+                renderContentTree();
+            }
+        }
+
+        // Content Stream mode selector (Original vs. Arranged)
+        function switchContentMode(mode) {
+            state.contentMode = mode;
+            contentToggleOrig.classList.toggle('active', mode === 'orig');
+            contentToggleArr.classList.toggle('active', mode === 'arranged');
+            
+            clearHighlights();
+            loadPagePreview();
+            renderContentTree();
+            log(`Content tree displayed sequence: ${mode}`);
+        }
+
+        // Navigate through PDF pages
+        function navigatePage(direction) {
+            const dest = state.currentPage + direction;
+            if (dest >= 1 && dest <= state.pageCount) {
+                state.currentPage = dest;
+                log(`Viewing page ${state.currentPage}`);
+                clearHighlights();
+                updatePageUI();
+                if (state.activeTab === 'compare') {
+                    updateCompareViews();
+                }
+            }
+        }
+
+        // Refresh Arrange Panel page data
+        function updatePageUI() {
+            pageNumText.innerText = `Page ${state.currentPage} of ${state.pageCount}`;
+            document.getElementById('prev-page-btn').disabled = state.currentPage === 1;
+            document.getElementById('next-page-btn').disabled = state.currentPage === state.pageCount;
+            
+            loadPagePreview();
+            if (state.inspectorView === 'tree') {
+                renderTagsTree();
+            } else {
+                renderContentTree();
+            }
+        }
+
+        // Load visual page preview
+        function loadPagePreview() {
+            if (!state.currentFileId) return;
+            
+            previewPlaceholder.style.display = 'none';
+            previewWrapper.style.display = 'inline-block';
+            
+            const pdfType = (state.isArranged && state.contentMode === 'arranged') ? 'arranged' : 'orig';
+            const url = `/api/render-page?file_id=${state.currentFileId}&type=${pdfType}&page=${state.currentPage}&dpi=150&t=${Date.now()}`;
+            pdfMainImage.src = url;
+        }
+
+        // Clear overlay bboxes
+        function clearHighlights() {
+            highlightContainer.innerHTML = '';
+            currentHighlightedBboxes = [];
+        }
+
+        // Redraw highlights proportionally
+        function redrawHighlights() {
+            highlightContainer.innerHTML = '';
+            if (currentHighlightedBboxes.length === 0 || !state.currentFileId) return;
+            
+            const clientW = pdfMainImage.clientWidth;
+            const clientH = pdfMainImage.clientHeight;
+            
+            const pageInfo = state.pagesData[state.currentPage - 1];
+            if (!pageInfo || !pageInfo.page_width || !pageInfo.page_height) return;
+            
+            const scaleX = clientW / pageInfo.page_width;
+            const scaleY = clientH / pageInfo.page_height;
+            
+            currentHighlightedBboxes.forEach(bbox => {
+                if (!bbox) return;
+                const [x0, y0, x1, y1] = bbox;
+                
+                const div = document.createElement('div');
+                div.className = 'highlight-overlay';
+                
+                const left = x0 * scaleX;
+                const top = y0 * scaleY;
+                const width = (x1 - x0) * scaleX;
+                const height = (y1 - y0) * scaleY;
+                
+                div.style.left = left + 'px';
+                div.style.top = top + 'px';
+                div.style.width = width + 'px';
+                div.style.height = height + 'px';
+                
+                highlightContainer.appendChild(div);
+            });
+        }
+
+        // Set active highlight bboxes
+        function highlightBboxes(bboxes) {
+            currentHighlightedBboxes = bboxes.filter(b => b !== null);
+            redrawHighlights();
+        }
+
+        // Event listener for scaling changes
+        window.addEventListener('resize', () => {
+            redrawHighlights();
+            if (typeof compareHighlightedIssue !== 'undefined' && compareHighlightedIssue) {
+                highlightCompareIssue(compareHighlightedIssue);
+            }
+        });
+        pdfMainImage.addEventListener('load', redrawHighlights);
+
+        // Responsive redrawing for Compare previews
+        document.getElementById('compare-sbs-orig').addEventListener('load', () => {
+            if (typeof compareHighlightedIssue !== 'undefined' && compareHighlightedIssue) {
+                highlightCompareIssue(compareHighlightedIssue);
+            }
+        });
+        document.getElementById('compare-sbs-arr').addEventListener('load', () => {
+            if (typeof compareHighlightedIssue !== 'undefined' && compareHighlightedIssue) {
+                highlightCompareIssue(compareHighlightedIssue);
+            }
+        });
+
+        // Keyboard navigation mapping
+        window.addEventListener('keydown', (e) => {
+            if (!state.currentFileId) return;
+            if (document.activeElement.tagName === 'INPUT' || document.activeElement.tagName === 'TEXTAREA') return;
+            
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                navigatePage(1);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                navigatePage(-1);
+            }
+        });
+
+        // Recursively extract leaf MCIDs inside clicked Tag Node
+        function collectMcids(node, mcids = []) {
+            if (!node) return mcids;
+            if (node.type === 'MCID') {
+                mcids.push(node.mcid);
+            } else if (node.children) {
+                node.children.forEach(child => collectMcids(child, mcids));
+            }
+            return mcids;
+        }
+
+        // Retrieve visual bboxes linked to MCIDs list
+        function getBboxesForMcids(mcids, targetPage = state.currentPage) {
+            const bboxes = [];
+            const segments = (state.contentMode === 'orig' ? state.pagesData[targetPage - 1].segments : state.arrangedPagesData[targetPage - 1].segments) || [];
+            
+            mcids.forEach(mcid => {
+                const seg = segments.find(s => s.mcids && s.mcids.includes(mcid));
+                if (seg && seg.bbox) {
+                    bboxes.push(seg.bbox);
+                }
+            });
+            return bboxes;
+        }
+
+        // Helper to recursively find the page number associated with a Tag Tree node
+        function findNodePage(node) {
+            if (node.page) return node.page;
+            if (node.children) {
+                for (let child of node.children) {
+                    let p = findNodePage(child);
+                    if (p) return p;
+                }
+            }
+            return null;
+        }
+
+        // Render hierarchical Tags Tree
+        function renderTagsTree() {
+            treeContainer.innerHTML = '';
+            if (!state.globalTagsTree) {
+                treeContainer.innerHTML = '<div style="color: var(--text-muted); font-size: 0.85rem; text-align: center; margin-top: 2rem;">No logical tags structure found in this document.</div>';
+                return;
+            }
+
+            const treeEl = buildTreeHtml(state.globalTagsTree);
+            treeContainer.appendChild(treeEl);
+        }
+
+        // Build tree node element with Acrobat Tag Icons
+        function buildTreeHtml(node) {
+            const container = document.createElement('div');
+            container.className = 'tree-node';
+
+            const header = document.createElement('div');
+            header.className = 'tree-node-header';
+
+            const icon = document.createElement('span');
+            icon.className = 'tree-node-icon';
+            
+            // Icon span for specific tag roles
+            const roleIconSpan = document.createElement('span');
+            roleIconSpan.className = 'content-tree-type-icon';
+            roleIconSpan.style.marginRight = '0.25rem';
+            
+            const cleanRole = node.role ? node.role.replace(/^\//, '') : '';
+            const roleLower = cleanRole.toLowerCase();
+            if (roleLower === 'p') {
+                roleIconSpan.innerHTML = `<span style="font-family: serif; font-weight: bold; color: #475569; font-size: 0.85rem; width: 14px; display: inline-block; text-align: center; margin-right: 0.1rem;">¶</span>`;
+            } else {
+                roleIconSpan.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" stroke="#d97706" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>`;
+            }
+
+            const role = document.createElement('span');
+            role.className = 'tree-node-role';
+            role.innerText = `<${cleanRole}>`;
+
+            const title = document.createElement('span');
+            title.className = 'tree-node-title';
+            title.innerText = node.title ? ` ${node.title}` : '';
+
+            header.appendChild(icon);
+            header.appendChild(roleIconSpan);
+            header.appendChild(role);
+            if (node.title) header.appendChild(title);
+            container.appendChild(header);
+
+            if (node.children && node.children.length > 0) {
+                icon.innerText = '▼';
+                
+                const childrenBox = document.createElement('div');
+                childrenBox.className = 'tree-node-children';
+
+                node.children.forEach(child => {
+                    if (child.type === 'MCID') {
+                        const mcidLeaf = document.createElement('div');
+                        mcidLeaf.className = 'tree-node';
+                        mcidLeaf.style.marginLeft = '1.25rem';
+                        
+                        const leafHeader = document.createElement('div');
+                        leafHeader.className = 'tree-node-header';
+                        
+                        const packageIcon = document.createElement('span');
+                        packageIcon.className = 'content-tree-type-icon';
+                        packageIcon.style.marginRight = '0.25rem';
+                        packageIcon.innerHTML = `<svg viewBox="0 0 24 24" width="11" height="11" stroke="#d97706" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>`;
+                        
+                        const leafText = document.createElement('span');
+                        leafText.className = 'tree-node-role';
+                        leafText.style.fontFamily = 'var(--font-mono)';
+                        leafText.style.fontSize = '0.75rem';
+                        leafText.innerText = `Container (MCID ${child.mcid})`;
+                        
+                        leafHeader.appendChild(packageIcon);
+                        leafHeader.appendChild(leafText);
+                        mcidLeaf.appendChild(leafHeader);
+                        
+                        leafHeader.addEventListener('click', (e) => {
+                            e.stopPropagation();
+                            document.querySelectorAll('.tree-node-header').forEach(el => el.classList.remove('active'));
+                            leafHeader.classList.add('active');
+                            
+                            const targetPage = child.page || findNodePage(node);
+                            if (targetPage && state.currentPage !== targetPage) {
+                                state.currentPage = targetPage;
+                                updatePageUI();
+                            }
+                            
+                            const bboxes = getBboxesForMcids([child.mcid]);
+                            highlightBboxes(bboxes);
+                        });
+                        
+                        childrenBox.appendChild(mcidLeaf);
+                    } else {
+                        childrenBox.appendChild(buildTreeHtml(child));
+                    }
+                });
+
+                container.appendChild(childrenBox);
+
+                // Stop node highlighting if toggle icon is clicked
+                icon.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const collapsed = childrenBox.classList.toggle('collapsed');
+                    icon.innerText = collapsed ? '▶' : '▼';
+                    icon.classList.toggle('collapsed', collapsed);
+                });
+
+                // Highlight whole tag elements on header click
+                header.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    
+                    document.querySelectorAll('.tree-node-header').forEach(el => el.classList.remove('active'));
+                    header.classList.add('active');
+                    
+                    const targetPage = findNodePage(node);
+                    if (targetPage && state.currentPage !== targetPage) {
+                        state.currentPage = targetPage;
+                        updatePageUI();
+                    }
+                    
+                    const mcids = collectMcids(node);
+                    const bboxes = getBboxesForMcids(mcids);
+                    highlightBboxes(bboxes);
+                    
+                    log(`Highlighted Tag: ${cleanRole} (${mcids.length} MCID child blocks)`);
+                });
+            } else {
+                icon.innerText = '•';
+                icon.style.color = 'var(--text-muted)';
+                icon.style.fontSize = '0.9rem';
+                icon.style.width = '10px';
+                
+                header.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    document.querySelectorAll('.tree-node-header').forEach(el => el.classList.remove('active'));
+                    header.classList.add('active');
+                    
+                    const targetPage = findNodePage(node);
+                    if (targetPage && state.currentPage !== targetPage) {
+                        state.currentPage = targetPage;
+                        updatePageUI();
+                    }
+                    
+                    highlightBboxes([]);
+                });
+            }
+
+            return container;
+        }
+
+        // Render Acrobat-style hierarchical Content Tree
+        function renderContentTree() {
+            contentStreamContainer.innerHTML = '';
+            
+            if (!state.currentFileId) return;
+            
+            const rootNode = document.createElement('div');
+            rootNode.className = 'content-tree-node';
+            rootNode.style.marginLeft = '0';
+            
+            const rootHeader = document.createElement('div');
+            rootHeader.className = 'content-tree-header';
+            
+            const rootChevron = document.createElement('span');
+            rootChevron.className = 'content-tree-icon';
+            rootChevron.innerText = '▼';
+            
+            const pdfIconSpan = document.createElement('span');
+            pdfIconSpan.className = 'content-tree-type-icon';
+            pdfIconSpan.style.marginRight = '0.3rem';
+            pdfIconSpan.innerHTML = `<svg viewBox="0 0 24 24" width="14" height="14" stroke="#dc2626" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="9" y1="15" x2="15" y2="15"></line></svg>`;
+            
+            const rootText = document.createElement('span');
+            rootText.className = 'content-tree-text';
+            rootText.style.fontWeight = '600';
+            rootText.innerText = state.filename;
+            
+            rootHeader.appendChild(rootChevron);
+            rootHeader.appendChild(pdfIconSpan);
+            rootHeader.appendChild(rootText);
+            rootNode.appendChild(rootHeader);
+            
+            const rootChildren = document.createElement('div');
+            rootChildren.className = 'content-tree-children';
+            
+            rootHeader.addEventListener('click', () => {
+                const collapsed = rootChildren.classList.toggle('collapsed');
+                rootChevron.innerText = collapsed ? '▶' : '▼';
+                rootChevron.classList.toggle('collapsed', collapsed);
+            });
+            
+            for (let pIdx = 0; pIdx < state.pageCount; pIdx++) {
+                const pageNum = pIdx + 1;
+                const pageNode = document.createElement('div');
+                pageNode.className = 'content-tree-node';
+                
+                const pageHeader = document.createElement('div');
+                pageHeader.className = 'content-tree-header';
+                if (pageNum === state.currentPage) {
+                    pageHeader.classList.add('active');
+                }
+                
+                const pageChevron = document.createElement('span');
+                pageChevron.className = 'content-tree-icon';
+                pageChevron.innerText = (pageNum === state.currentPage) ? '▼' : '▶';
+                if (pageNum !== state.currentPage) {
+                    pageChevron.classList.add('collapsed');
+                }
+                
+                const pageIconSpan = document.createElement('span');
+                pageIconSpan.className = 'content-tree-type-icon';
+                pageIconSpan.style.marginRight = '0.3rem';
+                pageIconSpan.innerHTML = `<svg viewBox="0 0 24 24" width="13" height="13" stroke="#475569" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="15" y2="17"></line></svg>`;
+                
+                const pageText = document.createElement('span');
+                pageText.className = 'content-tree-text';
+                pageText.innerText = `Page ${pageNum}`;
+                
+                pageHeader.appendChild(pageChevron);
+                pageHeader.appendChild(pageIconSpan);
+                pageHeader.appendChild(pageText);
+                pageNode.appendChild(pageHeader);
+                
+                const pageChildren = document.createElement('div');
+                pageChildren.className = 'content-tree-children';
+                if (pageNum !== state.currentPage) {
+                    pageChildren.classList.add('collapsed');
+                }
+                
+                let segments = [];
+                if (state.contentMode === 'orig') {
+                    const pInfo = state.pagesData[pIdx];
+                    segments = pInfo ? pInfo.segments : [];
+                } else if (state.contentMode === 'arranged' && state.arrangedPagesData) {
+                    const pInfo = state.arrangedPagesData[pIdx];
+                    segments = pInfo ? pInfo.segments : [];
+                }
+                
+                segments.forEach(seg => {
+                    const segNode = document.createElement('div');
+                    segNode.className = 'content-tree-node';
+                    segNode.style.marginLeft = '1rem';
+                    
+                    const segHeader = document.createElement('div');
+                    segHeader.className = 'content-tree-header';
+                    
+                    const packageIconSpan = document.createElement('span');
+                    packageIconSpan.className = 'content-tree-type-icon';
+                    packageIconSpan.style.marginRight = '0.3rem';
+                    packageIconSpan.innerHTML = `<svg viewBox="0 0 24 24" width="12" height="12" stroke="#d97706" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>`;
+                    
+                    const cleanText = seg.text ? seg.text.trim() : 'Path / Vector';
+                    const segText = document.createElement('span');
+                    segText.className = 'content-tree-text';
+                    segText.style.fontFamily = 'var(--font-mono)';
+                    segText.style.fontSize = '0.75rem';
+                    
+                    const typeLabel = seg.tag ? seg.tag.replace(/^\//, '') : (seg.type === 'artifact' ? 'Artifact' : 'Unmarked');
+                    segText.innerText = `Container <${typeLabel}> ${cleanText}`;
+                    
+                    segHeader.appendChild(packageIconSpan);
+                    segHeader.appendChild(segText);
+                    segNode.appendChild(segHeader);
+                    
+                    segHeader.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        document.querySelectorAll('.content-tree-header').forEach(el => el.classList.remove('active'));
+                        segHeader.classList.add('active');
+                        
+                        if (state.currentPage !== pageNum) {
+                            state.currentPage = pageNum;
+                            updatePageUI();
+                            if (state.activeTab === 'compare') {
+                                updateCompareViews();
+                            }
+                        }
+                        
+                        if (seg.bbox) {
+                           highlightBboxes([seg.bbox]);
+                           log(`Selected Content Container on Page ${pageNum}: <${typeLabel}>`);
+                        } else {
+                           highlightBboxes([]);
+                           log(`Selected Content Container on Page ${pageNum} (no text coordinates).`);
+                        }
+                    });
+                    
+                    pageChildren.appendChild(segNode);
+                });
+                
+                pageNode.appendChild(pageChildren);
+                
+                pageHeader.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    if (e.target.closest('.content-tree-icon')) {
+                        const collapsed = pageChildren.classList.toggle('collapsed');
+                        pageChevron.innerText = collapsed ? '▶' : '▼';
+                        pageChevron.classList.toggle('collapsed', collapsed);
+                    } else {
+                        if (state.currentPage !== pageNum) {
+                            state.currentPage = pageNum;
+                            updatePageUI();
+                            if (state.activeTab === 'compare') {
+                                updateCompareViews();
+                            }
+                        }
+                    }
+                });
+                
+                rootChildren.appendChild(pageNode);
+            }
+            
+            rootNode.appendChild(rootChildren);
+            contentStreamContainer.appendChild(rootNode);
+        }
+
+        // Trigger PDF reordering backend API
+        async function triggerReorder() {
+            if (!state.currentFileId) return;
+
+            showLoader('Aligning drawing stream content sequence with structural Tag Tree...');
+            log('Reordering PDF drawing segments sequence...');
+
+            try {
+                const response = await fetch('/api/arrange', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ file_id: state.currentFileId })
+                });
+
+                const data = await response.json();
+                if (!response.ok) {
+                    throw new Error(data.error || 'Failed to arrange PDF');
+                }
+
+                state.arrangedPagesData = data.arranged_pages;
+                state.isArranged = true;
+                
+                // Initialize comparison state with the arranged output
+                compareState.fileIdOrig = state.currentFileId;
+                compareState.fileIdArr = state.currentFileId;
+                compareState.filenameOrig = state.filename;
+                compareState.filenameArr = state.filename;
+                document.getElementById('compare-name-orig').innerText = state.filename;
+                document.getElementById('compare-name-arr').innerText = state.filename.replace(/\.[^/.]+$/, "") + "_arranged.pdf";
+
+                contentToggleArr.disabled = false;
+                downloadActionBtn.disabled = false;
+
+                log('Content stream reordering complete. Loading arranged panels...', 'success');
+                
+                // Hide intermediate panel and show editor grid workspace
+                prepareArrangePanel.style.display = 'none';
+                tabContentArrange.classList.add('active');
+                menuBtnArrange.classList.add('active');
+
+                // Auto switch Content Stream mode to Arranged
+                switchContentMode('arranged');
+                renderTagsTree();
+
+            } catch (err) {
+                log(`Error reordering: ${err.message}`, 'error');
+                console.error(err);
+            } finally {
+                hideLoader();
+            }
+        }
+
+        // Download processed PDF
+        function triggerDownload() {
+            if (!state.currentFileId || !state.isArranged) return;
+            log('Downloading reordered PDF...');
+            window.location.href = `/api/download?file_id=${state.currentFileId}&filename=${encodeURIComponent(state.filename)}`;
+        }
+
+        // Handle Compare file uploads manually
+        async function handleCompareUpload(type, file) {
+            if (!file) return;
+            if (file.type !== 'application/pdf' && !file.name.endsWith('.pdf')) {
+                log('Invalid file format. Please load a PDF document.', 'error');
+                return;
+            }
+
+            showLoader(`Uploading ${type === 'orig' ? 'Baseline' : 'Arranged'} comparison PDF...`);
+            log(`Uploading comparison PDF: ${file.name}`);
+
+            const formData = new FormData();
+            formData.append('file', file);
+
+            try {
+                const response = await fetch('/api/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+                const data = await response.json();
+                if (!response.ok) {
+                    throw new Error(data.error || 'Failed parsing PDF');
+                }
+
+                if (type === 'orig') {
+                    compareState.fileIdOrig = data.file_id;
+                    compareState.filenameOrig = file.name;
+                    document.getElementById('compare-name-orig').innerText = file.name;
+                } else {
+                    compareState.fileIdArr = data.file_id;
+                    compareState.filenameArr = file.name;
+                    document.getElementById('compare-name-arr').innerText = file.name;
+                }
+
+                // Initialize pagination if needed
+                if (!state.currentFileId) {
+                    state.currentFileId = data.file_id;
+                    state.filename = file.name;
+                    state.pageCount = data.page_count;
+                    state.currentPage = 1;
+                    state.hasTags = data.has_tags;
+                    state.pagesData = data.pages;
+                }
+
+                log(`Successfully uploaded ${type === 'orig' ? 'Baseline' : 'Arranged'} comparison file.`, 'success');
+                updateCompareViews();
+
+            } catch (err) {
+                log(`Error uploading comparison: ${err.message}`, 'error');
+                console.error(err);
+            } finally {
+                hideLoader();
+            }
+        }
+
+        // Visual Comparison workspace toggles
+        function switchCompareMode(mode) {
+            state.compareMode = mode;
+            
+            document.getElementById('compare-toggle-sbs').classList.toggle('active', mode === 'sbs');
+            document.getElementById('compare-toggle-slider').classList.toggle('active', mode === 'slider');
+            document.getElementById('compare-toggle-diff').classList.toggle('active', mode === 'diff');
+
+            document.getElementById('compare-sbs-wrapper').style.display = mode === 'sbs' ? 'grid' : 'none';
+            document.getElementById('compare-slider-wrapper').style.display = mode === 'slider' ? 'grid' : 'none';
+            document.getElementById('compare-diff-wrapper').style.display = mode === 'diff' ? 'grid' : 'none';
+
+            log(`Comparison mode: ${mode}`);
+            updateCompareViews();
+        }
+
+        let compareHighlightedIssue = null;
+
+        function clearCompareHighlights() {
+            document.getElementById('compare-highlight-orig').innerHTML = '';
+            document.getElementById('compare-highlight-arr').innerHTML = '';
+            compareHighlightedIssue = null;
+        }
+
+        function drawBoxOnCompare(bbox, imgEl, containerEl) {
+            const clientW = imgEl.clientWidth;
+            const clientH = imgEl.clientHeight;
+            
+            const pageInfo = state.pagesData[state.currentPage - 1];
+            if (!pageInfo || !pageInfo.page_width || !pageInfo.page_height) return;
+            
+            const scaleX = clientW / pageInfo.page_width;
+            const scaleY = clientH / pageInfo.page_height;
+
+            const [x0, y0, x1, y1] = bbox;
+            const div = document.createElement('div');
+            div.className = 'highlight-overlay';
+            div.style.border = '2px solid #ef4444';
+            div.style.backgroundColor = 'rgba(239, 68, 68, 0.08)';
+            div.style.boxShadow = '0 0 6px rgba(239, 68, 68, 0.4)';
+            
+            div.style.left = (x0 * scaleX) + 'px';
+            div.style.top = (y0 * scaleY) + 'px';
+            div.style.width = ((x1 - x0) * scaleX) + 'px';
+            div.style.height = ((y1 - y0) * scaleY) + 'px';
+            
+            containerEl.appendChild(div);
+        }
+
+        function highlightCompareIssue(issue) {
+            clearCompareHighlights();
+            if (!issue) return;
+            compareHighlightedIssue = issue;
+
+            if (issue.bbox_orig) {
+                const imgOrig = document.getElementById('compare-sbs-orig');
+                const containerOrig = document.getElementById('compare-highlight-orig');
+                drawBoxOnCompare(issue.bbox_orig, imgOrig, containerOrig);
+            }
+
+            if (issue.bbox_arr) {
+                const imgArr = document.getElementById('compare-sbs-arr');
+                const containerArr = document.getElementById('compare-highlight-arr');
+                drawBoxOnCompare(issue.bbox_arr, imgArr, containerArr);
+            }
+        }
+
+        // Refresh comparison layout page preview feeds
+        async function updateCompareViews() {
+            clearCompareHighlights();
+
+            const fileIdOrig = compareState.fileIdOrig;
+            const fileIdArr = compareState.fileIdArr;
+
+            if (!fileIdOrig && !fileIdArr) {
+                document.getElementById('compare-issues-list').innerHTML = '<div style="color: var(--text-muted); font-size: 0.8rem; text-align: center; margin-top: 2rem;">No comparison files loaded. Please upload baseline and arranged PDFs.</div>';
+                return;
+            }
+
+            // Fallbacks if only one file is loaded
+            const activeOrigId = fileIdOrig || fileIdArr;
+            const activeArrId = fileIdArr || fileIdOrig;
+
+            pageNumText.innerText = `Page ${state.currentPage} of ${state.pageCount}`;
+            document.getElementById('prev-page-btn').disabled = state.currentPage === 1;
+            document.getElementById('next-page-btn').disabled = state.currentPage === state.pageCount;
+
+            const t = Date.now();
+            const origUrl = `/api/render-page?file_id=${activeOrigId}&type=orig&page=${state.currentPage}&dpi=150&t=${t}`;
+            const arrUrl = `/api/render-page?file_id=${activeArrId}&type=arranged&page=${state.currentPage}&dpi=150&t=${t}`;
+            const diffUrl = `/api/diff-page?file_id_orig=${activeOrigId}&file_id_arr=${activeArrId}&page=${state.currentPage}&dpi=150&t=${t}`;
+
+            if (state.compareMode === 'sbs') {
+                document.getElementById('compare-sbs-orig').src = origUrl;
+                document.getElementById('compare-sbs-arr').src = arrUrl;
+            } else if (state.compareMode === 'slider') {
+                document.getElementById('slider-img-orig').src = origUrl;
+                
+                const sliderArrImg = document.getElementById('slider-img-arr');
+                sliderArrImg.src = arrUrl;
+                
+                const arrWrapper = document.getElementById('slider-arr-wrapper');
+                arrWrapper.style.clipPath = 'inset(0 0 0 50%)';
+                document.getElementById('slider-handle-bar').style.left = '50%';
+
+            } else if (state.compareMode === 'diff') {
+                showLoader('Computing pixel difference canvas...');
+                const diffImg = document.getElementById('compare-diff-render');
+                diffImg.onload = () => hideLoader();
+                diffImg.onerror = () => hideLoader();
+                diffImg.src = diffUrl;
+            }
+
+            // Fetch and render comparison coordinate issues in the right sidebar
+            const issuesListEl = document.getElementById('compare-issues-list');
+            issuesListEl.innerHTML = '<div style="color: var(--text-muted); font-size: 0.8rem; text-align: center; margin-top: 2rem;">Validating page layout coordinates...</div>';
+
+            try {
+                const response = await fetch(`/api/compare-details?file_id_orig=${activeOrigId}&file_id_arr=${activeArrId}&page=${state.currentPage}`);
+                const data = await response.json();
+                if (!response.ok) throw new Error(data.error || 'Failed to compare page details');
+
+                issuesListEl.innerHTML = '';
+                const issues = data.issues || [];
+                if (issues.length === 0) {
+                    issuesListEl.innerHTML = '<div style="color: #059669; font-size: 0.8rem; text-align: center; margin-top: 2rem; font-weight: 500; display: flex; flex-direction: column; align-items: center; gap: 0.5rem;"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>No layout shifts or text discrepancies found.</div>';
+                    return;
+                }
+
+                issues.forEach((issue, idx) => {
+                    const card = document.createElement('div');
+                    card.className = `compare-issue-card issue-${issue.type}`;
+                    
+                    let typeBadge = issue.type.toUpperCase();
+                    let color = 'var(--text-muted)';
+                    let border = 'rgba(0,0,0,0.1)';
+                    let bg = '#f8fafc';
+                    if (issue.type === 'missing') {
+                        color = '#dc2626';
+                        bg = 'rgba(239, 68, 68, 0.05)';
+                        border = 'rgba(239, 68, 68, 0.2)';
+                    } else if (issue.type === 'added') {
+                        color = '#059669';
+                        bg = 'rgba(16, 185, 129, 0.05)';
+                        border = 'rgba(16, 185, 129, 0.2)';
+                    } else if (issue.type === 'shift') {
+                        color = '#d97706';
+                        bg = 'rgba(217, 119, 6, 0.05)';
+                        border = 'rgba(217, 119, 6, 0.2)';
+                    }
+
+                    card.style.padding = '0.6rem';
+                    card.style.borderRadius = '6px';
+                    card.style.border = `1px solid ${border}`;
+                    card.style.backgroundColor = bg;
+                    card.style.cursor = 'pointer';
+                    card.style.transition = 'all 0.15s ease-out';
+                    card.style.borderLeft = `4px solid ${color}`;
+                    card.style.fontSize = '0.75rem';
+
+                    let shiftDetails = '';
+                    if (issue.type === 'shift') {
+                        shiftDetails = `<div style="color: var(--text-muted); font-size: 0.7rem; margin-top: 0.2rem;">Shifted: dx=${issue.dx}pt, dy=${issue.dy}pt</div>`;
+                    }
+
+                    card.innerHTML = `
+                        <div style="display: flex; align-items: center; justify-content: space-between; font-weight: 600; margin-bottom: 0.25rem; color: ${color};">
+                            <span>${typeBadge}</span>
+                        </div>
+                        <div style="font-family: var(--font-mono); color: var(--text-highlight); line-height: 1.3; overflow-wrap: break-word;">${issue.text}</div>
+                        ${shiftDetails}
+                    `;
+
+                    card.style.marginBottom = '0.5rem';
+
+                    card.addEventListener('mouseenter', () => {
+                        card.style.transform = 'translateY(-1px)';
+                        card.style.boxShadow = '0 2px 8px rgba(0,0,0,0.05)';
+                        highlightCompareIssue(issue);
+                    });
+
+                    card.addEventListener('mouseleave', () => {
+                        card.style.transform = 'none';
+                        card.style.boxShadow = 'none';
+                        clearCompareHighlights();
+                    });
+
+                    card.addEventListener('click', () => {
+                        highlightCompareIssue(issue);
+                    });
+
+                    issuesListEl.appendChild(card);
+                });
+
+            } catch (err) {
+                issuesListEl.innerHTML = `<div style="color: var(--error); font-size: 0.8rem; text-align: center; margin-top: 2rem;">Error: ${err.message}</div>`;
+            }
+        }
+
+        // Slider component tracking events
+        const sliderBox = document.getElementById('slider-box');
+        const sliderHandleBar = document.getElementById('slider-handle-bar');
+        const sliderArrWrapper = document.getElementById('slider-arr-wrapper');
+        let isSliding = false;
+
+        function moveSlider(clientX) {
+            const rect = sliderBox.getBoundingClientRect();
+            let x = clientX - rect.left;
+            if (x < 0) x = 0;
+            if (x > rect.width) x = rect.width;
+
+            const percentage = (x / rect.width) * 100;
+            sliderHandleBar.style.left = `${percentage}%`;
+            sliderArrWrapper.style.clipPath = `inset(0 0 0 ${percentage}%)`;
+        }
+
+        sliderBox.addEventListener('mousedown', (e) => {
+            isSliding = true;
+            moveSlider(e.clientX);
+        });
+
+        window.addEventListener('mousemove', (e) => {
+            if (!isSliding) return;
+            moveSlider(e.clientX);
+        });
+
+        window.addEventListener('mouseup', () => {
+            isSliding = false;
+        });
+
+        // Touch support
+        sliderBox.addEventListener('touchstart', (e) => {
+            isSliding = true;
+            if (e.touches.length > 0) moveSlider(e.touches[0].clientX);
+        });
+
+        window.addEventListener('touchmove', (e) => {
+            if (!isSliding) return;
+            if (e.touches.length > 0) moveSlider(e.touches[0].clientX);
+        });
+
+        window.addEventListener('touchend', () => {
+            isSliding = false;
+        });
+
+        // Check for preload parameter on startup
+        window.addEventListener('DOMContentLoaded', async () => {
+            const params = new URLSearchParams(window.location.search);
+            const preloadFile = params.get('preload');
+            if (preloadFile) {
+                showLoader(`Preloading PDF: ${preloadFile}...`);
+                log(`Preloading file: ${preloadFile}`);
+                try {
+                    const response = await fetch(`/api/preload?filename=${encodeURIComponent(preloadFile)}`);
+                    const data = await response.json();
+                    if (!response.ok) {
+                        throw new Error(data.error || 'Failed to preload PDF');
+                    }
+                    
+                    state.currentFileId = data.file_id;
+                    state.filename = data.filename;
+                    state.pageCount = data.page_count;
+                    state.currentPage = 1;
+                    state.hasTags = data.has_tags;
+                    state.pagesData = data.pages;
+                    state.arrangedPagesData = null;
+                    state.isArranged = false;
+                    state.contentMode = 'orig';
+                    state.inspectorView = 'tree';
+                    state.globalTagsTree = data.global_tags_tree;
+
+                    contentToggleArr.disabled = true;
+                    contentToggleArr.classList.remove('active');
+                    contentToggleOrig.classList.add('active');
+                    downloadActionBtn.disabled = true;
+                    arrangeActionBtn.disabled = !data.has_tags;
+                    
+                    document.getElementById('inspector-tab-tree').classList.add('active');
+                    document.getElementById('inspector-tab-stream').classList.remove('active');
+                    document.getElementById('tree-view-wrapper').style.display = 'block';
+                    document.getElementById('stream-view-wrapper').style.display = 'none';
+
+                    log(`Preloaded document successfully. Pages: ${state.pageCount}. Tagged: ${state.hasTags ? 'Yes' : 'No'}.`, 'success');
+                    
+                    uploadPanel.style.display = 'none';
+                    prepareArrangePanel.style.display = 'flex';
+                    
+                    document.getElementById('prepare-filename').innerText = state.filename;
+                    document.getElementById('prepare-pages').innerText = state.pageCount;
+                    document.getElementById('prepare-tags').innerText = state.hasTags ? 'Yes' : 'No';
+                    
+                    const arrangeBtn = document.getElementById('prepare-arrange-btn');
+                    const prepareWarning = document.getElementById('prepare-warning');
+                    if (!state.hasTags) {
+                        arrangeBtn.disabled = true;
+                        arrangeBtn.innerText = "Arrange Blocked (Untagged PDF)";
+                        arrangeBtn.style.backgroundColor = "var(--error)";
+                        prepareWarning.style.display = "block";
+                    } else {
+                        arrangeBtn.disabled = false;
+                        arrangeBtn.innerText = "Arrange Content Panel";
+                        arrangeBtn.style.backgroundColor = "";
+                        prepareWarning.style.display = "none";
+                    }
+                    
+                    activeFilename.innerText = state.filename;
+                    tagStatusBadge.innerText = state.hasTags ? 'Tagged' : 'Untagged';
+                    tagStatusBadge.style.backgroundColor = state.hasTags ? 'rgba(16, 185, 129, 0.1)' : 'rgba(239, 68, 68, 0.1)';
+                    tagStatusBadge.style.color = state.hasTags ? '#059669' : '#dc2626';
+                    tagStatusBadge.style.borderColor = state.hasTags ? 'rgba(16, 185, 129, 0.2)' : 'rgba(239, 68, 68, 0.2)';
+                } catch (err) {
+                    log(`Preload error: ${err.message}`, 'error');
+                    console.error(err);
+                } finally {
+                    hideLoader();
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+
+================ PAGE 0 ================
+Images count in info: 5
+  Image 0: {'number': 0, 'bbox': (0.0, 703.8900146484375, 80.60000610351562, 791.0400390625), 'transform': (80.60000610351562, 0.0, -0.0, 87.14999389648438, 0.0, 703.8900146484375), 'width': 336, 'height': 363, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 2478, 'has-mask': False}
+  Image 1: {'number': 29, 'bbox': (0.0, -0.010009765625, 607.2000122070312, 791.0399780273438), 'transform': (607.2000122070312, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2530, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 32246, 'has-mask': False}
+  Image 2: {'number': 30, 'bbox': (266.1499938964844, 387.8700256347656, 380.8999938964844, 527.77001953125), 'transform': (114.75, 0.0, -0.0, 139.89999389648438, 266.1499938964844, 387.8700256347656), 'width': 478, 'height': 583, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1503, 'has-mask': False}
+  Image 3: {'number': 31, 'bbox': (269.75, 531.6099853515625, 392.1499938964844, 590.1599731445312), 'transform': (122.4000015258789, 0.0, -0.0, 58.54999923706055, 269.75, 531.6099853515625), 'width': 510, 'height': 244, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+  Image 4: {'number': 32, 'bbox': (20.149999618530273, 629.489990234375, 343.4499816894531, 664.5399780273438), 'transform': (323.29998779296875, 0.0, -0.0, 35.04999923706055, 20.149999618530273, 629.489990234375), 'width': 1347, 'height': 146, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1133, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 1 ================
+Images count in info: 1
+  Image 0: {'number': 26, 'bbox': (0.0, 0.0, 607.2000122070312, 792.0), 'transform': (607.2000122070312, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2530, 'height': 3300, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 15842, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 2 ================
+Images count in info: 1
+  Image 0: {'number': 51, 'bbox': (0.0, -0.02001953125, 617.5, 798.47998046875), 'transform': (617.5, 0.0, -0.0, 798.5, 0.0, -0.02001953125), 'width': 2573, 'height': 3327, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 30144, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 3 ================
+Images count in info: 2
+  Image 0: {'number': 6, 'bbox': (0.0, 0.0, 606.0999755859375, 792.0), 'transform': (606.0999755859375, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2517, 'height': 3289, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 8693, 'has-mask': False}
+  Image 1: {'number': 7, 'bbox': (439.70001220703125, 172.66001892089844, 565.9000244140625, 242.96002197265625), 'transform': (126.19999694824219, 0.0, -0.0, 70.30000305175781, 439.70001220703125, 172.66001892089844), 'width': 524, 'height': 292, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1538, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 4 ================
+Images count in info: 2
+  Image 0: {'number': 74, 'bbox': (0.0, 0.02001953125, 615.0999755859375, 797.52001953125), 'transform': (615.0999755859375, 0.0, -0.0, 797.5, 0.0, 0.02001953125), 'width': 2563, 'height': 3323, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 26128, 'has-mask': False}
+  Image 1: {'number': 75, 'bbox': (571.2000122070312, 675.8699951171875, 594.5, 718.5700073242188), 'transform': (23.299999237060547, 0.0, -0.0, 42.70000076293945, 571.2000122070312, 675.8699951171875), 'width': 97, 'height': 178, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 5 ================
+Images count in info: 2
+  Image 0: {'number': 24, 'bbox': (0.0, 0.0, 608.25, 792.0), 'transform': (608.25, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2509, 'height': 3267, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 28704, 'has-mask': False}
+  Image 1: {'number': 25, 'bbox': (17.450000762939453, 81.69001770019531, 40.25, 107.6400146484375), 'transform': (22.799999237060547, 0.0, -0.0, 25.950000762939453, 17.450000762939453, 81.69001770019531), 'width': 94, 'height': 107, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 6 ================
+Images count in info: 1
+  Image 0: {'number': 81, 'bbox': (0.0, -0.01995849609375, 617.2999877929688, 797.280029296875), 'transform': (617.2999877929688, 0.0, -0.0, 797.2999877929688, 0.0, -0.01995849609375), 'width': 2572, 'height': 3322, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 16943, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 7 ================
+Images count in info: 1
+  Image 0: {'number': 81, 'bbox': (0.0, -0.01995849609375, 612.0999755859375, 796.5800170898438), 'transform': (612.0999755859375, 0.0, -0.0, 796.5999755859375, 0.0, -0.01995849609375), 'width': 2542, 'height': 3308, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 29736, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 8 ================
+Images count in info: 2
+  Image 0: {'number': 42, 'bbox': (0.0, -0.010009765625, 607.9000244140625, 791.0399780273438), 'transform': (607.9000244140625, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2533, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 31267, 'has-mask': False}
+  Image 1: {'number': 43, 'bbox': (570.9500122070312, 692.4099731445312, 590.6500244140625, 712.5599975585938), 'transform': (19.700000762939453, 0.0, -0.0, 20.149999618530273, 570.9500122070312, 692.4099731445312), 'width': 82, 'height': 84, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 9 ================
+Images count in info: 1
+  Image 0: {'number': 11, 'bbox': (0.0, 0.0, 607.2000122070312, 792.0), 'transform': (607.2000122070312, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2530, 'height': 3300, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 33518, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 10 ================
+Images count in info: 2
+  Image 0: {'number': 3, 'bbox': (0.0, -0.010009765625, 609.0999755859375, 791.0399780273438), 'transform': (609.0999755859375, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2538, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 13516, 'has-mask': False}
+  Image 1: {'number': 4, 'bbox': (570.5, 385.4599914550781, 590.1500244140625, 405.6099853515625), 'transform': (19.649999618530273, 0.0, -0.0, 20.149999618530273, 570.5, 385.4599914550781), 'width': 82, 'height': 84, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 11 ================
+Images count in info: 2
+  Image 0: {'number': 0, 'bbox': (0.0, 0.0, 792.0, 607.2000122070312), 'transform': (792.0, 0.0, -0.0, 607.2000122070312, 0.0, 0.0), 'width': 3300, 'height': 2530, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 93266, 'has-mask': False}
+  Image 1: {'number': 1, 'bbox': (0.0, 0.0, 792.0, 607.2000122070312), 'transform': (792.0, 0.0, -0.0, 607.2000122070312, 0.0, 0.0), 'width': 3300, 'height': 2530, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 93266, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 12 ================
+Images count in info: 2
+  Image 0: {'number': 0, 'bbox': (0.0, 0.0, 791.0499877929688, 607.2000122070312), 'transform': (791.0499877929688, 0.0, -0.0, 607.2000122070312, 0.0, 0.0), 'width': 3296, 'height': 2530, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 100962, 'has-mask': False}
+  Image 1: {'number': 1, 'bbox': (0.0, 0.0, 791.0499877929688, 607.2000122070312), 'transform': (791.0499877929688, 0.0, -0.0, 607.2000122070312, 0.0, 0.0), 'width': 3296, 'height': 2530, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 100962, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 13 ================
+Images count in info: 8
+  Image 0: {'number': 145, 'bbox': (0.0, -0.010009765625, 792.9500122070312, 607.4400024414062), 'transform': (792.9500122070312, 0.0, -0.0, 607.4500122070312, 0.0, -0.010009765625), 'width': 3304, 'height': 2531, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 125878, 'has-mask': False}
+  Image 1: {'number': 146, 'bbox': (15.600000381469727, 17.98004150390625, 274.3000183105469, 592.0800170898438), 'transform': (258.70001220703125, 0.0, -0.0, 574.0999755859375, 15.600000381469727, 17.98004150390625), 'width': 1078, 'height': 2392, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 20799, 'has-mask': True}
+  Image 2: {'number': 147, 'bbox': (321.1000061035156, 37.9000244140625, 660.0, 582.7000122070312), 'transform': (338.8999938964844, 0.0, -0.0, 544.7999877929688, 321.1000061035156, 37.9000244140625), 'width': 1412, 'height': 2270, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 21160, 'has-mask': True}
+  Image 3: {'number': 148, 'bbox': (327.8500061035156, 278.94000244140625, 350.3999938964844, 299.5400085449219), 'transform': (22.549999237060547, 0.0, -0.0, 20.600000381469727, 327.8500061035156, 278.94000244140625), 'width': 94, 'height': 86, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+  Image 4: {'number': 149, 'bbox': (449.5, 294.6700134277344, 479.04998779296875, 321.82000732421875), 'transform': (29.549999237060547, 0.0, -0.0, 27.149999618530273, 449.5, 294.6700134277344), 'width': 123, 'height': 113, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+  Image 5: {'number': 150, 'bbox': (402.5, 441.09002685546875, 436.1000061035156, 513.3400268554688), 'transform': (33.599998474121094, 0.0, -0.0, 72.25, 402.5, 441.09002685546875), 'width': 140, 'height': 301, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': True}
+  Image 6: {'number': 151, 'bbox': (587.2999877929688, 8.13995361328125, 788.4000244140625, 574.7899780273438), 'transform': (201.10000610351562, 0.0, -0.0, 566.6500244140625, 587.2999877929688, 8.13995361328125), 'width': 838, 'height': 2361, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 24052, 'has-mask': True}
+  Image 7: {'number': 152, 'bbox': (642.9500122070312, 8.4000244140625, 720.25, 68.4000244140625), 'transform': (77.30000305175781, 0.0, -0.0, 60.0, 642.9500122070312, 8.4000244140625), 'width': 322, 'height': 250, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1848, 'has-mask': True}
+Drawings count: 0
+
+================ PAGE 14 ================
+Images count in info: 2
+  Image 0: {'number': 0, 'bbox': (0.0, -0.02001953125, 791.0499877929688, 609.22998046875), 'transform': (791.0499877929688, 0.0, -0.0, 609.25, 0.0, -0.02001953125), 'width': 3285, 'height': 2530, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 60768, 'has-mask': False}
+  Image 1: {'number': 1, 'bbox': (18.549999237060547, 9.42999267578125, 781.8999633789062, 592.3800048828125), 'transform': (763.3499755859375, 0.0, -0.0, 582.9500122070312, 18.549999237060547, 9.42999267578125), 'width': 3170, 'height': 2421, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 60540, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 15 ================
+Images count in info: 1
+  Image 0: {'number': 6, 'bbox': (0.0, 0.0, 607.2000122070312, 792.0), 'transform': (607.2000122070312, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2530, 'height': 3300, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 9788, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 16 ================
+Images count in info: 1
+  Image 0: {'number': 9, 'bbox': (0.0, -0.010009765625, 609.0999755859375, 791.0399780273438), 'transform': (609.0999755859375, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2538, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 9963, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 17 ================
+Images count in info: 2
+  Image 0: {'number': 4, 'bbox': (0.0, 0.0, 606.0, 792.0), 'transform': (606.0, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2525, 'height': 3300, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 4313, 'has-mask': False}
+  Image 1: {'number': 5, 'bbox': (18.950000762939453, 79.6999740600586, 38.900001525878906, 100.0999755859375), 'transform': (19.950000762939453, 0.0, -0.0, 20.399999618530273, 18.950000762939453, 79.6999740600586), 'width': 83, 'height': 85, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 18 ================
+Images count in info: 1
+  Image 0: {'number': 7, 'bbox': (0.0, -0.010009765625, 609.0999755859375, 791.0399780273438), 'transform': (609.0999755859375, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2538, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 6894, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 19 ================
+Images count in info: 2
+  Image 0: {'number': 10, 'bbox': (0.0, 0.0, 607.2000122070312, 792.0), 'transform': (607.2000122070312, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2530, 'height': 3300, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 11895, 'has-mask': False}
+  Image 1: {'number': 11, 'bbox': (19.700000762939453, 386.6499938964844, 39.849998474121094, 407.04998779296875), 'transform': (20.149999618530273, 0.0, -0.0, 20.399999618530273, 19.700000762939453, 386.6499938964844), 'width': 84, 'height': 85, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 20 ================
+Images count in info: 1
+  Image 0: {'number': 6, 'bbox': (0.0, -0.010009765625, 607.2000122070312, 791.0399780273438), 'transform': (607.2000122070312, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2530, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 7661, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 21 ================
+Images count in info: 1
+  Image 0: {'number': 5, 'bbox': (0.0, -0.01995849609375, 609.0999755859375, 790.0800170898438), 'transform': (609.0999755859375, 0.0, -0.0, 790.0999755859375, 0.0, -0.01995849609375), 'width': 2538, 'height': 3292, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 7845, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 22 ================
+Images count in info: 1
+  Image 0: {'number': 6, 'bbox': (0.0, -0.010009765625, 606.0, 791.0399780273438), 'transform': (606.0, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2525, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 6869, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 23 ================
+Images count in info: 2
+  Image 0: {'number': 6, 'bbox': (0.0, -0.010009765625, 607.2000122070312, 791.0399780273438), 'transform': (607.2000122070312, 0.0, -0.0, 791.0499877929688, 0.0, -0.010009765625), 'width': 2530, 'height': 3296, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 7142, 'has-mask': False}
+  Image 1: {'number': 7, 'bbox': (569.75, 385.8999938964844, 589.4500122070312, 406.29998779296875), 'transform': (19.700000762939453, 0.0, -0.0, 20.399999618530273, 569.75, 385.8999938964844), 'width': 82, 'height': 85, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 1081, 'has-mask': False}
+Drawings count: 0
+
+================ PAGE 24 ================
+Images count in info: 1
+  Image 0: {'number': 6, 'bbox': (0.0, 0.0, 607.2000122070312, 792.0), 'transform': (607.2000122070312, 0.0, -0.0, 792.0, 0.0, 0.0), 'width': 2530, 'height': 3300, 'colorspace': 1, 'cs-name': 'DeviceGray', 'xres': 96, 'yres': 96, 'bpc': 1, 'size': 7343, 'has-mask': False}
+Drawings count: 0

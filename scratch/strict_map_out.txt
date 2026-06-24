@@ -1,0 +1,328 @@
+
+--- TABLE 1 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Darnel   MÇchn'
+    WARNING: Column 1 has multiple cells: [(1, 155.9, 188.65, '|   Team   10'), (2, 182.15, 185.4, '˶')]
+    Column 4 -> Cell 3: 'ˣ3.2˵'
+    Column 7 -> Cell 4: '14.4˺'
+    Column 8 -> Cell 5: ']*ˣ ˵'
+    Column 9 -> Cell 6: '======'
+    Column 10 -> Cell 7: '===='
+    Column 14 -> Cell 8: '1'
+    WARNING: Column 15 has multiple cells: [(9, 655.9, 682.25, '1'), (10, 688.3, 709.1999999999999, 'H*')]
+    Column 16 -> Cell 11: '======'
+    Column 17 -> Cell 12: 'F"'
+    Column 18 -> Cell 13: '1⁃'
+    Column 19 -> Cell 14: '^2*˺˶'
+    Column 20 -> Cell 15: '^˵33.ˣˤ'
+    Column 21 -> Cell 16: '1⁃'
+    Column 22 -> Cell 17: 'I"'
+    Column 23 -> Cell 18: '|   ˣOS˶.ˣ4'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶,   2024 12   00'
+    Column 4 -> Cell 1: '1ˤ,2 ˵'
+  Row 2:
+    Column 4 -> Cell 1: '24.0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ.   2024 12˸00'
+    Column 4 -> Cell 1: '24.0'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov   0˵.   2024 ˣ   00'
+    Column 3 -> Cell 1: '˶0'
+    Column 4 -> Cell 2: '˺.0'
+
+--- TABLE 2 ---
+  Row 0:
+    Column 0 -> Cell 0: 'T   mot   by   Stocxanj'
+    Column 1 -> Cell 1: '|   Building   Inspector'
+    Column 3 -> Cell 2: '21.˵'
+    Column 4 -> Cell 3: '40   34'
+    Column 7 -> Cell 4: '>˺.1ˣ'
+    Column 8 -> Cell 5: 'r ˵'
+    Column 12 -> Cell 6: ''
+    Column 13 -> Cell 7: ''
+    Column 16 -> Cell 9: '|.   ˣˤ˵ˣ˶'
+    WARNING: Column 17 has multiple cells: [(8, 693.0156, 837.0156, ''), (10, 766.8, 785.4, 'l⁃')]
+    Column 18 -> Cell 11: 'l"'
+    Column 19 -> Cell 12: '|Ç˵.Æ'
+    Column 20 -> Cell 13: '[23˵˺3'
+    Column 21 -> Cell 14: '1⁃'
+    Column 22 -> Cell 15: 'lÇ'
+    Column 23 -> Cell 16: '[   32˶4.3ˤ'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶,   2024   12˸00'
+    Column 4 -> Cell 1: '4.˶4'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ,   2024   12  00'
+    Column 4 -> Cell 1: '24.0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ,   2024 1200'
+    Column 3 -> Cell 1: '12.˵'
+    Column 4 -> Cell 2: '11.˵'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov   0˵.   2024   3  00'
+    Column 3 -> Cell 1: '˺.0'
+
+--- TABLE 3 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Andrew   Wagner'
+    Column 1 -> Cell 1: '| mmi'
+    Column 3 -> Cell 2: '32,˵'
+    Column 4 -> Cell 3: '˵0'
+    Column 7 -> Cell 4: 'Ó 3.ˤ3'
+    Column 8 -> Cell 5: 'p s'
+    Column 11 -> Cell 7: '^3.ˤ˵   |'
+    Column 12 -> Cell 6: ''
+    Column 16 -> Cell 9: '|i   ˣˣ2.˵'
+    WARNING: Column 17 has multiple cells: [(8, 693.8468, 837.8468, ''), (10, 766.8, 782.1, 'I Ó')]
+    Column 18 -> Cell 11: '|⁃'
+    Column 19 -> Cell 12: '|l,32.ˣˣ'
+    Column 20 -> Cell 13: '|2 3ˤ˶.˺˵'
+    Column 21 -> Cell 14: '1⁃'
+    Column 22 -> Cell 15: '1⁃'
+    Column 23 -> Cell 16: '|   3S01.ˣ2'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶,   2024 1200'
+    Column 4 -> Cell 1: '1ˤ.˵'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ,   2024 12  00'
+    Column 4 -> Cell 1: '24,0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ,   2024 12   00'
+    Column 3 -> Cell 1: '14.˵'
+    Column 4 -> Cell 2: '˺.˵   *'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov   0˵.   2024 ˤ   00'
+    Column 3 -> Cell 1: '1˶.0   !'
+
+--- TABLE 4 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Ar m'n   KobiUS'
+    Column 1 -> Cell 1: '|   Plans   Examiner'
+    Column 3 -> Cell 2: '21.2˵'
+    Column 4 -> Cell 3: '˵1.ˣ˵'
+    Column 8 -> Cell 5: '|.ˣ. S'
+    WARNING: Column 9 has multiple cells: [(4, 429.906, 573.906, ''), (6, 492.85, 515.15, '|Ç,ˣ')]
+    Column 11 -> Cell 7: '^˵˵  |'
+    Column 15 -> Cell 8: '&3˺.M'
+    Column 16 -> Cell 9: '233ˣ.˵˵'
+    Column 17 -> Cell 10: '|o'
+    Column 18 -> Cell 11: 'o'
+    Column 19 -> Cell 12: '|˺43   ˣ˶'
+    Column 20 -> Cell 13: '[j-24   14'
+    Column 21 -> Cell 14: '|o'
+    Column 22 -> Cell 15: 'o'
+    Column 23 -> Cell 16: '|   40ˤˣ.˺'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶.   2024 12.00'
+    Column 4 -> Cell 1: '1ˤ.0'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ,   2024   12˸00'
+    Column 4 -> Cell 1: '240'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ,   2024   12˸00'
+    Column 3 -> Cell 1: '12.2 ˵'
+    Column 4 -> Cell 2: '11   ˣ ˵'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov   0˵.   2024   3   00'
+    Column 3 -> Cell 1: '˺.0'
+
+--- TABLE 5 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Todd   Hoagland'
+    Column 2 -> Cell 1: ''
+    Column 3 -> Cell 2: 'ˣ4'
+    Column 7 -> Cell 3: '>4.2?'
+    Column 8 -> Cell 4: '1ˣ   ˵'
+    Column 9 -> Cell 5: '>1.44'
+    Column 11 -> Cell 6: '>3   ˤ˵'
+    Column 15 -> Cell 7: '101ˣ.4ˤ'
+    Column 16 -> Cell 8: '3'
+    Column 17 -> Cell 9: '0'
+    Column 18 -> Cell 10: '0'
+    Column 19 -> Cell 11: '˵˺2˵.ˣ˵'
+    Column 20 -> Cell 12: '3'
+    Column 21 -> Cell 13: '0'
+    Column 22 -> Cell 14: '0'
+    Column 23 -> Cell 15: '˵˺2˵.ˣ˵'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶.   2024   12  00'
+    Column 3 -> Cell 1: '1ˣ.0'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ.   2024   12˸00'
+    Column 3 -> Cell 1: '240'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ,   2024   12   00'
+    Column 3 -> Cell 1: '24.0'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov   0˵.   2024 300'
+    Column 3 -> Cell 1: '˺.0'
+
+--- TABLE 6 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Marily n   Morrison  [   Code   Officer'
+    Column 3 -> Cell 1: '30.˵'
+    Column 4 -> Cell 2: '˵2'
+    Column 9 -> Cell 3: '>˶.32   p˵   b.4Æ   Ij3ˤ˵   I'
+    Column 19 -> Cell 4: ']   |vSBTˤ   |M˶-Æ   |Æ   |   0   |im.M   |ÇM.ˣS   |o   |o   |fflUl'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶.   2024 1200'
+    Column 4 -> Cell 1: 'UJ'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ.   2024   1200'
+    Column 4 -> Cell 1: '240'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ.   2024'
+    WARNING: Column 3 has multiple cells: [(1, 307.8, 320.8, '12.˵'), (2, 307.8, 320.8, '11.˵')]
+  Row 4:
+    Column 2 -> Cell 0: '12   00'
+  Row 5:
+    Column 2 -> Cell 0: 'Nov   0˵.   2024   ˵   ˵˵'
+    Column 3 -> Cell 1: '1ˤ0'
+
+--- TABLE 7 ---
+  Row 0:
+    Column 0 -> Cell 0: 'John   Williams'
+    Column 1 -> Cell 1: '|   Team   1'
+    Column 3 -> Cell 2: '40.˵'
+    Column 4 -> Cell 3: '42'
+    Column 7 -> Cell 4: '2˺   ˵ˤ'
+    Column 8 -> Cell 5: 'h'
+    Column 9 -> Cell 6: '|14   34'
+    Column 15 -> Cell 7: '|liw.1Æ'
+    Column 16 -> Cell 8: '1 Ó ˶ˤ2.2˶'
+    Column 17 -> Cell 9: '1"'
+    Column 18 -> Cell 10: '0'
+    Column 19 -> Cell 11: '|l   ˣˤ˵.˶4'
+    Column 20 -> Cell 12: 'Lt   ˶˶.˺4'
+    Column 21 -> Cell 13: '1⁃'
+    Column 22 -> Cell 14: '1⁃'
+    Column 23 -> Cell 15: '1   42˵4.ˣ˶'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶.   2024 1200'
+    Column 4 -> Cell 1: '1ˤ.˵'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov  0ˣ.   2024   12.00'
+    Column 4 -> Cell 1: '?4   0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ.   2024   1200'
+    Column 3 -> Cell 1: '22.˵'
+    Column 4 -> Cell 2: '1.˵'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov  0˵.   2024   ˤ   00'
+    Column 3 -> Cell 1: '1˶.0'
+
+--- TABLE 8 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Mat!   Orth'
+    Column 1 -> Cell 1: '|   FiÆki   Suetter'
+    Column 3 -> Cell 2: '20.2˵'
+    Column 4 -> Cell 3: '40.0˺'
+    Column 7 -> Cell 4: '1˵4˵'
+    Column 9 -> Cell 5: 'bn'
+    Column 15 -> Cell 6: 'I   I   I Ñ Ñ ˤ'
+    Column 16 -> Cell 7: '|?131.˺˺'
+    Column 17 -> Cell 8: '1 Ð'
+    Column 19 -> Cell 9: 'H"'
+    Column 20 -> Cell 10: '|?   ˶4   ˺.4'
+    Column 21 -> Cell 11: '1⁃'
+    Column 22 -> Cell 12: '1⁃'
+    Column 23 -> Cell 13: '|   3˺0˶.24'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶.   2024 1200'
+    Column 4 -> Cell 1: '1˵.˵'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ.   2024 12.00'
+    Column 4 -> Cell 1: '24.0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ,   2024   12.00'
+    Column 3 -> Cell 1: '10.ˣ ˵'
+    Column 4 -> Cell 2: '0.˵˺'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov   0˵,   2024 2.30'
+    Column 3 -> Cell 1: '˺.˵'
+
+--- TABLE 9 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Patrik   MÆfcado   !Ç'
+    Column 3 -> Cell 1: '32.˵'
+    Column 4 -> Cell 2: '˵1.ˣ˵'
+    Column 9 -> Cell 3: 'Ç.n   pi   pro   pes   |'
+    Column 19 -> Cell 4: '^˺1˺   |23ˤ˺   '2   |o   |o   |l˹ˤ3   0˵   |j1ˤˤ   33   |o   |o   |   4ˤ2˺.3˶'
+  Row 1:
+    Column 2 -> Cell 0: 'Nev   0˶.   2024 1200'
+    Column 4 -> Cell 1: '1˶˵'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ.   2024   1200'
+    Column 4 -> Cell 1: '24   0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov  0ˤ.   2024 12.00'
+    Column 3 -> Cell 1: '14.ˣ ˵'
+    Column 4 -> Cell 2: '˺.2˵'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov  0˵.   2024   ˤ   22'
+    Column 3 -> Cell 1: '1ˣ   ˣ ˵'
+
+--- TABLE 10 ---
+  Row 0:
+    Column 0 -> Cell 0: 'W*am   Payre   1   TkaHl'
+    Column 3 -> Cell 1: '32.˵'
+    Column 4 -> Cell 2: '4˺.˵'
+    Column 9 -> Cell 3: '>ˤ.˺   p.˵   p.3˵   p.ˤ˵   |'
+    Column 19 -> Cell 4: 'p4.2S   p˺ˣ.33   |   0   |   0   pÆ˺   ˵2   pÆS43   |   0   |   0'
+    Column 23 -> Cell 5: '3˺˵˶.˺˵'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov   0˶.   2024   Ó 2˸00'
+    Column 4 -> Cell 1: '1ˤ,˵'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ,   2024 ⁡2˸00'
+    Column 4 -> Cell 1: '24.0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ   202   4   12.00'
+    Column 3 -> Cell 1: '1˵   0'
+    Column 4 -> Cell 2: '˺.0'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov  0˵,   2024   ˤ2˶'
+    Column 3 -> Cell 1: '1ˣ.˵'
+
+--- TABLE 11 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Robb   Liguori   |   Coda   Dffiew'
+    Column 3 -> Cell 1: '40,˵'
+    Column 4 -> Cell 2: '42'
+    Column 9 -> Cell 3: '2˶.ˤ3   |1ˣ   ˵   |l2.Mi   |l3.ˤ˵   |'
+    Column 19 -> Cell 4: 'pMH   |1M3.˺   |o   jo   ptO.M   p10.˺1   p   | o   |   4121.2'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov  0˶.   2024 1200'
+    Column 4 -> Cell 1: 'IO'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov  0ˣ.   2024 1200'
+    Column 4 -> Cell 1: '24.0'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov  0ˤ.   2024   12˸00'
+    Column 3 -> Cell 1: '22.˵'
+    Column 4 -> Cell 2: '1.˵'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov  0˵.   2024   ˵˵˵'
+    Column 3 -> Cell 1: '1˶.0'
+
+--- TABLE 12 ---
+  Row 0:
+    Column 0 -> Cell 0: 'Natali*   McDonald   |   Team   ˺'
+    Column 3 -> Cell 1: '31.ˣ˵'
+    Column 4 -> Cell 2: '4ˣ.ˣ˵'
+    Column 9 -> Cell 3: 'Çˤˣ   pS   pS1   H   I   I'
+    Column 19 -> Cell 4: 'p2   02   p2˵   3˵   |   0   |   0   |lSÇÆ   p40   ˵3   |   0   1 0   |   4230.01'
+  Row 1:
+    Column 2 -> Cell 0: 'Nov  0˶,   2024   12   00'
+    Column 4 -> Cell 1: '1˵˵'
+  Row 2:
+    Column 2 -> Cell 0: 'Nov   0ˣ.   2024   1200'
+    Column 4 -> Cell 1: '240'
+  Row 3:
+    Column 2 -> Cell 0: 'Nov   0ˤ.   2024 12   00'
+    Column 3 -> Cell 1: '1˵.ˣ ˵'
+    Column 4 -> Cell 2: '˶.2˵'
+  Row 4:
+    Column 2 -> Cell 0: 'Nov  0˵.   2024   ˣ˸34'
+    Column 3 -> Cell 1: '1ˤ.0'

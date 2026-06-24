@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Web App Uploads & Render Caches
+uploads/*
+!uploads/.gitkeep
+
+# Logs and inspect dumps
+*.log
+*_dump.txt
+assertion_rendered.txt
+rows_inspection.txt
+table_extracted.txt
+table_11_extracted.txt
+table_last6_extracted.txt
+tagged_cells_inspection.txt
+tagged_cells_inspection_final.txt
+tagged_cells_inspection_fixed.txt
+compare_descriptions_output.txt
+
+# Temp PDF files
+untagged_sample.pdf
+new pdf/test pdf.pdf
+new pdf/test pdf_backup.pdf

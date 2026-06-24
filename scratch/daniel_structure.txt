@@ -1,0 +1,73 @@
+--- Daniel Machin (Table 1 / Kid 2) ---
+Table
+  TR
+    TH (MCID 223): 'Darnel   MÇchn'
+    TH
+      Span (MCID 247): '|   Team   10'
+    TH (MCID 225): '˶'
+    TH (MCID 226): 'ˣ3.2˵'
+    TH (MCID 227): '14.4˺'
+    TH
+      Span (MCID 244): ']*ˣ ˵'
+    TH
+      Span (MCID 231): '======'
+    TH
+      Span (MCID 232): '===='
+    TH (MCID 304): '1  '
+    TH (MCID 305): '1  '
+    TH
+      Span (MCID 302): 'H*'
+    TH
+      Span (MCID 249): '======'
+    TH
+      Span (MCID 250): 'F"'
+    TH
+      Span (MCID 251): '1⁃'
+    TH
+      Span (MCID 252): '^2*˺˶'
+    TH
+      Span (MCID 253): '^˵33.ˣˤ'
+    TH
+      Span (MCID 254): '1⁃'
+    TH
+      Span (MCID 255): 'I"'
+    TH
+      Span (MCID 256): '|   ˣOS˶.ˣ4'
+  TR
+    TD
+      P
+        Span (MCID 53): 'Nov   0˶,   2024'
+      P
+        Span (MCID 54): '12   00'
+    TD
+      P
+        Span (MCID 55): '1ˤ,2'
+      P
+        Span (MCID 56): '˵'
+  TR
+    TD
+      MCID=257
+      MCID=258
+    TD
+      P (MCID 259): '24.0'
+  TR
+    TD
+      P
+        Span (MCID 60): 'Nov   0ˤ.   2024'
+      P
+        Span (MCID 61): '12˸00'
+    TD
+      P
+        Span (MCID 62): '24.0'
+  TR
+    TD
+      P
+        Span (MCID 63): 'Nov   0˵.   2024'
+      P
+        Span (MCID 64): 'ˣ   00'
+    TD
+      P
+        Span (MCID 65): '˶0'
+    TD
+      P
+        Span (MCID 66): '˺.0'
