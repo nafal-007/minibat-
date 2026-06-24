@@ -458,7 +458,24 @@ def parse_and_align_pdf(file_id, filename, file_path):
                 else:
                     res = traverse_global_struct_tree(doc_k, None, page_obj_to_num)
                     if res: global_tags_tree_children.append(res)
-                global_tags_tree = {'role': 'Document', 'children': global_tags_tree_children}
+                global_tags_tree = {'role': 'Tags', 'children': global_tags_tree_children}
+                
+                # Recursively check if there are any actual tag nodes in the tree
+                def count_elements(n):
+                    if not n:
+                        return 0
+                    if n.get('type') == 'MCID':
+                        return 1
+                    c = 0
+                    for child in n.get('children', []):
+                        if child.get('type') == 'MCID' or child.get('role', '').replace('/', '') not in ['Document', 'Unknown']:
+                            c += 1
+                        c += count_elements(child)
+                    return c
+                
+                if count_elements(global_tags_tree) == 0:
+                    has_tags = False
+                    global_tags_tree = None
             
             for pi, page in enumerate(pdf.pages):
                 # Tags order
